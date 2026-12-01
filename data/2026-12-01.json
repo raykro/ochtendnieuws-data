@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-01",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Duterte houdt bij eerste procesdag in Den Haag zijn onschuld vol",
+      "en": "Duterte pleads innocent on first day of Hague trial"
+     },
+     "s": {
+      "nl": "De Filipijnse oud-president ontkent misdaden tegen de menselijkheid rond 85 doden in zijn drugsoorlog. Het proces kan maanden tot jaren duren.",
+      "en": "The former Philippine president denies crimes against humanity over 85 killings in his drug war. The trial could last months to years."
+     },
+     "i": {
+      "nl": "Het Strafhof in Den Haag staat hiermee wereldwijd in de schijnwerpers.",
+      "en": "The ICC in The Hague is in the global spotlight."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641655-filipijnse-oud-president-duterte-houdt-als-verwacht-onschuld-vol-bij-proces-strafhof"
+    },
+    {
+     "h": {
+      "nl": "Sarkozy krijgt ook in hoger beroep vijf jaar cel in de Libië-zaak",
+      "en": "Sarkozy again gets five years in Libya case on appeal"
+     },
+     "s": {
+      "nl": "Het hof acht samenzwering met Libië bewezen en legt ook een boete van een ton op. Sarkozy gaat in cassatie en blijft voorlopig vrij.",
+      "en": "The court upheld criminal conspiracy with Libya and fined him 100,000 euros. Sarkozy is appealing and stays free for now."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641684-franse-oud-president-sarkozy-krijgt-ook-in-hoger-beroep-5-jaar-cel-in-libie-zaak"
+    },
+    {
+     "h": {
+      "nl": "Poolse president Nawrocki blokkeert versoepeling van de abortuswet",
+      "en": "Polish president Nawrocki vetoes abortion law easing"
+     },
+     "s": {
+      "nl": "Hij legde zijn veto op twee wetten van de regering-Tusk. Het parlement mist de zestig procent die nodig is om het veto te breken.",
+      "en": "He vetoed two bills from the Tusk government. Parliament lacks the sixty percent needed to override."
+     },
+     "i": {
+      "nl": "De patstelling tussen president en kabinet in Polen houdt aan.",
+      "en": "The deadlock between Poland's president and government continues."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641728-poolse-president-blokkeert-versoepeling-van-abortuswet"
+    },
+    {
+     "h": {
+      "nl": "Kristersson opnieuw premier van Zweden, met gedoogsteun van radicaal-rechts",
+      "en": "Kristersson reappointed Swedish PM, backed by far right"
+     },
+     "s": {
+      "nl": "Zijn minderheidscoalitie heeft 136 van de 349 zetels en leunt deels op de Zweden-Democraten, die buiten de regering blijven.",
+      "en": "His minority coalition holds 136 of 349 seats and partly relies on the Sweden Democrats, who stay out of government."
+     },
+     "i": {
+      "nl": "Na Spanje schuift ook Zweden op naar een rechtse koers binnen de EU.",
+      "en": "After Spain, Sweden also keeps a right-leaning course within the EU."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641712-ulf-kristersson-herbenoemd-als-premier-van-zweden"
+    },
+    {
+     "h": {
+      "nl": "Opnieuw zes doden bij Amerikaanse aanval op een vermeende drugsboot",
+      "en": "US strike on suspected drug boat kills six more"
+     },
+     "s": {
+      "nl": "Het is een van zeker tachtig aanvallen sinds vorig jaar september, met in totaal 249 doden. Bewijs van drugssmokkel is niet openbaar.",
+      "en": "It is one of at least eighty strikes since last September, with 249 dead in total. No public evidence of smuggling was given."
+     },
+     "i": {
+      "nl": "De aanvallen vinden plaats in de Caribische regio rond de Nederlandse eilanden.",
+      "en": "The strikes take place in the Caribbean region around the Dutch islands."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641742-zes-doden-bij-nieuwe-amerikaanse-aanval-op-drugsboot-caribische-zee"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "EU steunt Nederland tegen de Amerikaanse anti-ASML-wet",
+      "en": "EU backs the Netherlands against US 'anti-ASML' law"
+     },
+     "s": {
+      "nl": "De wet beperkt de export van Europese chipmachines naar China. Minister Sjoerdsma kreeg brede steun, maar het Congres stemt eind volgende week al.",
+      "en": "The law would curb European chip tool exports to China. Minister Sjoerdsma won broad support, but Congress votes late next week."
+     },
+     "i": {
+      "nl": "Er staan miljarden aan omzet van ASML in China op het spel.",
+      "en": "Billions in ASML sales to China are at stake."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641702-eu-steunt-nederland-in-strijd-tegen-amerikaanse-anti-asml-wet"
+    },
+    {
+     "h": {
+      "nl": "Wall Street sluit november sterk af, softwarefondsen onder druk",
+      "en": "Wall Street ends November strongly, software stocks slip"
+     },
+     "s": {
+      "nl": "De Nasdaq won ruim één procent. Het aandeel Anthropic sloot voor het eerst boven de honderd dollar, terwijl Salesforce en Adobe daalden.",
+      "en": "The Nasdaq gained over one percent. Anthropic closed above 100 dollars for the first time, while Salesforce and Adobe fell."
+     },
+     "i": {
+      "nl": "Beleggers wegen af of AI-bedrijven straks softwareleveranciers vervangen.",
+      "en": "Investors weigh whether AI firms will replace software vendors."
+     },
+     "src": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-above-100-share-222925563.html"
+    },
+    {
+     "h": {
+      "nl": "Franse economie officieel in recessie",
+      "en": "French economy officially in recession"
+     },
+     "s": {
+      "nl": "De economie kromp twee kwartalen op rij. De staatsschuld is bijna 120 procent van het bbp en S&P waarschuwt voor een lagere kredietwaardigheid.",
+      "en": "The economy shrank two quarters in a row. Debt is nearly 120 percent of GDP and S&P warns of a downgrade."
+     },
+     "i": {
+      "nl": "Frankrijk is een belangrijke afzetmarkt voor Nederlandse exporteurs.",
+      "en": "France is a key market for Dutch exports."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641720-hoe-een-perfecte-storm-door-de-franse-economie-raast"
+    },
+    {
+     "h": {
+      "nl": "Transavia schrapt vijftig banen op het hoofdkantoor",
+      "en": "Transavia cuts fifty head office jobs"
+     },
+     "s": {
+      "nl": "Na 49 miljoen euro verlies gaat de prijsvechter nauwer samenwerken met Air France-KLM. Dat moet twintig miljoen besparen.",
+      "en": "After a 49 million euro loss, the budget airline will work more closely with Air France-KLM to save twenty million."
+     },
+     "i": {
+      "nl": "Hogere brandstofprijzen en Schiphol-tarieven drukken op de marge.",
+      "en": "Higher fuel costs and Schiphol charges squeeze margins."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641636-transavia-schrapt-50-banen-op-het-hoofdkantoor"
+    },
+    {
+     "h": {
+      "nl": "OM stopt vervolging Sanderink in omkopingszaak rond Strukton",
+      "en": "Prosecutors drop Sanderink case in Strukton bribery affair"
+     },
+     "s": {
+      "nl": "De zaak draaide om steekpenningen voor een metroproject in Riyad. Twee andere oud-bestuurders krijgen elk twintigduizend euro boete.",
+      "en": "The case concerned bribes for a Riyadh metro project. Two other ex-directors are fined 20,000 euros each."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641654-gevallen-ondernemer-sanderink-niet-meer-vervolgd-voor-omkopingszaak-bouwbedrijf"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Anthropic vindt theoretische aanval op post-quantumversleuteling, zonder praktisch gevaar",
+      "en": "Anthropic finds theoretical attack on post-quantum encryption, no practical risk"
+     },
+     "s": {
+      "nl": "Vier papers tonen een quantumaanval op de wiskunde achter de NIST-standaarden. Die werkt alleen bij sleutels ver boven de praktijk, cryptografen noemen hem 'galactisch'.",
+      "en": "Four papers show a quantum attack on the maths behind NIST standards. It only works at impractical key sizes, cryptographers call it 'galactic'."
+     },
+     "i": {
+      "nl": "Het advies aan banken en overheden blijft: overstap naar post-quantum gewoon doorzetten.",
+      "en": "Advice to banks and governments stays: keep migrating to post-quantum."
+     },
+     "src": "NPR",
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+    },
+    {
+     "h": {
+      "nl": "Anthropic stelt training van nieuw model uit, OpenAI pleit ook voor afremmen",
+      "en": "Anthropic delays next model, OpenAI also calls for pacing"
+     },
+     "s": {
+      "nl": "Amodei wil wettelijke snelheidslimieten voor AI en schuift de training minstens zes weken op. OpenAI kwam met een eigen voorstel, zonder rol voor de overheid.",
+      "en": "Amodei wants legal speed limits for AI and delays training by at least six weeks. OpenAI followed with its own plan, without a government role."
+     },
+     "i": {
+      "nl": "Voor MKB-klanten betekent dit mogelijk iets later nieuwe topmodellen.",
+      "en": "SME clients may see new frontier models arrive slightly later."
+     },
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
+    {
+     "h": {
+      "nl": "Microsoft opent Copilot Business-bundels voor partners zonder basisabonnement",
+      "en": "Microsoft opens Copilot Business bundles to partners without base licence"
+     },
+     "s": {
+      "nl": "Bundels met Business Central staan vanaf vandaag in de CSP-prijslijst en zijn per januari leverbaar. Standaard verbruiksfacturering schuift op naar begin 2027.",
+      "en": "Business Central bundles appear in the CSP price list today, available from January. Default usage billing moves to early 2027."
+     },
+     "i": {
+      "nl": "Direct relevant voor Microsoft-partners die Copilot aan het MKB verkopen.",
+      "en": "Directly relevant for Microsoft partners selling Copilot to SMEs."
+     },
+     "src": "Microsoft",
+     "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november"
+    },
+    {
+     "h": {
+      "nl": "Cursor heet voortaan Grok Build onder SpaceX",
+      "en": "Cursor rebranded as Grok Build under SpaceX"
+     },
+     "s": {
+      "nl": "De populaire AI-code-editor krijgt de naam van Musks chatbot. Bestaande functies en modellen van derden blijven, de nieuwe agent zou drie keer sneller zijn.",
+      "en": "The popular AI code editor takes the name of Musk's chatbot. Features and third-party models remain, the new agent is said to be three times faster."
+     },
+     "i": {
+      "nl": "Ontwikkelteams met Cursor doen er goed aan de voorwaarden opnieuw te checken.",
+      "en": "Dev teams using Cursor should recheck the terms."
+     },
+     "src": "Startup Fortune",
+     "url": "https://startupfortune.com/cursor-is-now-grok-build-as-spacex-folds-its-coding-app-into-grok/"
+    },
+    {
+     "h": {
+      "nl": "Datacenter bij Schiphol geeft strijd om stroom met Tennet op",
+      "en": "Schiphol data centre drops power fight with Tennet"
+     },
+     "s": {
+      "nl": "Goodman wilde 110 megawatt, maar Tennet trok de toezegging in. Door het volle net kan zo'n aansluiting pas rond 2035.",
+      "en": "Goodman wanted 110 megawatts, but Tennet withdrew its promise. Grid congestion may delay such connections until around 2035."
+     },
+     "i": {
+      "nl": "Netcongestie remt de groei van AI-rekenkracht in Nederland.",
+      "en": "Grid congestion is slowing AI compute growth in the Netherlands."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641694-datacenter-geeft-strijd-tegen-tennet-op-voorlopig-geen-stroomaansluiting"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Oranjevrouwen spelen vanmiddag in Slovenië de eerste WK-play-off",
+      "en": "Dutch women play first World Cup play-off in Slovenia today"
+     },
+     "s": {
+      "nl": "Bondscoach Veurink moest harde keuzes maken in wat de sterkste selectie ooit heet. Zaterdag volgt de return in Utrecht.",
+      "en": "Coach Veurink faced tough choices in what is called the strongest squad ever. The return leg is Saturday in Utrecht."
+     },
+     "i": {
+      "nl": "Aftrap 17:00 uur, live bij de NOS.",
+      "en": "Kick-off 17:00, live on NOS."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641611-beste-oranjeselectie-ooit-maakt-zich-op-voor-harde-keuzes-rond-cruciale-wk-play-off"
+    },
+    {
+     "h": {
+      "nl": "Twente wint bij NEC en is nu tweede achter PSV",
+      "en": "Twente win at NEC to go second behind PSV"
+     },
+     "s": {
+      "nl": "Ørjasaeter scoorde na een kopbal van Weghorst, 0-1. PSV heeft 32 punten, Twente 30 en Ajax 29.",
+      "en": "Ørjasaeter scored from a Weghorst flick, 0-1. PSV have 32 points, Twente 30 and Ajax 29."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641594-twente-naar-tweede-plaats-door-eenvoudige-zege-op-teleurstellend-nec"
+    },
+    {
+     "h": {
+      "nl": "Malen is topscorer van de Serie A, maar valt geblesseerd uit",
+      "en": "Malen tops Serie A scoring charts but goes off injured"
+     },
+     "s": {
+      "nl": "Hij scoorde zijn dertiende competitiegoal bij 4-0 tegen Monza en brak een clubrecord van Roma. De hielblessure lijkt mee te vallen.",
+      "en": "He scored his thirteenth league goal in a 4-0 win over Monza and broke a Roma club record. The heel injury seems minor."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641592-malen-scoort-geeft-assist-en-valt-geblesseerd-uit-bij-ruime-zege-as-roma"
+    },
+    {
+     "h": {
+      "nl": "Doets verliest eerste majorfinale bij de Players Championship Finals",
+      "en": "Doets loses first major final at Players Championship Finals"
+     },
+     "s": {
+      "nl": "Hij stond 7-4 voor, maar Schindler won met 11-8. Doets stijgt naar plek zeventien op de wereldranglijst.",
+      "en": "He led 7-4 but Schindler won 11-8. Doets rises to seventeenth in the rankings."
+     },
+     "i": {
+      "nl": "Een sterk signaal richting het WK darts in Londen.",
+      "en": "A strong signal ahead of the World Darts Championship."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641603-doets-haalt-bij-players-championship-finals-eerste-majorfinale-maar-verliest-die"
+    },
+    {
+     "h": {
+      "nl": "Italië wint voor de vierde keer op rij de Davis Cup",
+      "en": "Italy win Davis Cup for fourth year in a row"
+     },
+     "s": {
+      "nl": "In de finale tegen Spanje viel de beslissing in het dubbelspel.",
+      "en": "The final against Spain was decided in the doubles."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641602-italianen-veroveren-ten-koste-van-spanje-voor-vierde-keer-op-rij-davis-cup"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Valve schrapt Steam Next Fest van februari door stortvloed aan games",
+      "en": "Valve cancels February Steam Next Fest amid flood of games"
+     },
+     "s": {
+      "nl": "Het aantal nieuwe games en demo's groeit zo hard dat de keuring vastloopt. Velen wijzen naar met AI gemaakte titels, het volgende festival komt in juni.",
+      "en": "New games and demos are growing so fast that reviews are backlogged. Many point to AI-made titles, the next festival is in June."
+     },
+     "i": {
+      "nl": "Ook Nederlandse indiestudio's moeten hun lancering herplannen.",
+      "en": "Dutch indie studios must also rethink launch plans."
+     },
+     "src": "Ars Technica",
+     "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos"
+    },
+    {
+     "h": {
+      "nl": "Fortnite-evenement Out of Time zaterdag om 20:00 uur",
+      "en": "Fortnite's Out of Time event on Saturday at 20:00 Dutch time"
+     },
+     "s": {
+      "nl": "Wie meedoet krijgt een willekeurige Solid Gold-skin. Wie zaterdagochtend inlogt krijgt extra gouden items.",
+      "en": "Attendees get a random Solid Gold skin. Logging in on Saturday morning earns extra gold items."
+     },
+     "i": {
+      "nl": "De deuren gaan om 19:20 uur Nederlandse tijd open.",
+      "en": "Doors open at 19:20 Dutch time."
+     },
+     "src": "Vice",
+     "url": "https://www.vice.com/en/article/fortnite-out-of-time-live-event-start-time/"
+    },
+    {
+     "h": {
+      "nl": "Nieuwe hit van Heino zorgt voor ophef door tekst uit nazi-lied",
+      "en": "Heino hit sparks outcry over Nazi-era lyrics"
+     },
+     "s": {
+      "nl": "Zijn nummer Erika staat bovenaan in Duitsland, maar begint als een mars uit 1938. YouTube en TikTok haalden de clip weg.",
+      "en": "His song Erika tops German charts but opens like a 1938 march. YouTube and TikTok removed the video."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641688-hit-van-duitse-schlagerzanger-heino-leidt-tot-ophef-door-teksten-uit-nazi-lied"
+    },
+    {
+     "h": {
+      "nl": "The Invite wint hoofdprijs bij de Gotham Awards",
+      "en": "The Invite wins best picture at the Gotham Awards"
+     },
+     "s": {
+      "nl": "De onafhankelijke filmprijzen openen traditioneel het awardseizoen. Er waren vier gedeelde prijzen, ook voor acteren en regie.",
+      "en": "The indie awards traditionally open awards season. There were four ties, including acting and directing."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Deadline",
+     "url": "https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/"
+    },
+    {
+     "h": {
+      "nl": "Apple Music Replay 2026 is uit, met nieuw overzicht van al je luistergedrag",
+      "en": "Apple Music Replay 2026 launches with all-time dashboard"
+     },
+     "s": {
+      "nl": "Naast het jaaroverzicht toont Replay All Time je statistieken sinds je eerste stream. Spotify Wrapped volgt naar verwachting snel.",
+      "en": "Alongside the yearly recap, Replay All Time shows stats since your first stream. Spotify Wrapped is expected soon."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/"
+    }
+   ]
+  }
+ ]
+}

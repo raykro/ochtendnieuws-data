@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-11-28",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Twee olietankers ontploffen op zeemijnen in de Straat van Hormuz",
+      "en": "Two oil tankers explode after hitting mines in the Strait of Hormuz"
+     },
+     "s": {
+      "nl": "Dat meldt de Iraanse Revolutionaire Garde. Italië zegt intussen dat de drone die twee Italianen in Koeweit doodde in Iran is gemaakt. Teheran ontkent.",
+      "en": "Iran's Revolutionary Guard says so. Italy meanwhile says the drone that killed two Italians in Kuwait was made in Iran. Tehran denies it."
+     },
+     "i": {
+      "nl": "Meer onrust in de Golf houdt de olie- en brandstofprijzen hier hoog.",
+      "en": "More Gulf unrest keeps Dutch oil and fuel prices high."
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran"
+    },
+    {
+     "h": {
+      "nl": "Spanje kiest zondag een nieuw parlement, rechts staat voor in de peilingen",
+      "en": "Spain elects a new parliament on Sunday, the right leads the polls"
+     },
+     "s": {
+      "nl": "Premier Sánchez schreef vervroegde verkiezingen uit na een nederlaag over de woningcrisis. De Partido Popular en Vox mikken samen op een meerderheid.",
+      "en": "Prime Minister Sánchez called early elections after a defeat over the housing crisis. The People's Party and Vox are aiming for a joint majority."
+     },
+     "i": {
+      "nl": "Een rechtse regering in Madrid verandert de verhoudingen in de EU, ook in de begrotingsstrijd.",
+      "en": "A right-wing government in Madrid would shift the balance in the EU, including in the budget fight."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641306-van-loze-beloftes-tot-torenhoge-huren-woningcrisis-domineert-spaanse-verkiezingen"
+    },
+    {
+     "h": {
+      "nl": "Yesilgöz spreekt vandaag VVD-leden toe na kritiek op haar drie functies",
+      "en": "Yesilgöz addresses VVD members today after criticism of her three roles"
+     },
+     "s": {
+      "nl": "Oud-voorzitter Van der Wal vraagt of partijleider, defensieminister en vicepremier samen wel kan. Een besluit over haar positie wordt niet verwacht.",
+      "en": "Former party chair Van der Wal questions whether party leader, defence minister and deputy PM can be combined. No decision on her position is expected."
+     },
+     "i": {
+      "nl": "Onrust in de grootste coalitiepartij maakt het minderheidskabinet kwetsbaarder.",
+      "en": "Unrest in the largest coalition party makes the minority cabinet more fragile."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641336-vvd-kijkt-vandaag-naar-yesilgoz-welke-petten-kan-een-partijleider-op"
+    },
+    {
+     "h": {
+      "nl": "Russische sabotage in Europa groeit, vaker brandstichting en explosieven",
+      "en": "Russian sabotage in Europe is growing, with more arson and explosives"
+     },
+     "s": {
+      "nl": "Denktank IISS telde in een jaar zo'n honderd incidenten, zestien procent meer. Polen wil Russische drones en raketten sneller neerhalen, zo nodig boven Oekraïne.",
+      "en": "Think tank IISS counted about a hundred incidents in a year, sixteen percent more. Poland wants to shoot down Russian drones and missiles faster, over Ukraine if needed."
+     },
+     "i": {
+      "nl": "Ruim de helft van de doelwitten is militaire of industriële infrastructuur, zoals havens en bases.",
+      "en": "More than half of the targets are military or industrial infrastructure, such as ports and bases."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641236-meer-russische-sabotage-in-europa-brandstichting-en-explosieven-vaker-ingezet"
+    },
+    {
+     "h": {
+      "nl": "Twee bewakers van Artsen zonder Grenzen gedood bij Israëlische aanval in Gaza",
+      "en": "Two Doctors Without Borders guards killed in Israeli strike in Gaza"
+     },
+     "s": {
+      "nl": "Israël zegt dat het om Hamas-strijders ging, maar levert geen bewijs. Artsen zonder Grenzen is woedend en telt zeventien gedode medewerkers sinds de oorlog.",
+      "en": "Israel says they were Hamas fighters but offers no evidence. The aid group is furious and counts seventeen staff killed since the war began."
+     },
+     "i": {
+      "nl": "Artsen zonder Grenzen heeft een grote Nederlandse afdeling, de Kamer wil tien miljoen voor winterhulp in Gaza.",
+      "en": "The group has a large Dutch branch, and parliament wants ten million euros for winter aid to Gaza."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641333-bewakers-artsen-zonder-grenzen-gedood-in-gaza-israel-spreekt-van-hamas-leden"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Beurzen sluiten week sterk af, chipfondsen en Anthropic veren op",
+      "en": "Markets end the week strongly, chip stocks and Anthropic bounce"
+     },
+     "s": {
+      "nl": "In de korte Black Friday-sessie steeg de Nasdaq 100 bijna drie procent. Anthropic won elf procent en noteert ruim boven de introductieprijs van 83 dollar.",
+      "en": "In the short Black Friday session the Nasdaq 100 rose almost three percent. Anthropic gained eleven percent, well above its 83 dollar IPO price."
+     },
+     "i": {
+      "nl": "De AEX steeg donderdag al bijna twee procent, goed nieuws voor pensioenfondsen en beleggers.",
+      "en": "The AEX already rose almost two percent on Thursday, good news for pension funds and investors."
+     },
+     "src": "Stock Titan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026"
+    },
+    {
+     "h": {
+      "nl": "Amerikanen geven record uit op Black Friday, ruim dertien miljard dollar online",
+      "en": "Americans spend a record on Black Friday, over thirteen billion dollars online"
+     },
+     "s": {
+      "nl": "Volgens Adobe ligt de online omzet bijna dertien procent hoger dan vorig jaar. Over de hele periode tot en met Cyber Monday wordt 47,5 miljard verwacht.",
+      "en": "According to Adobe, online sales are almost thirteen percent above last year. Through Cyber Monday 47.5 billion is expected."
+     },
+     "i": {
+      "nl": "Nederlandse webwinkels hopen op hetzelfde, met Sinterklaas als extra piek.",
+      "en": "Dutch web shops hope for the same, with Sinterklaas as an extra peak."
+     },
+     "src": "Reuters",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/11/28/us-black-friday-online-sales-to-cross-13-billion-adobe-says"
+    },
+    {
+     "h": {
+      "nl": "Stichting sleept Odido voor de rechter en eist 500 euro per gedupeerde",
+      "en": "Foundation takes Odido to court, demanding 500 euros per victim"
+     },
+     "s": {
+      "nl": "Het gaat om het datalek van februari, waarbij gegevens van ruim zes miljoen klanten op straat kwamen. De claim geldt voor meer dan een half miljoen mensen.",
+      "en": "It concerns the February data breach that exposed details of over six million customers. The claim covers more than half a million people."
+     },
+     "i": {
+      "nl": "Ook oud-klanten van T-Mobile, Tele2 en Ben kunnen zich aansluiten.",
+      "en": "Former T-Mobile, Tele2 and Ben customers can also join."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641291-stichting-sleept-odido-voor-rechter-eist-zeker-500-euro-compensatie-per-gedupeerde"
+    },
+    {
+     "h": {
+      "nl": "Brent boekt eerste weekwinst in een maand na aanval op Saoedische raffinaderij",
+      "en": "Brent posts first weekly gain in a month after attack on Saudi refinery"
+     },
+     "s": {
+      "nl": "Een projectiel trof de Jazan-raffinaderij van Aramco, Saoedi-Arabië wijst de Houthi's aan. Brent sloot vrijdag op ruim 95 dollar, zo'n drie procent hoger dan vorige week.",
+      "en": "A projectile hit Aramco's Jazan refinery, Saudi Arabia blames the Houthis. Brent closed Friday above 95 dollars, about three percent up on the week."
+     },
+     "i": {
+      "nl": "Daardoor blijft tanken in Nederland duur, ook al is olie in november fors goedkoper geworden.",
+      "en": "That keeps filling up in the Netherlands expensive, even though oil fell sharply in November."
+     },
+     "src": "Political.org",
+     "url": "https://political.org/2026/11/27/oil-posts-first-weekly-gain-of-november-as-attacks-on-tankers-and-saudi-facilities-revive-supply-fears/"
+    },
+    {
+     "h": {
+      "nl": "Steeds meer jongvolwassenen in de bijstand, CBS weet nog niet waarom",
+      "en": "More and more young adults on welfare, statistics office does not yet know why"
+     },
+     "s": {
+      "nl": "Eind september hadden 43.000 jongeren tot 27 jaar een bijstandsuitkering, ruim zes procent meer dan een jaar eerder. De oplopende werkloosheid speelt mogelijk mee.",
+      "en": "At the end of September 43,000 people under 27 were on welfare, over six percent more than a year earlier. Rising unemployment may play a role."
+     },
+     "i": {
+      "nl": "Een signaal dat de krappe arbeidsmarkt voor starters aan het afkoelen is.",
+      "en": "A sign that the tight labour market is cooling for young starters."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641183-meer-jongvolwassenen-met-een-bijstandsuitkering-niet-duidelijk-waarom"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "OpenAI klaagt Apple aan wegens diefstal van bedrijfsgeheimen",
+      "en": "OpenAI countersues Apple over theft of trade secrets"
+     },
+     "s": {
+      "nl": "OpenAI zegt dat Apple leveranciers onder druk zet die meewerken aan OpenAI's eigen apparaten. Het is een tegenzaak, Apple klaagde OpenAI in juli al aan.",
+      "en": "OpenAI says Apple pressures suppliers working on OpenAI's own devices. It is a countersuit, Apple sued OpenAI in July."
+     },
+     "i": {
+      "nl": "De strijd om AI-hardware wordt harder, de rechtszaak dient in juli 2027.",
+      "en": "The fight over AI hardware is intensifying, the trial is set for July 2027."
+     },
+     "src": "9to5Mac",
+     "url": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/"
+    },
+    {
+     "h": {
+      "nl": "SAP bevestigt hack waarbij broncode op GitHub werd gekopieerd",
+      "en": "SAP confirms hack in which source code on GitHub was copied"
+     },
+     "s": {
+      "nl": "Aanvallers gebruikten gestolen tokens van medewerkers om code te kopiëren en aan te passen. SAP ziet geen aanwijzingen dat klantgegevens zijn ingezien.",
+      "en": "Attackers used stolen employee tokens to copy and alter code. SAP sees no sign that customer data was accessed."
+     },
+     "i": {
+      "nl": "Veel Nederlandse bedrijven draaien op SAP, check of je eigen ontwikkeltokens goed beveiligd zijn.",
+      "en": "Many Dutch firms run on SAP, check that your own developer tokens are well secured."
+     },
+     "src": "SecurityWeek",
+     "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/"
+    },
+    {
+     "h": {
+      "nl": "Zwitserland meldt vijf cyberaanvallen uitgevoerd met AI-agents",
+      "en": "Switzerland reports five cyberattacks carried out with AI agents"
+     },
+     "s": {
+      "nl": "Vier aanvallen waren raak, drie bij leveranciers van stroom, water en telecom. Wie erachter zit is niet bekend gemaakt.",
+      "en": "Four attacks succeeded, three on electricity, water and telecom providers. The attackers were not named."
+     },
+     "i": {
+      "nl": "Een waarschuwing voor het mkb, ook hier moet beveiliging rekening houden met autonome aanvallers.",
+      "en": "A warning for smaller firms, security here must also reckon with autonomous attackers."
+     },
+     "src": "Reuters",
+     "url": "https://www.globalbankingandfinance.com/ai-agents-used-five-cyber-attacks-switzerland-government/"
+    },
+    {
+     "h": {
+      "nl": "Nvidia stopt leveringen van AI-servers aan vier landen in Zuidoost-Azië",
+      "en": "Nvidia halts AI server shipments to four Southeast Asian countries"
+     },
+     "s": {
+      "nl": "Het gaat om Maleisië, Singapore, Thailand en Indonesië. Een nieuwe Amerikaanse regel moet voorkomen dat Chinese bedrijven daar rekenkracht huren.",
+      "en": "It concerns Malaysia, Singapore, Thailand and Indonesia. A new US rule aims to stop Chinese firms renting computing power there."
+     },
+     "i": {
+      "nl": "Dezelfde Amerikaanse chiplijn raakt via de MATCH Act ook ASML.",
+      "en": "The same US chip policy also hits ASML via the MATCH Act."
+     },
+     "src": "The National",
+     "url": "https://www.thenationalnews.com/future/technology/2026/11/26/nvidia-halts-chip-shipments-to-south-east-asia-amid-us-crackdown/"
+    },
+    {
+     "h": {
+      "nl": "Herinneringscentrum Westerbork ziet bijna dagelijks nepfoto's van de Holocaust",
+      "en": "Westerbork memorial sees fake Holocaust photos almost daily"
+     },
+     "s": {
+      "nl": "Accounts maken met AI beelden van slachtoffers met verzonnen verhalen, voor kliks en advertentiegeld. Het centrum vreest dat mensen ook echte foto's gaan wantrouwen.",
+      "en": "Accounts use AI to create images of victims with invented stories, for clicks and ad money. The centre fears people will start doubting real photos too."
+     },
+     "i": {
+      "nl": "Het gaat om Nederlandse oorlogsgeschiedenis, zoals een nepfoto uit een Westerborkse barak.",
+      "en": "It concerns Dutch war history, such as a fake photo from a Westerbork barracks."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641245-westerbork-worstelt-met-ai-foto-s-van-holocaust-bijna-dagelijks-nepbeelden"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Emegha scoort twee keer, maar Chelsea verliest met 3-2 bij Forest",
+      "en": "Emegha scores twice, but Chelsea lose 3-2 at Forest"
+     },
+     "s": {
+      "nl": "Gibbs-White maakte twee goals voor Nottingham Forest. Invaller Emegha bracht Chelsea nog terug, maar het is de vierde nederlaag in vijf competitieduels.",
+      "en": "Gibbs-White scored twice for Nottingham Forest. Substitute Emegha brought Chelsea back, but it is their fourth defeat in five league games."
+     },
+     "i": {
+      "nl": "Voor de Nederlandse spits een sterk visitekaartje richting een basisplaats.",
+      "en": "For the Dutch striker a strong case for a starting spot."
+     },
+     "src": "NBC Sports",
+     "url": "https://www.nbcsports.com/soccer/live/nottingham-forest-vs-chelsea-live-updates-can-xabi-alonsos-blues-stop-slide-get-back-on-track"
+    },
+    {
+     "h": {
+      "nl": "Zondag de eerste Klassieker van het seizoen, Feyenoord tegen Ajax",
+      "en": "Sunday brings the first Klassieker of the season, Feyenoord v Ajax"
+     },
+     "s": {
+      "nl": "Ajax staat tweede, Feyenoord vijfde met drie punten minder. Feyenoord heeft meer ervaring, Ajax won donderdag ruim van Thun in de Europa League.",
+      "en": "Ajax are second, Feyenoord fifth, three points behind. Feyenoord have more experience, Ajax won big against Thun in the Europa League on Thursday."
+     },
+     "i": {
+      "nl": "Aftrap om 14.30 uur, voor de meeste kijkers gratis te zien op ESPN 1.",
+      "en": "Kick-off 14:30, free for most viewers on ESPN 1."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641261-verschil-in-ervaring-tussen-feyenoord-en-ajax-maar-klassieker-is-duel-op-zichzelf"
+    },
+    {
+     "h": {
+      "nl": "Mercedes oppermachtig in de trainingen in Qatar, Verstappen komt tekort",
+      "en": "Mercedes dominant in Qatar practice, Verstappen falls short"
+     },
+     "s": {
+      "nl": "Kampioen Antonelli was in beide trainingen de snelste. Verstappen werd zesde en vijfde, terwijl hij de laatste drie races in Lusail won.",
+      "en": "Champion Antonelli was fastest in both sessions. Verstappen was sixth and fifth, though he won the last three races at Lusail."
+     },
+     "i": {
+      "nl": "Vanavond om 19.00 uur de kwalificatie, zondag om 17.00 uur de race.",
+      "en": "Qualifying tonight at 19:00, the race on Sunday at 17:00."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641300-verstappen-en-red-bull-komen-vooralsnog-tekort-in-qatar-mercedes-oppermachtig"
+    },
+    {
+     "h": {
+      "nl": "Willem II breekt negatief record, al 31 eredivisieduels zonder zege",
+      "en": "Willem II break an unwanted record, 31 league games without a win"
+     },
+     "s": {
+      "nl": "Bij Groningen leek een lob van Twigt van veertig meter de eerste zege te brengen. Van Bergen maakte diep in blessuretijd gelijk, 1-1.",
+      "en": "At Groningen a forty metre lob by Twigt looked like bringing a first win. Van Bergen equalised deep into stoppage time, 1-1."
+     },
+     "i": {
+      "nl": "Het oude record stond sinds 1984 op naam van Helmond Sport.",
+      "en": "The previous record had belonged to Helmond Sport since 1984."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641316-willem-ii-geeft-zege-weg-tegen-groningen-en-breekt-negatief-eredivisierecord"
+    },
+    {
+     "h": {
+      "nl": "Van Veen meteen uitgeschakeld op Players Championship Finals, zeven landgenoten door",
+      "en": "Van Veen knocked out early at Players Championship Finals, seven compatriots through"
+     },
+     "s": {
+      "nl": "Gian van Veen verloor in Minehead met 6-4 van Jeffrey de Graaf. Onder meer Van Gerwen, Noppert en Doets gingen wel door.",
+      "en": "Gian van Veen lost 6-4 to Jeffrey de Graaf in Minehead. Van Gerwen, Noppert and Doets were among those who advanced."
+     },
+     "i": {
+      "nl": "Een sterke Nederlandse delegatie, een goede graadmeter richting het WK in december.",
+      "en": "A strong Dutch contingent, a good gauge ahead of the World Championship in December."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641326-van-veen-uitgeschakeld-in-eerste-ronde-players-championship-finals-zeven-nederlanders-door"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Onofficiële pc-versie van GTA 6 draait al met multiplayer",
+      "en": "Unofficial PC version of GTA 6 already runs with multiplayer"
+     },
+     "s": {
+      "nl": "Na een gelekte Xbox-versie bouwen fans aan pc-ports, één zou voor ruim negentig procent klaar zijn. Rockstar heeft nog geen officiële pc-versie aangekondigd.",
+      "en": "After a leaked Xbox build, fans are building PC ports, one reportedly over ninety percent done. Rockstar has not announced an official PC version."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "GamesRadar",
+     "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-multiplayer-reportedly-running-on-pc-as-unofficial-ports-near-completion-but-its-certainly-no-grand-theft-auto-online"
+    },
+    {
+     "h": {
+      "nl": "Elijah Wood ontmaskert virale nepbeelden van The Hunt for Gollum",
+      "en": "Elijah Wood debunks viral fake images from The Hunt for Gollum"
+     },
+     "s": {
+      "nl": "Een zogenaamde eerste blik achter de schermen bleek met AI gemaakt. De nieuwe Lord of the Rings-film komt op 17 december 2027 uit.",
+      "en": "A so-called first look behind the scenes turned out to be AI-made. The new Lord of the Rings film opens on December 17, 2027."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "GamesRadar",
+     "url": "https://www.gamesradar.com/entertainment/lord-of-the-rings-movies/frodo-star-elijah-wood-calls-out-ai-bs-as-a-first-look-at-lord-of-the-rings-the-hunt-for-gollum-goes-viral/"
+    },
+    {
+     "h": {
+      "nl": "Backstreet Boys geven volgend jaar 2 juli een concert in de Johan Cruijff Arena",
+      "en": "Backstreet Boys to play Johan Cruijff Arena on July 2 next year"
+     },
+     "s": {
+      "nl": "De boyband komt terug naar Amsterdam voor één show. De kaartverkoop begint volgende week vrijdag.",
+      "en": "The boy band returns to Amsterdam for one show. Ticket sales start next Friday."
+     },
+     "i": {
+      "nl": "Wees er op 4 december snel bij als je kaarten wilt.",
+      "en": "Be quick on December 4 if you want tickets."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641285-backstreet-boys-volgend-jaar-zomer-back-again-voor-concert-in-arena"
+    },
+    {
+     "h": {
+      "nl": "Marco Borsato krijgt ruim twee ton aan advocatenkosten terug",
+      "en": "Marco Borsato gets over 200,000 euros in legal costs back"
+     },
+     "s": {
+      "nl": "Hij vroeg ruim 434.000 euro na zijn vrijspraak, de rechter kende ongeveer de helft toe. De kosten van zijn advocaten noemde de rechtbank bovenmatig.",
+      "en": "He asked for over 434,000 euros after his acquittal, the court granted about half. It called his lawyers' fees excessive."
+     },
+     "i": {
+      "nl": "Het geld komt uit de staatskas, omdat het OM niet in beroep ging.",
+      "en": "The money comes from the state, since prosecutors did not appeal."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641223-marco-borsato-krijgt-helft-advocatenkosten-terug-twee-ton"
+    },
+    {
+     "h": {
+      "nl": "Memoires van Joe Biden verkopen slecht, 21.000 exemplaren in de eerste week",
+      "en": "Joe Biden's memoir sells poorly, 21,000 copies in its first week"
+     },
+     "s": {
+      "nl": "Obama verkocht er in 2020 op de eerste dag 800.000. Recensenten vinden dat het boek weinig nieuws bevat over zijn terugtrekking in 2024.",
+      "en": "Obama sold 800,000 on day one in 2020. Reviewers say the book reveals little new about his 2024 withdrawal."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641301-verkoop-memoires-joe-biden-valt-vies-tegen-slechts-21-000-exemplaren-in-eerste-week"
+    }
+   ]
+  }
+ ]
+}

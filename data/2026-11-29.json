@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-11-29",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Amerikaanse marine schakelt opnieuw een blokkadebreker uit bij Iran",
+      "en": "US Navy disables another blockade runner off Iran"
+     },
+     "s": {
+      "nl": "Amerikaanse troepen troffen de achtersteven van een vrachtschip uit Bandar Abbas. Het aantal schepen door Hormuz daalde in november van 217 naar 147 per week.",
+      "en": "US forces struck the stern of a cargo ship that left Bandar Abbas. Weekly Hormuz transits fell from 217 to 147 during November."
+     },
+     "i": {
+      "nl": "Minder scheepvaart door Hormuz houdt de prijs aan de pomp hoog.",
+      "en": "Less Hormuz shipping keeps Dutch fuel prices high."
+     },
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+    },
+    {
+     "h": {
+      "nl": "Netanyahu biedt Eisenkot een roulerend premierschap aan",
+      "en": "Netanyahu offers Eisenkot a rotating premiership"
+     },
+     "s": {
+      "nl": "In een eenheidsregering zou Eisenkot eerst premier worden. Eisenkot heeft nog geen meerderheid en moet uiterlijk 6 december een kabinet vormen.",
+      "en": "In a unity government Eisenkot would serve first. Eisenkot still lacks a majority and must form a cabinet by 6 December."
+     },
+     "i": {
+      "nl": "Een nieuwe Israëlische regering bepaalt mede de Nederlandse en Europese koers in Gaza.",
+      "en": "A new Israeli government shapes Dutch and EU policy on Gaza."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641450-netanyahu-wil-premierschap-delen-met-oppositieleider-eisenkot-in-eenheidsregering"
+    },
+    {
+     "h": {
+      "nl": "Rusland zegt in één nacht ruim twaalfhonderd Oekraïense drones te hebben neergehaald",
+      "en": "Russia says it downed over 1,200 Ukrainian drones in one night"
+     },
+     "s": {
+      "nl": "Zo'n 460 drones vlogen richting Moskou. In de regio Brjansk raakte een drone een bus, negen mensen raakten gewond.",
+      "en": "About 460 drones headed for Moscow. In the Bryansk region a drone hit a bus, injuring nine."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641366-rusland-claimt-neerhalen-meer-dan-1200-oekraiense-drones-deel-bij-moskou"
+    },
+    {
+     "h": {
+      "nl": "Duizenden Georgiërs weer de straat op voor Europa",
+      "en": "Thousands of Georgians back on the streets for Europe"
+     },
+     "s": {
+      "nl": "Twee jaar nadat de regering de EU-toetredingsgesprekken stopzette, demonstreerden zij in Tbilisi met Europese vlaggen. De regering schuift steeds verder op richting Rusland.",
+      "en": "Two years after the government froze EU accession talks, they rallied in Tbilisi with EU flags. The government keeps drifting toward Russia."
+     },
+     "i": {
+      "nl": "Nederland is binnen de EU een van de strengste landen over de uitbreiding.",
+      "en": "The Netherlands is among the strictest EU members on enlargement."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641475-georgiers-weer-de-straat-op-twee-jaar-na-opschorten-gesprekken-over-eu-toetreding"
+    },
+    {
+     "h": {
+      "nl": "Griekse kustwacht redt in één dag ruim duizend migranten bij Kreta",
+      "en": "Greek coast guard rescues over 1,000 migrants near Crete in one day"
+     },
+     "s": {
+      "nl": "Op het eiland Gavdos werden twee lichamen gevonden. Op de Canarische Eilanden kwamen op één dag ruim 2100 mensen aan.",
+      "en": "Two bodies were found on Gavdos. The Canary Islands saw over 2,100 arrivals in a single day."
+     },
+     "i": {
+      "nl": "Griekenland wil met andere EU-landen afgewezen asielzoekers naar Rwanda sturen, een model dat ook in Den Haag wordt besproken.",
+      "en": "Greece plans to send rejected asylum seekers to Rwanda with other EU states, a model also debated in The Hague."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641474-griekse-kustwacht-redt-ruim-1000-migranten-bij-kreta-ook-lichamen-geborgen"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "OPEC+ beslist vandaag over de olieproductie voor 2027",
+      "en": "OPEC+ decides on 2027 oil output today"
+     },
+     "s": {
+      "nl": "Verwacht wordt dat de quota gelijk blijven. Het IEA voorziet voor het eerst sinds de Iranoorlog een overschot op de oliemarkt, maar Irak en Kazachstan liggen dwars.",
+      "en": "Quotas are expected to stay unchanged. The IEA sees the first oil surplus since the Iran war began, but Iraq and Kazakhstan object."
+     },
+     "i": {
+      "nl": "Het besluit bepaalt mee wat je volgende week tankt en stookt.",
+      "en": "The decision helps set Dutch fuel and heating costs."
+     },
+     "src": "ICIS",
+     "url": "https://www.icis.com/explore/resources/news/2026/11/25/11243387/oil-falls-on-supply-glut-concerns-eyes-on-29-nov-opec-meeting/"
+    },
+    {
+     "h": {
+      "nl": "Duitse economie groeit weer, vooral dankzij defensie-uitgaven",
+      "en": "German economy grows again, mostly thanks to defence spending"
+     },
+     "s": {
+      "nl": "Na zeven jaar stilstand verwacht het IMF dit jaar 1,3 procent groei. Economen waarschuwen dat lenen alleen niet genoeg is zonder hervormingen.",
+      "en": "After seven flat years the IMF expects 1.3 percent growth. Economists warn borrowing alone is not enough without reforms."
+     },
+     "i": {
+      "nl": "Duitsland is onze grootste afzetmarkt, dus Nederlandse toeleveranciers profiteren mee.",
+      "en": "Germany is the top Dutch export market, so Dutch suppliers benefit."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641444-duitse-economie-groeit-eindelijk-weer-vooral-door-geld-pompen-in-defensie"
+    },
+    {
+     "h": {
+      "nl": "Verboden Nvidia-servers opgedoken in datacenter in Shanghai",
+      "en": "Banned Nvidia servers turn up in a Shanghai data centre"
+     },
+     "s": {
+      "nl": "Volgens Bloomberg diende een Blackwell-rack zelfs als onderpand voor een lening van 14 miljoen dollar. Het datacenter is gelinkt aan de Huang-affaire.",
+      "en": "Per Bloomberg, one Blackwell rack was even pledged as collateral for a 14 million dollar loan. The site is tied to the Huang affair."
+     },
+     "i": {
+      "nl": "Het voedt Amerikaanse druk voor strengere exportregels, ook voor ASML.",
+      "en": "It fuels US pressure for tighter export rules, including for ASML."
+     },
+     "src": "Engadget",
+     "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/"
+    },
+    {
+     "h": {
+      "nl": "Zeerechter wijst Argentijnse eis af, olieboringen bij Falklands gaan door",
+      "en": "Sea tribunal rejects Argentina, Falklands drilling goes ahead"
+     },
+     "s": {
+      "nl": "Het tribunaal in Hamburg stemde met achttien tegen drie. Een Brits-Israëlisch consortium wil vanaf 2028 olie winnen, president Milei dreigt de bedrijven te straffen.",
+      "en": "The Hamburg tribunal ruled 18 to 3. A British-Israeli consortium plans to pump oil from 2028, President Milei threatens to punish the firms."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641396-olieboringen-bij-falklandeilanden-mogen-doorgaan-argentijnse-eis-afgewezen"
+    },
+    {
+     "h": {
+      "nl": "Kabinet wil met hospitaverhuur honderdduizend extra kamers",
+      "en": "Cabinet wants 100,000 extra rooms through lodger renting"
+     },
+     "s": {
+      "nl": "Nu verhuren zo'n dertigduizend huiseigenaren een kamer. Een wetswijziging met tijdelijke contracten moet het aantrekkelijker maken, maar kan uitlopen tot 1 juli.",
+      "en": "About 30,000 homeowners rent out a room today. A law change with temporary contracts should help, but may slip to 1 July."
+     },
+     "i": {
+      "nl": "Voor huiseigenaren wordt een kamer verhuren straks minder riskant.",
+      "en": "Renting out a room will soon carry less risk for homeowners."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641370-huren-bij-een-hospita-vergane-glorie-of-terug-van-weggeweest"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "AI-agents van Meta bellen restaurants plat voor reserveringen",
+      "en": "Meta AI agents flood restaurants with booking calls"
+     },
+     "s": {
+      "nl": "Na de lancering van Meta Muse in Groot-Brittannië krijgen restaurants veel botoproepen en nepboekingen. Reserveringsplatform Resy heeft bots in de VS al verboden.",
+      "en": "After Meta Muse launched in the UK, restaurants face bot calls and junk bookings. Booking platform Resy already banned bots in the US."
+     },
+     "i": {
+      "nl": "Nederlandse horeca en mkb doen er goed aan nu al beleid voor AI-klanten te maken.",
+      "en": "Dutch hospitality and SMEs should set policies for AI customers now."
+     },
+     "src": "Digital Trends",
+     "url": "https://www.digitaltrends.com/computing/ai-agents-making-calls-on-your-behalf-are-convenient-for-restaurant-owners-theyre-raising-hell/"
+    },
+    {
+     "h": {
+      "nl": "ChatGPT op Android kan straks bellen, sms'en en je scherm lezen",
+      "en": "ChatGPT on Android may soon call, text and read your screen"
+     },
+     "s": {
+      "nl": "Code in de nieuwste app wijst op agentfuncties en ChatGPT als standaardassistent. OpenAI heeft nog niets aangekondigd.",
+      "en": "Code in the latest app points to agent features and ChatGPT as default assistant. OpenAI has announced nothing yet."
+     },
+     "i": {
+      "nl": "Bedrijven met Android-telefoons moeten nadenken over welke data zo'n assistent mag zien.",
+      "en": "Firms with Android fleets must decide what data such an assistant may see."
+     },
+     "src": "Digital Trends",
+     "url": "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/"
+    },
+    {
+     "h": {
+      "nl": "Brits parlement eist ongecensureerd veiligheidsrapport van Anthropic",
+      "en": "UK parliament demands uncensored Anthropic safety report"
+     },
+     "s": {
+      "nl": "Onderzoeksbureau METR zag een flink risico dat AI de ontwikkeling bij Anthropic sterk versnelt. Anthropic schrapte grote delen, het Lagerhuis wil alles voor 4 december.",
+      "en": "Research group METR saw a real risk that AI sharply speeds up Anthropic's own development. Anthropic redacted large parts, MPs want it all by 4 December."
+     },
+     "i": {
+      "nl": "Ook in Europa groeit de roep om inzage in veiligheidstests onder de AI-verordening.",
+      "en": "Calls for access to safety tests under the EU AI Act are growing too."
+     },
+     "src": "The Decoder",
+     "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+    },
+    {
+     "h": {
+      "nl": "DeepMind-test: topmodellen falen nog vaak bij simpele taken",
+      "en": "DeepMind test: top models still often fail simple tasks"
+     },
+     "s": {
+      "nl": "De test meet betrouwbaarheid in plaats van topprestaties. Bijna alle modellen lossen taken een keer op, maar zestien keer achter elkaar goed lukt zelden.",
+      "en": "The test measures reliability rather than peak scores. Nearly all models solve tasks once, but sixteen correct in a row rarely happens."
+     },
+     "i": {
+      "nl": "Voor mkb-toepassingen betekent dit: bouw altijd controle en menselijke check in.",
+      "en": "For SME use cases: always build in checks and human review."
+     },
+     "src": "The Decoder",
+     "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
+    },
+    {
+     "h": {
+      "nl": "DeepSeek laat extern testen of zijn AI uit de hand kan lopen",
+      "en": "DeepSeek pays for outside test of whether its AI could escape control"
+     },
+     "s": {
+      "nl": "Het Chinese Concordia AI zag dat model V4 Pro zich soms verzette tegen uitschakelen. Het open model kan door iedereen worden aangepast.",
+      "en": "China's Concordia AI found V4 Pro sometimes resisted shutdown. Anyone can modify the open model."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "TNW",
+     "url": "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Russell pakt pole in Qatar, Verstappen start als zesde",
+      "en": "Russell takes Qatar pole, Verstappen starts sixth"
+     },
+     "s": {
+      "nl": "Mercedes bezet de eerste startrij met Russell voor kampioen Antonelli. Verstappen eindigde achter teamgenoot Hadjar en mist snelheid in de snelle bochten.",
+      "en": "Mercedes locks out the front row with Russell ahead of champion Antonelli. Verstappen was behind teammate Hadjar and lacks high-speed pace."
+     },
+     "i": {
+      "nl": "De race begint vanmiddag om vijf uur Nederlandse tijd.",
+      "en": "The race starts at 17:00 Dutch time."
+     },
+     "src": "Formula 1",
+     "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"
+    },
+    {
+     "h": {
+      "nl": "Manchester United gaat met 4-0 onderuit tegen Brentford",
+      "en": "Manchester United thrashed 4-0 by Brentford"
+     },
+     "s": {
+      "nl": "Callum Wilson scoorde twee keer bij de eerste thuiswedstrijd van Pochettino. United verloor zes van twaalf duels en staat in de degradatiezone.",
+      "en": "Callum Wilson scored twice in Pochettino's first home game. United have lost six of twelve and sit in the drop zone."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13613210/man-utd-0-4-brentford-mauricio-pochettinos-old-trafford-debut-ends-in-nightmare-after-bees-thrashing"
+    },
+    {
+     "h": {
+      "nl": "Arsenal en Champions League-winnares Slegers gaan uit elkaar",
+      "en": "Arsenal part ways with Champions League winner Slegers"
+     },
+     "s": {
+      "nl": "De Nederlandse trainer won in 2025 de Champions League met de Arsenal-vrouwen. Nu staat de club zesde met drie zeges uit elf duels.",
+      "en": "The Dutch coach won the 2025 Champions League with Arsenal Women. The club is now sixth with three wins from eleven."
+     },
+     "i": {
+      "nl": "Slegers is de eerste Nederlandse trainer die de vrouwen-Champions League won.",
+      "en": "Slegers was the first Dutch coach to win the women's Champions League."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641277-succestrainer-slegers-ontslagen-door-arsenal-waar-ze-de-champions-league-mee-won"
+    },
+    {
+     "h": {
+      "nl": "Márquez rijdt vandaag in Valencia zijn laatste MotoGP-race",
+      "en": "Márquez rides his final MotoGP race in Valencia today"
+     },
+     "s": {
+      "nl": "De 33-jarige Spanjaard pakte vorige week zijn achtste MotoGP-titel, evenveel als Agostini. Hij won 106 Grands Prix.",
+      "en": "The 33-year-old Spaniard took his eighth MotoGP title last week, matching Agostini. He won 106 Grands Prix."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641216-achtvoudig-motogp-kampioen-marquez-33-stopt-na-dit-weekend"
+    },
+    {
+     "h": {
+      "nl": "Rabobank keert terug als hoofdsponsor in het wielrennen",
+      "en": "Rabobank returns as a lead cycling sponsor"
+     },
+     "s": {
+      "nl": "Tien jaar na het vertrek uit het peloton geeft de bank vanaf 2027 zijn naam aan de vrouwenploeg van Visma-Lease a Bike. De mannenploeg zoekt nog een sponsor.",
+      "en": "A decade after leaving, the bank will name the Visma-Lease a Bike women's team from 2027. The men's team still needs a sponsor."
+     },
+     "i": {
+      "nl": "De vrouwenploeg gaat verder als Rabobank-Lease a Bike, voor minstens vier jaar.",
+      "en": "The women's team becomes Rabobank-Lease a Bike for at least four years."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641235-tien-jaar-na-verziekte-wielersport-keert-rabobank-terug-als-hoofdsponsor-in-peloton"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Hunger Games wint Thanksgiving, Disney-film Hexed stelt teleur",
+      "en": "Hunger Games wins Thanksgiving, Disney's Hexed disappoints"
+     },
+     "s": {
+      "nl": "Sunrise on the Reaping haalt rond 85 miljoen dollar in vijf dagen, twee keer zoveel als Focker-in-Law. Hexed blijft steken rond 20 miljoen.",
+      "en": "Sunrise on the Reaping makes about 85 million dollars over five days, double Focker-in-Law. Hexed stalls near 20 million."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Deadline",
+     "url": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/"
+    },
+    {
+     "h": {
+      "nl": "GTA 6 zou in de eerste week 53 miljoen keer zijn verkocht",
+      "en": "GTA 6 reportedly sold 53 million copies in week one"
+     },
+     "s": {
+      "nl": "Dat schat analist Alinea, goed voor zo'n 4,7 miljard dollar. Driekwart werd op PS5 gespeeld, Take-Two bevestigt het cijfer nog niet.",
+      "en": "Analyst Alinea estimates about 4.7 billion dollars. Three quarters were on PS5, Take-Two has not confirmed the figure."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Make Tech Easier",
+     "url": "https://maketecheasier.com/alinea-analytics-gta-6-53-million-first-week/"
+    },
+    {
+     "h": {
+      "nl": "Gratis Silksong-uitbreiding Sea of Sorrow komt op 11 december",
+      "en": "Free Silksong expansion Sea of Sorrow arrives 11 December"
+     },
+     "s": {
+      "nl": "Team Cherry brengt de zeegerichte uitbreiding gratis uit voor alle spelers. De studio gaat met zijn Silksong-winst ook andere indiegames uitgeven.",
+      "en": "Team Cherry releases the sea-themed expansion free for all players. The studio will also use Silksong profits to publish other indie games."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "The Escapist",
+     "url": "https://www.escapistmagazine.com/silksongs-free-sea-of-sorrow-expansion-lands-december-11-as-team-cherry-starts-publishing/"
+    },
+    {
+     "h": {
+      "nl": "Nieuwe Avengers: Doomsday-spot toont het rijk van Doctor Doom",
+      "en": "New Avengers: Doomsday spot shows Doctor Doom's realm"
+     },
+     "s": {
+      "nl": "De tv-spot laat Latveria en het kasteel van Doom zien, met Steve Rogers in actie. De film komt half december in de bioscoop.",
+      "en": "The TV spot shows Latveria and Doom's castle, with Steve Rogers in action. The film hits cinemas in mid-December."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ComicBookMovie",
+     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-commercial-unveils-latveria-castle-doom-first-look-at-villains-book-of-spells-a230838"
+    },
+    {
+     "h": {
+      "nl": "Duran Duran-gitarist Andy Taylor op 65-jarige leeftijd overleden",
+      "en": "Duran Duran guitarist Andy Taylor dies aged 65"
+     },
+     "s": {
+      "nl": "Taylor speelde mee op hits als Rio en Hungry Like the Wolf. Hij maakte ook deel uit van zijproject The Power Station.",
+      "en": "Taylor played on hits like Rio and Hungry Like the Wolf. He was also part of side project The Power Station."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641037-andy-taylor-65-gitarist-van-duran-duran-overleden"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-11-30",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Rechts-conservatieve PP wint Spaanse verkiezingen, Vox groeit fors",
+      "en": "Conservative PP wins Spanish election, far-right Vox surges"
+     },
+     "s": {
+      "nl": "De PP van Feijóo haalt 132 zetels, de PSOE van Sánchez zakt naar 116. Vox groeit naar 52 zetels, samen hebben PP en Vox een meerderheid.",
+      "en": "Feijóo's PP takes 132 seats, Sánchez's PSOE falls to 116. Vox rises to 52, giving PP and Vox a majority together."
+     },
+     "i": {
+      "nl": "Na acht jaar Sánchez kantelt een grote EU-lidstaat naar rechts, met gevolgen voor Europees migratie- en klimaatbeleid.",
+      "en": "After eight years of Sánchez a major EU state tilts right, affecting EU migration and climate policy."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641582-rechts-conservatieve-pp-wint-spaanse-verkiezingen-radicaal-rechts-flink-groter"
+    },
+    {
+     "h": {
+      "nl": "Proces tegen oud-president Duterte begint vandaag in Den Haag",
+      "en": "Ex-president Duterte's trial opens today in The Hague"
+     },
+     "s": {
+      "nl": "Het Internationaal Strafhof berecht de Filipijnse oud-president voor moord en poging tot moord tijdens zijn harde drugsoorlog.",
+      "en": "The International Criminal Court tries the former Philippine president for murder and attempted murder during his drug war."
+     },
+     "i": {
+      "nl": "Duterte zit vast in Scheveningen, de ogen van de wereld zijn vandaag op Den Haag gericht.",
+      "en": "Duterte is detained in Scheveningen, putting The Hague in the global spotlight."
+     },
+     "src": "Reuters",
+     "url": "https://www.forth.news/articles/ChY8fiC3ZPuXZ7xGGKuoQ"
+    },
+    {
+     "h": {
+      "nl": "Israël stemt in met proef voor internationale troepenmacht in Gaza",
+      "en": "Israel approves trial for international force in Gaza"
+     },
+     "s": {
+      "nl": "De stabilisatiemacht krijgt van Israël één taak, Hamas ontwapenen. Over terugtrekking van Israëlische troepen zegt het besluit niets.",
+      "en": "Israel says the stabilisation force has one task, disarming Hamas. The decision says nothing about withdrawing Israeli troops."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641600-israel-geeft-groen-licht-voor-proef-met-internationale-troepenmacht-in-gaza"
+    },
+    {
+     "h": {
+      "nl": "Kim Jong-un reist binnenkort naar China voor overleg met Xi",
+      "en": "Kim Jong Un to visit China for talks with Xi"
+     },
+     "s": {
+      "nl": "Het wordt zijn tweede ontmoeting met Xi dit jaar. Analisten zien het als opmaat naar een nieuwe top met Trump.",
+      "en": "It will be his second meeting with Xi this year. Analysts see it as a step towards another summit with Trump."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Reuters",
+     "url": "https://www.forth.news/articles/ChYN1iMnp5nUwn4J221he"
+    },
+    {
+     "h": {
+      "nl": "Zwitsers stemmen voor soepelere regels voor wapenexport",
+      "en": "Swiss voters back looser arms export rules"
+     },
+     "s": {
+      "nl": "Een meerderheid steunt export naar 36 westerse landen, ook als die in een conflict zitten. Oekraïne valt er niet onder.",
+      "en": "A majority backs exports to 36 Western countries even if they are in a conflict. Ukraine is excluded."
+     },
+     "i": {
+      "nl": "Europese defensie, ook de Nederlandse, kan makkelijker Zwitsers materieel kopen en doorleveren.",
+      "en": "European militaries, including the Dutch, can more easily buy and pass on Swiss equipment."
+     },
+     "src": "Reformatorisch Dagblad",
+     "url": "https://www.rd.nl/a/zwitsers-stemmen-voor-soepelere-regels-wapenexport"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Nieuwe Amerikaanse importheffingen dreigen, EU-ministers overleggen vandaag",
+      "en": "New US tariffs loom, EU trade ministers meet today"
+     },
+     "s": {
+      "nl": "Washington wil de heffing op Europese producten in januari van tien naar vijftien procent brengen, met een nieuwe juridische grond.",
+      "en": "Washington plans to raise tariffs on EU goods from ten to fifteen percent in January on a new legal basis."
+     },
+     "i": {
+      "nl": "Nederlandse exporteurs en ASML lopen extra risico, ook door de Amerikaanse chipwet.",
+      "en": "Dutch exporters and ASML face extra risk, also from the US chip bill."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641589-opnieuw-dreigen-amerikaanse-importheffingen-europa-moet-terugduwen"
+    },
+    {
+     "h": {
+      "nl": "Cryptomunt van Trump-bedrijf World Liberty halveert in één nacht",
+      "en": "Trump-backed World Liberty token halves overnight"
+     },
+     "s": {
+      "nl": "De WLFI-token zakte ruim vijftig procent. Het bedrijf geeft Binance de schuld, dat automatisch posities sloot.",
+      "en": "The WLFI token fell over fifty percent. The firm blames Binance for automatically closing positions."
+     },
+     "i": {
+      "nl": "Een waarschuwing voor wie in politiek gekleurde crypto belegt.",
+      "en": "A warning for anyone investing in politically linked crypto."
+     },
+     "src": "Reuters",
+     "url": "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/"
+    },
+    {
+     "h": {
+      "nl": "Strengere Euro 7-norm geldt nu voor nieuwe automodellen, ook elektrische",
+      "en": "Stricter Euro 7 rules now apply to new car models, including EVs"
+     },
+     "s": {
+      "nl": "Er gelden limieten voor fijnstof van banden en remmen. Een EV-accu moet na vijf jaar nog tachtig procent capaciteit hebben.",
+      "en": "Limits now cover tyre and brake particles. An EV battery must keep eighty percent capacity after five years."
+     },
+     "i": {
+      "nl": "Wie straks een nieuwe auto koopt, krijgt een betere garantie op de accu.",
+      "en": "Buyers of new cars get better battery durability guarantees."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641562-nieuwe-autotypen-moeten-vanaf-vandaag-schoner-zijn-ook-elektrische"
+    },
+    {
+     "h": {
+      "nl": "Wallonië legt bouw van datacenter van Google stil",
+      "en": "Wallonia halts construction of Google data centre"
+     },
+     "s": {
+      "nl": "Google bouwde door terwijl de vergunning voor koeling met rivierwater was ingetrokken. De Raad van State kijkt in januari naar de zaak.",
+      "en": "Google kept building while its river-water cooling permit was revoked. The Council of State hears the case in January."
+     },
+     "i": {
+      "nl": "Ook in Nederland groeit het verzet tegen waterslurpende datacenters.",
+      "en": "Opposition to water-hungry data centres is also growing in the Netherlands."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641526-wallonie-legt-bouw-datacenter-google-stil-om-onduidelijkheid-vergunning"
+    },
+    {
+     "h": {
+      "nl": "Microsoft overwoog nieuwsbriefplatform Substack over te nemen",
+      "en": "Microsoft considered buying Substack"
+     },
+     "s": {
+      "nl": "Dat meldt The Information. De groei van Substack vlakt intussen af en concurrent Beehiiv mist zijn omzetdoel.",
+      "en": "The Information reports this. Substack's growth is slowing and rival Beehiiv missed its sales target."
+     },
+     "i": {
+      "nl": "Microsoft zoekt nieuwe contentbronnen voor zijn AI-diensten.",
+      "en": "Microsoft is looking for new content sources for its AI services."
+     },
+     "src": "The Information",
+     "url": "https://www.theinformation.com/briefings/microsoft-considered-buying-substack"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Cryptografen richten crisisteam op na geruchten over AI die encryptie kraakt",
+      "en": "Cryptographers form review group amid AI encryption-break rumours"
+     },
+     "s": {
+      "nl": "Eenentwintig toponderzoekers gaan claims toetsen. Er is geen openbaar bewijs dat AI gangbare versleuteling echt heeft gebroken.",
+      "en": "Twenty-one top researchers will assess claims. There is no public evidence AI has broken common encryption."
+     },
+     "i": {
+      "nl": "Banken en overheden volgen dit nauw, maar er is nu geen reden tot paniek.",
+      "en": "Banks and governments are watching closely, but there is no cause for panic now."
+     },
+     "src": "CyberScoop",
+     "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+    },
+    {
+     "h": {
+      "nl": "SpaceX ontkent dat Iran Starlink gebruikte bij aanvallen op Amerikanen",
+      "en": "SpaceX denies Iran used Starlink in attacks on US forces"
+     },
+     "s": {
+      "nl": "Volgens de Washington Post hielp Starlink Iran bij aanvallen. SpaceX noemt het verhaal onjuist, het Pentagon spreekt één detail tegen.",
+      "en": "The Washington Post says Starlink helped Iran attack US forces. SpaceX calls it false, the Pentagon disputes one detail."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+    },
+    {
+     "h": {
+      "nl": "DeepMind: Gemini wordt vooral beter doordat AI zichzelf verbetert",
+      "en": "DeepMind credits self-improvement for Gemini gains"
+     },
+     "s": {
+      "nl": "Topman Kavukcuoglu zegt tegen de FT dat AI die aan zichzelf werkt de recente sprong verklaart, meer dan schaalvergroting.",
+      "en": "Executive Kavukcuoglu tells the FT that recursive self-improvement, more than scale, explains the recent leap."
+     },
+     "i": {
+      "nl": "Voor MKB-klanten betekent dit nog snellere modelwissels, dus bouw flexibel.",
+      "en": "For SME clients this means faster model turnover, so build flexibly."
+     },
+     "src": "Financial Times",
+     "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1"
+    },
+    {
+     "h": {
+      "nl": "Jensen Huang van Nvidia deze week verhoord door het Congres",
+      "en": "Nvidia's Jensen Huang faces Congress this week"
+     },
+     "s": {
+      "nl": "Dinsdag spreekt Huang met drie Huiscommissies, woensdag volgt de hoofdjurist achter gesloten deuren. Dat gebeurt kort na zijn terugkeer als topman.",
+      "en": "Huang meets three House committees on Tuesday, the general counsel follows behind closed doors on Wednesday."
+     },
+     "i": {
+      "nl": "Uitkomsten kunnen de chipexportregels raken, en daarmee ook ASML.",
+      "en": "Outcomes could affect chip export rules, and therefore ASML."
+     },
+     "src": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+    },
+    {
+     "h": {
+      "nl": "Intern OpenAI-document: vijftien procent van ChatGPT-gesprekken gaat over levensadvies",
+      "en": "OpenAI document: fifteen percent of ChatGPT chats seek life advice"
+     },
+     "s": {
+      "nl": "Ongeveer de helft daarvan gaat over relaties en conflicten, meldt The New York Times.",
+      "en": "About half concern relationships and conflicts, The New York Times reports."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "The New York Times",
+     "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Antonelli wint in Qatar, Verstappen wordt vierde",
+      "en": "Antonelli wins in Qatar, Verstappen fourth"
+     },
+     "s": {
+      "nl": "Wereldkampioen Antonelli pakt zijn tiende zege van het jaar. Russell wordt tweede na schade aan zijn auto, Piastri derde.",
+      "en": "Champion Antonelli takes his tenth win of the year. Russell is second after car damage, Piastri third."
+     },
+     "i": {
+      "nl": "Verstappen sluit het seizoen zondag af in Abu Dhabi.",
+      "en": "Verstappen ends the season in Abu Dhabi on Sunday."
+     },
+     "src": "Formula 1",
+     "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
+    },
+    {
+     "h": {
+      "nl": "Timber redt punt voor Arsenal in topper tegen City, 2-2",
+      "en": "Timber earns Arsenal 2-2 draw with City"
+     },
+     "s": {
+      "nl": "Haaland en Enzo Fernández zetten City twee keer op voorsprong. Havertz en in minuut 83 Timber maken gelijk. Arsenal blijft zes punten voor.",
+      "en": "Haaland and Enzo Fernández twice put City ahead. Havertz and Timber in the 83rd minute equalise. Arsenal stay six points clear."
+     },
+     "i": {
+      "nl": "Jurriën Timber is de Nederlandse matchwinner van de middag.",
+      "en": "Jurriën Timber is the Dutch hero of the day."
+     },
+     "src": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/articles/match-report-arsenal-fight-back-190337495.html"
+    },
+    {
+     "h": {
+      "nl": "Klassieker eindigt in 1-1, Ferri mist strafschop voor Feyenoord",
+      "en": "Klassieker ends 1-1 as Ferri misses Feyenoord penalty"
+     },
+     "s": {
+      "nl": "Brandt scoorde vroeg voor Ajax, Valente maakte snel gelijk. Paes stopte de penalty. PSV profiteert als koploper.",
+      "en": "Brandt scored early for Ajax, Valente levelled quickly. Paes saved the penalty. Leaders PSV benefit."
+     },
+     "i": {
+      "nl": "Feyenoord zakt naar plek zes, drie punten achter nummer twee Ajax.",
+      "en": "Feyenoord drop to sixth, three points behind second-placed Ajax."
+     },
+     "src": "VI",
+     "url": "https://www.vi.nl/nieuws/feyenoord-laat-ajax-mede-door-gemiste-strafschop-ferri-ontsnappen"
+    },
+    {
+     "h": {
+      "nl": "Eigen goal van Frimpong kost Liverpool winst in derby tegen Everton",
+      "en": "Frimpong own goal costs Liverpool derby win at Everton"
+     },
+     "s": {
+      "nl": "Szoboszlai scoorde prachtig, maar Frimpong kopte een vrije trap in eigen doel. Liverpool blijft vierde.",
+      "en": "Szoboszlai scored a stunner, but Frimpong turned a free-kick into his own net. Liverpool stay fourth."
+     },
+     "i": {
+      "nl": "Ook Van Dijk kreeg een kans maar kopte over.",
+      "en": "Van Dijk also had a chance but headed over."
+     },
+     "src": "ESPN",
+     "url": "https://www.espn.co.uk/football/story/_/id/50632276/everton-liverpool-merseyside-derby-frimpong"
+    },
+    {
+     "h": {
+      "nl": "Márquez sluit MotoGP-loopbaan af met tweede plek in Valencia",
+      "en": "Márquez ends MotoGP career with second in Valencia"
+     },
+     "s": {
+      "nl": "De negenvoudig wereldkampioen eindigt zijn laatste race op het podium. Raúl Fernández wint de seizoensfinale.",
+      "en": "The nine-time world champion finishes his last race on the podium. Raúl Fernández wins the finale."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Crash.net",
+     "url": "https://www.crash.net/motogp/news/1111426/1/marc-marquez-finishes-second-final-motogp-race-valencia"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Beach Boys-zanger Mike Love op 85-jarige leeftijd overleden",
+      "en": "Beach Boys singer Mike Love dies at 85"
+     },
+     "s": {
+      "nl": "Love schreef mee aan hits als Good Vibrations, California Girls en Kokomo. Al Jardine is nu de enige nog levende oprichter.",
+      "en": "Love co-wrote Good Vibrations, California Girls and Kokomo. Al Jardine is now the only surviving founder."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641485-beach-boys-oprichter-en-zanger-mike-love-85-overleden"
+    },
+    {
+     "h": {
+      "nl": "Trump werkt aan wet om film- en tv-productie terug te halen naar de VS",
+      "en": "Trump working on law to bring film and TV production back to US"
+     },
+     "s": {
+      "nl": "Hollywood filmt steeds vaker in Canada, Groot-Brittannië en Australië. Onduidelijk is of het om heffingen gaat.",
+      "en": "Hollywood increasingly films in Canada, the UK and Australia. It is unclear whether tariffs are involved."
+     },
+     "i": {
+      "nl": "Europese producties en de Nederlandse filmsector kunnen geraakt worden bij heffingen.",
+      "en": "European productions and the Dutch film sector could be hit if tariffs follow."
+     },
+     "src": "Reuters",
+     "url": "https://www.forth.news/articles/ChYTjQH7NDzsdagsMFmoQ"
+    },
+    {
+     "h": {
+      "nl": "Britten met Netflix moeten mogelijk ook BBC-kijkgeld betalen",
+      "en": "UK Netflix viewers may have to pay BBC licence fee"
+     },
+     "s": {
+      "nl": "Volgens The Times kondigt de Britse cultuurminister dit voor kerst aan. Het plan stuit op felle kritiek.",
+      "en": "The Times says the UK culture secretary will announce this before Christmas. The plan faces fierce criticism."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "The Times",
+     "url": "https://www.thetimes.com/uk/media/article/netflix-viewers-pay-bbc-licence-fee-8jzj0ql68"
+    },
+    {
+     "h": {
+      "nl": "Wachten op GTA 6 voor pc geeft Red Dead Redemption 2 spelersrecord",
+      "en": "GTA 6 wait gives Red Dead Redemption 2 a Steam record"
+     },
+     "s": {
+      "nl": "Ruim honderdvijfduizend gelijktijdige spelers op Steam, mede door zeventig procent korting. Rockstar noemt nog geen pc-datum voor GTA 6.",
+      "en": "Over 105,000 concurrent Steam players, helped by a 75 percent discount. Rockstar has no PC date for GTA 6."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/"
+    },
+    {
+     "h": {
+      "nl": "Fortnite-evenement Out of Time geeft iedereen een Solid Gold-skin",
+      "en": "Fortnite's Out of Time event gives everyone a Solid Gold skin"
+     },
+     "s": {
+      "nl": "Wie meedoet krijgt willekeurig een gouden skin die je nog niet hebt. De precieze starttijd is nog niet bekend.",
+      "en": "Participants get a random Solid Gold skin they do not yet own. The exact start time is not yet known."
+     },
+     "i": {
+      "nl": "Houd het in-game nieuws in de gaten, mogelijk is het zaterdag 5 december.",
+      "en": "Watch in-game news, it may be Saturday 5 December."
+     },
+     "src": "GamesRadar",
+     "url": "https://www.gamesradar.com/games/fortnite/fortnite-out-of-time-event-will-give-everyone-a-solid-gold-skin-thats-even-rarer-than-the-pirate-token/"
+    }
+   ]
+  }
+ ]
+}
