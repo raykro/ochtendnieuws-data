@@ -1,14 +1,14 @@
 {
- "dateIso": "2026-12-01",
- "updated": "12:18",
+ "dateIso": "2026-12-02",
+ "updated": "17:44",
  "items": [
-  {"nl": "<b>07:55</b> Kim Jong-un op staatsbezoek in China, eerste sinds 1982", "en": "<b>07:55</b> Kim Jong-un on state visit to China, first since 1982"},
-  {"nl": "<b>06:53</b> Aanvragen energietoeslag nu open, met meer geld dan vorig jaar", "en": "<b>06:53</b> Energy bill support applications now open, with more money than last year"},
-  {"nl": "<b>06:05</b> Estland sluit grens met Rusland om sabotage te voorkomen", "en": "<b>06:05</b> Estonia closes Russian border to prevent sabotage"},
-  {"nl": "<b>17:00</b> Oranjevrouwen in Slovenië, WK-play-off. Return <b>za 18:00</b> in Utrecht", "en": "<b>17:00</b> Dutch women in Slovenia, World Cup play-off. Return leg <b>Sat 18:00</b> in Utrecht"},
-  {"nl": "<b>Vandaag</b> Jensen Huang verhoord door Huiscommissies over chips in China. <b>Do 16:00</b> openbare hoorzitting in de Senaat", "en": "<b>Today</b> Jensen Huang questioned by House committees on chips in China. <b>Thu 16:00</b> public Senate hearing"},
-  {"nl": "<b>17:30</b> AWS re:Invent: keynote van topman Matt Garman", "en": "<b>17:30</b> AWS re:Invent: keynote by CEO Matt Garman"},
-  {"nl": "<b>21:00</b> Premier League: Coventry tegen Ipswich. <b>Wo 21:15</b> Brentford tegen Arsenal, <b>wo 20:30</b> Liverpool tegen Sunderland", "en": "<b>21:00</b> Premier League: Coventry v Ipswich. <b>Wed 21:15</b> Brentford v Arsenal, <b>Wed 20:30</b> Liverpool v Sunderland"},
+  {"nl": "<b>Net binnen</b> Formateur Buma haalt deadline voor minderheidskabinet niet", "en": "<b>Just in</b> Formateur Buma will miss deadline for minority cabinet"},
+  {"nl": "<b>Net binnen</b> Iran: weer drie tankers op mijnen in Straat van Hormuz, olie stijgt", "en": "<b>Just in</b> Iran says three more tankers hit mines in Hormuz, oil rises"},
+  {"nl": "<b>Net binnen</b> Rob Trip stopt bij NOS Journaal, laatste uitzending 18 december", "en": "<b>Just in</b> Rob Trip leaves NOS Journaal, final broadcast on 18 December"},
+  {"nl": "<b>20:30</b> Premier League: Liverpool tegen Sunderland. <b>21:15</b> Brentford tegen Arsenal", "en": "<b>20:30</b> Premier League: Liverpool v Sunderland. <b>21:15</b> Brentford v Arsenal"},
+  {"nl": "<b>Do 16:00</b> Jensen Huang in openbare hoorzitting van de Amerikaanse Senaat", "en": "<b>Thu 16:00</b> Jensen Huang at public US Senate hearing"},
+  {"nl": "<b>Vr</b> Ministersoverleg in Parijs over aanpak Russische schaduwvloot", "en": "<b>Fri</b> Ministers meet in Paris on Russia's shadow fleet"},
+  {"nl": "<b>Za 18:00</b> Oranjevrouwen tegen Slovenië in Utrecht, return WK-play-off (heen 4-1)", "en": "<b>Sat 18:00</b> Dutch women v Slovenia in Utrecht, World Cup play-off return (first leg 4-1)"},
   {"nl": "<b>Di 8 dec 18:45</b> Champions League: Viking tegen Feyenoord", "en": "<b>Tue 8 Dec 18:45</b> Champions League: Viking v Feyenoord"}
  ]
 }

@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-02",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Rusland vernielt grote brug over de Dnjepr bij zware luchtaanval",
+      "en": "Russia destroys major Dnipro bridge in heavy air attack"
+     },
+     "s": {
+      "nl": "Bij Tsjerkasy stortte een deel van een brug van 1200 meter in. Oekraïne meldt bijna honderd drones en veertig raketten, zeker zes doden.",
+      "en": "Part of a 1,200-metre bridge collapsed near Cherkasy. Ukraine reports nearly 100 drones and 40 missiles, at least six dead."
+     },
+     "i": {
+      "nl": "Volgens NAVO-chef Rutte zijn de door bondgenoten betaalde Patriots afgeleverd, Nederland betaalt daaraan mee.",
+      "en": "NATO chief Rutte says ally-funded Patriots have been delivered; the Netherlands contributes."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641856-brug-over-dnjepr-ingestort-bij-zware-russische-aanvallen-op-oekraine"
+    },
+    {
+     "h": {
+      "nl": "Migrantenboot vergaan voor Mauritanië, zeker honderd doden",
+      "en": "Migrant boat sinks off Mauritania, at least 100 dead"
+     },
+     "s": {
+      "nl": "De boot met honderden mensen vertrok uit Senegal richting de Canarische Eilanden. Volgens de BBC kan het dodental oplopen tot boven de tweehonderd.",
+      "en": "The boat carrying hundreds left Senegal for the Canary Islands. The BBC says the toll may exceed 200."
+     },
+     "i": {
+      "nl": "De Atlantische route naar Spanje groeit hard en raakt direct het Europese migratiedebat.",
+      "en": "The Atlantic route to Spain is growing fast, feeding the EU migration debate."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641863-migrantenboot-gezonken-voor-kust-mauritanie-zeker-100-mensen-omgekomen"
+    },
+    {
+     "h": {
+      "nl": "EU-missie entert voor het eerst een schip van de Russische schaduwvloot",
+      "en": "EU mission boards a Russian shadow-fleet ship for the first time"
+     },
+     "s": {
+      "nl": "Missie Atalanta ging aan boord van een tanker zonder vlag in de Arabische Zee. Vrijdag overleggen ministers in Parijs over strengere controles.",
+      "en": "Operation Atalanta boarded a flagless tanker in the Arabian Sea. Ministers meet in Paris on Friday on tougher checks."
+     },
+     "i": {
+      "nl": "Ook voor de Noordzee is de schaduwvloot een sabotage- en milieurisico.",
+      "en": "The shadow fleet is also a sabotage and pollution risk in the North Sea."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641890-eu-missie-entert-voor-het-eerst-vermoedelijk-schip-van-russische-schaduwvloot"
+    },
+    {
+     "h": {
+      "nl": "VN-rapport: Israël en Hezbollah pleegden oorlogsmisdaden in Libanon",
+      "en": "UN report: Israel and Hezbollah committed war crimes in Lebanon"
+     },
+     "s": {
+      "nl": "Volgens VN-onderzoekers verwoestte Israël zonder militaire noodzaak zestig dorpen. Israël noemt het rapport prutswerk.",
+      "en": "UN investigators say Israel destroyed 60 villages without military necessity. Israel dismisses the report."
+     },
+     "i": {
+      "nl": "Het rapport kan een rol spelen bij zaken in Den Haag over oorlogsrecht.",
+      "en": "The report may feed into international law cases in The Hague."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641800-vn-rapport-toont-aan-israel-pleegde-oorlogsmisdaden-in-libanon"
+    },
+    {
+     "h": {
+      "nl": "Rusland deporteerde ruim 38.000 Oekraïense kinderen, blijkt uit onderzoek",
+      "en": "Russia deported over 38,000 Ukrainian children, research finds"
+     },
+     "s": {
+      "nl": "Yale telde 38.601 kinderen die naar Rusland of de Krim zijn gebracht, vaak voor heropvoeding in kampen. Het echte aantal ligt waarschijnlijk hoger.",
+      "en": "Yale counted 38,601 children taken to Russia or Crimea, often for re-education in camps. The real number is likely higher."
+     },
+     "i": {
+      "nl": "Het Strafhof in Den Haag heeft om deze deportaties een arrestatiebevel tegen Poetin uitstaan.",
+      "en": "The ICC in The Hague has an arrest warrant out for Putin over these deportations."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641778-rapport-rusland-deporteerde-38-601-kinderen-uit-oekraine-indoctrinatie-in-kampen"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Beleggingslegende Warren Buffett op 96-jarige leeftijd overleden",
+      "en": "Investing legend Warren Buffett dies at 96"
+     },
+     "s": {
+      "nl": "Berkshire Hathaway meldt dat hij vredig is overleden. Zijn kinderen moeten zijn resterende vermogen van zo'n 160 miljard dollar weggeven.",
+      "en": "Berkshire Hathaway says he died peacefully. His children are to give away his remaining fortune of about $160 billion."
+     },
+     "i": {
+      "nl": "Veel Nederlandse beleggers en pensioenfondsen hebben Berkshire in portefeuille.",
+      "en": "Many Dutch investors and pension funds hold Berkshire shares."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641897-bekende-amerikaanse-investeerder-en-filantroop-warren-buffett-96-overleden"
+    },
+    {
+     "h": {
+      "nl": "Nederlandse inflatie zakt naar 3,4 procent, Rabobank verwacht weer stijging",
+      "en": "Dutch inflation dips to 3.4%, Rabobank expects a rise again"
+     },
+     "s": {
+      "nl": "Lagere brandstofprijzen drukten de inflatie in november. Rabobank verwacht in januari ruim boven de vier procent, vooral door duurdere boodschappen.",
+      "en": "Lower fuel prices eased inflation in November. Rabobank expects well over 4% in January, mainly from pricier groceries."
+     },
+     "i": {
+      "nl": "Het minimumloon stijgt per 1 januari naar 15,29 euro per uur.",
+      "en": "The minimum wage rises to €15.29 an hour on 1 January."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641748-inflatie-zakt-in-november-iets-rabobank-verwacht-duurder-2027"
+    },
+    {
+     "h": {
+      "nl": "EU breidt CO2-heffing op import uit met ruim 400 producten",
+      "en": "EU extends carbon border levy to over 400 more products"
+     },
+     "s": {
+      "nl": "Vanaf 2028 vallen ook licht bewerkte producten zoals auto-onderdelen van staal onder de heffing. Zo kunnen importeurs de regel niet meer ontwijken.",
+      "en": "From 2028, lightly processed goods such as steel car parts are covered too, closing a loophole."
+     },
+     "i": {
+      "nl": "Nederlandse importeurs en maakbedrijven krijgen te maken met extra administratie en kosten.",
+      "en": "Dutch importers and manufacturers face extra paperwork and costs."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641810-co2-belasting-voor-import-niet-europese-producten-wordt-uitgebreid"
+    },
+    {
+     "h": {
+      "nl": "Eneco schroeft klimaatdoel terug: nul uitstoot in 2035 niet haalbaar",
+      "en": "Eneco scales back climate goal: zero emissions by 2035 not feasible"
+     },
+     "s": {
+      "nl": "Het energiebedrijf mikt nu op 75 procent minder uitstoot. Topman Hagens wijst op geopolitiek en hoge kosten van de laatste stap.",
+      "en": "The energy firm now targets a 75% cut. CEO Hagens cites geopolitics and the high cost of the final step."
+     },
+     "i": {
+      "nl": "Een van de grootste Nederlandse energieleveranciers zet daarmee een rem op zijn klimaatbelofte.",
+      "en": "One of the largest Dutch energy suppliers is slowing its climate pledge."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641759-eneco-stelt-klimaatdoel-naar-beneden-bij-nul-uitstoot-niet-realistisch"
+    },
+    {
+     "h": {
+      "nl": "Akkoord in het streekvervoer, stakingen van deze week gaan niet door",
+      "en": "Deal in regional transport, this week's strikes called off"
+     },
+     "s": {
+      "nl": "Buschauffeurs krijgen ruim 9,5 procent erbij over twee jaar. De leden van FNV en CNV moeten nog instemmen.",
+      "en": "Bus drivers get just over 9.5% over two years. FNV and CNV members still need to approve."
+     },
+     "i": {
+      "nl": "Donderdag en vrijdag rijden de streekbussen van onder meer Arriva en Transdev gewoon.",
+      "en": "Regional buses from Arriva, Transdev and others run normally on Thursday and Friday."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641794-cao-akkoord-in-het-streekvervoer-stakingen-van-de-baan"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Jensen Huang verhoord door Congres over Nvidia-chips voor China",
+      "en": "Congress questions Jensen Huang over Nvidia chips reaching China"
+     },
+     "s": {
+      "nl": "Centraal staat zijn relatie met een Singaporese chipkoper die banden met Chinese diensten zou hebben. Donderdag volgt een openbare hoorzitting in de Senaat.",
+      "en": "The focus is his tie to a Singapore chip buyer allegedly linked to Chinese intelligence. A public Senate hearing follows Thursday."
+     },
+     "i": {
+      "nl": "Het Congres wil strengere exportregels die ook ASML kunnen raken.",
+      "en": "Congress wants tighter export rules that could also hit ASML."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641812-heeft-huang-nationale-veiligheid-in-gevaar-gebracht-topman-getuigt-voor-kritisch-congres"
+    },
+    {
+     "h": {
+      "nl": "Amazon lanceert open AI-model Ergo en regels voor AI-agents",
+      "en": "Amazon launches open AI model Ergo and controls for AI agents"
+     },
+     "s": {
+      "nl": "Op re:Invent toonde AWS het open model Ergo voor code en agents, plus Greenlight om agentgedrag af te dwingen en eigen identiteiten voor agents.",
+      "en": "At re:Invent AWS showed the open Ergo model for code and agents, plus Greenlight to enforce agent behaviour and identities for agents."
+     },
+     "i": {
+      "nl": "Voor MKB-klanten wordt veilig agentbeheer een concreet verkoopargument.",
+      "en": "For SME clients, safe agent governance becomes a concrete selling point."
+     },
+     "src": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-unveils-ergo-ai-031226734.html"
+    },
+    {
+     "h": {
+      "nl": "AWS komt met eigen AI-kantoorapps en daagt Copilot uit",
+      "en": "AWS launches its own AI office apps, challenging Copilot"
+     },
+     "s": {
+      "nl": "Quick Docs verschijnt deze maand als preview, Sheets en Slides volgen in januari. AI-agents bewerken bestanden direct, ook Word- en Excel-bestanden.",
+      "en": "Quick Docs arrives in preview this month, Sheets and Slides in January. AI agents edit files directly, including Word and Excel."
+     },
+     "i": {
+      "nl": "Microsoft-partners krijgen er een concurrent bij in de strijd om de AI-werkplek.",
+      "en": "Microsoft partners face a new rival in the AI workplace battle."
+     },
+     "src": "The Decoder",
+     "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/"
+    },
+    {
+     "h": {
+      "nl": "Nvidia verplicht buitenlandse cloudklanten tot locatiecontrole van chips",
+      "en": "Nvidia requires foreign cloud clients to track chip locations"
+     },
+     "s": {
+      "nl": "Niet-Amerikaanse cloudaanbieders moeten software draaien die kan helpen aantonen waar gpu's staan. Nvidia stelt ook nieuwe compliance-topmannen aan.",
+      "en": "Non-US cloud providers must run software that helps verify where GPUs are. Nvidia also adds compliance executives."
+     },
+     "i": {
+      "nl": "Ook Europese AI-clouds en datacenters vallen onder deze eis.",
+      "en": "European AI clouds and data centres are covered too."
+     },
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+    },
+    {
+     "h": {
+      "nl": "Google laat gebruikers AI-training weigeren zonder zoekgeschiedenis uit te zetten",
+      "en": "Google lets users refuse AI training without disabling search history"
+     },
+     "s": {
+      "nl": "Na kritiek komt er een aparte schakelaar. Die wordt de komende maanden wereldwijd uitgerold.",
+      "en": "After criticism, a separate switch is coming, rolling out globally in the coming months."
+     },
+     "i": {
+      "nl": "Nederlandse gebruikers kunnen straks hun privacy regelen zonder hun geschiedenis te verliezen.",
+      "en": "Dutch users will be able to protect privacy without losing their history."
+     },
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Oranjevrouwen winnen met 4-1 in Slovenië en staan vlak bij het WK",
+      "en": "Dutch women win 4-1 in Slovenia, close to the World Cup"
+     },
+     "s": {
+      "nl": "Wilms en Van de Donk scoorden, Beerensteyn maakte er twee. Zaterdag volgt de return in Utrecht.",
+      "en": "Wilms and Van de Donk scored, Beerensteyn got two. The return leg is Saturday in Utrecht."
+     },
+     "i": {
+      "nl": "Een goed resultaat zaterdag betekent een ticket voor het WK van 2027.",
+      "en": "A good result on Saturday means a ticket to the 2027 World Cup."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641855-oranje-zet-reuzenstap-naar-wk-2027-met-ruime-zege-in-slovenie-1-4-zaterdag-return"
+    },
+    {
+     "h": {
+      "nl": "Arsenal blijft ruim koploper, vanavond uit bij Brentford",
+      "en": "Arsenal stay clear at the top, away at Brentford tonight"
+     },
+     "s": {
+      "nl": "Arsenal heeft 29 punten, zes meer dan City, na 2-2 in de topper waarin Timber scoorde. Coventry won gisteren met 2-0 van Ipswich.",
+      "en": "Arsenal have 29 points, six more than City, after a 2-2 in which Timber scored. Coventry beat Ipswich 2-0 last night."
+     },
+     "i": {
+      "nl": "Jurriën Timber is met zijn goal tegen City een vaste kracht bij de koploper.",
+      "en": "Jurrien Timber is a key man for the leaders after his goal against City."
+     },
+     "src": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/premier-league/results.html"
+    },
+    {
+     "h": {
+      "nl": "Manchester United zet ook directeur voetbalzaken Wilcox aan de kant",
+      "en": "Manchester United also part ways with football director Wilcox"
+     },
+     "s": {
+      "nl": "United staat voorlaatste met acht punten uit twaalf duels. Nieuwe trainer Pochettino verloor zijn eerste twee competitieduels met 4-0.",
+      "en": "United are second from bottom with eight points from twelve games. New coach Pochettino lost his first two league games 4-0."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641838-ook-directeur-voetbalzaken-weg-bij-manchester-united-na-kritiek-op-selectie"
+    },
+    {
+     "h": {
+      "nl": "Frenkie de Jong opnieuw geblesseerd, rest van het jaar uit",
+      "en": "Frenkie de Jong injured again, out for the rest of the year"
+     },
+     "s": {
+      "nl": "De middenvelder van Barcelona heeft een kuitblessure. Eerder miste hij al 109 dagen met een knieblessure.",
+      "en": "The Barcelona midfielder has a calf injury, after earlier missing 109 days with a knee problem."
+     },
+     "i": {
+      "nl": "Een nieuwe zorg voor Oranje met het oog op het voorjaar.",
+      "en": "Another worry for the Dutch national team ahead of spring."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641790-nieuwe-blessure-houdt-de-jong-rest-van-kalenderjaar-aan-de-kant-bij-barcelona"
+    },
+    {
+     "h": {
+      "nl": "Engeland van Sarina Wiegman wint met 4-0 van Oekraïne",
+      "en": "Sarina Wiegman's England beat Ukraine 4-0"
+     },
+     "s": {
+      "nl": "Stanway scoorde twee keer in de eerste WK-play-off. Zaterdag volgt de return op Wembley.",
+      "en": "Stanway scored twice in the first World Cup play-off. The return is Saturday at Wembley."
+     },
+     "i": {
+      "nl": "De Haagse bondscoach staat met Engeland net als Oranje op de drempel van het WK.",
+      "en": "The Dutch coach and England, like the Netherlands, are on the brink of the World Cup."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641876-wiegman-met-engelsen-stap-dichter-bij-wk-na-ruime-zege-op-oekraine"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Acteur Michael Caine op 93-jarige leeftijd overleden",
+      "en": "Actor Michael Caine dies at 93"
+     },
+     "s": {
+      "nl": "De Britse tweevoudig Oscarwinnaar speelde in ruim honderd films, van Alfie en The Italian Job tot Alfred in Nolans Batman-films.",
+      "en": "The two-time Oscar winner made over 100 films, from Alfie and The Italian Job to Alfred in Nolan's Batman films."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641837-britse-acteur-en-tweevoudig-oscarwinnaar-michael-caine-93-overleden"
+    },
+    {
+     "h": {
+      "nl": "The Outer Worlds 2 vandaag in Game Pass",
+      "en": "The Outer Worlds 2 joins Game Pass today"
+     },
+     "s": {
+      "nl": "Microsoft zet deze maand ook Schedule I, The Precinct en Doki Doki Literature Club Plus in Game Pass.",
+      "en": "Microsoft also adds Schedule I, The Precinct and Doki Doki Literature Club Plus this month."
+     },
+     "i": {
+      "nl": "Speel je via Game Pass, dan heb je de komende weken genoeg nieuws.",
+      "en": "Game Pass players have plenty of new titles in the coming weeks."
+     },
+     "src": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/game-pass-adds-there-are-no-ghosts-at-the-grand-schedule-i-doki-doki-literature-club-plus-and-more-in-early-to-mid-december"
+    },
+    {
+     "h": {
+      "nl": "Nieuwe Kirby-game verschijnt op 4 maart op Switch 2",
+      "en": "New Kirby game launches 4 March on Switch 2"
+     },
+     "s": {
+      "nl": "Kirby and the World Beyond is een groot 3D-avontuur. De fysieke versie bevat alleen een downloadsleutel.",
+      "en": "Kirby and the World Beyond is a large 3D adventure. The physical version only contains a download key."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/kirby-and-the-world-beyond-launches-march-4-2027"
+    },
+    {
+     "h": {
+      "nl": "Netflix beboet in Italië om grap met het beeld van David",
+      "en": "Netflix fined in Italy over joke with Michelangelo's David"
+     },
+     "s": {
+      "nl": "Een hof legde 420.000 euro boete op voor een scène in 6 Underground zonder toestemming. De film is in Italië offline gehaald.",
+      "en": "A court imposed a €420,000 fine over an unauthorised scene in 6 Underground. The film was pulled in Italy."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641758-netflix-krijgt-boete-in-italie-vanwege-grap-over-piemel-michelangelo-s-david"
+    },
+    {
+     "h": {
+      "nl": "Rob Trip neemt afscheid van het NOS Journaal",
+      "en": "Rob Trip says farewell to the NOS evening news"
+     },
+     "s": {
+      "nl": "Na zeventien jaar gaat de presentator met pensioen. Zijn laatste Achtuurjournaal is op 18 december.",
+      "en": "After seventeen years the anchor retires. His last 8 o'clock news is on 18 December."
+     },
+     "i": {
+      "nl": "Een vertrouwd gezicht verdwijnt van de Nederlandse televisie.",
+      "en": "A familiar face leaves Dutch television."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641791-nos-journaal-van-20-uur-neemt-afscheid-van-rob-trip-presentator-gaat-met-pensioen"
+    }
+   ]
+  }
+ ]
+}
