@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-03",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Zware Russische aanvallen op Kyiv, tien doden en Duitse ambassade geraakt",
+      "en": "Heavy Russian strikes on Kyiv kill ten and hit German embassy"
+     },
+     "s": {
+      "nl": "Bij nieuwe Russische aanvallen vielen in Kyiv minstens tien doden en tientallen gewonden. Ook de Duitse ambassade werd geraakt, het personeel bleef ongedeerd.",
+      "en": "New Russian strikes killed at least ten people in Kyiv and injured dozens. The German embassy was also hit; staff were unharmed."
+     },
+     "i": {
+      "nl": "Vorige maand liep ook de Nederlandse ambassade in Kyiv schade op.",
+      "en": "The Dutch embassy in Kyiv was also damaged last month."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641994-zware-russische-aanvallen-gaan-door-tien-doden-in-kyiv-en-duitse-ambassade-geraakt"
+    },
+    {
+     "h": {
+      "nl": "Houthi-raket onderschept boven Riyad, brokstukken verwonden vier mensen",
+      "en": "Houthi missile intercepted over Riyadh, debris injures four"
+     },
+     "s": {
+      "nl": "Brokstukken van een onderschepte kruisraket troffen een kantoortoren in Riyad. De strijd tussen Saoedi-Arabië en de Houthi's laait al maanden op rond de Rode Zee.",
+      "en": "Debris from an intercepted cruise missile hit an office tower in Riyadh. Fighting between Saudi Arabia and the Houthis has escalated for months around the Red Sea."
+     },
+     "i": {
+      "nl": "Onrust rond de Rode Zee en Hormuz houdt olie en scheepvaart naar Rotterdam duur.",
+      "en": "Unrest around the Red Sea and Hormuz keeps oil and shipping to Rotterdam expensive."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642031-houthi-raket-onderschept-boven-riyad-vier-gewonden-door-brokstukken"
+    },
+    {
+     "h": {
+      "nl": "Israëlische oppositieleider Eisenkot smeedt blok, maar heeft nog geen meerderheid",
+      "en": "Israeli opposition leader Eisenkot forms bloc but lacks a majority"
+     },
+     "s": {
+      "nl": "Eisenkot vormt met Bennett, Lapid, Golan en Lieberman een blok van 48 zetels. Voor een regering heeft hij mogelijk steun nodig van Arabische of ultraorthodoxe partijen.",
+      "en": "Eisenkot has formed a 48-seat bloc with Bennett, Lapid, Golan and Lieberman. To govern he may need backing from Arab or ultra-Orthodox parties."
+     },
+     "i": {
+      "nl": "Een nieuwe Israëlische regering kan de toon van het Nederlandse Midden-Oostendebat veranderen.",
+      "en": "A new Israeli government could shift the tone of the Dutch Middle East debate."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641998-eisenkot-rond-met-eigen-blok-maar-weg-naar-nieuwe-israelische-regering-kent-nog-hobbels"
+    },
+    {
+     "h": {
+      "nl": "Emiraten stappen uit overleg over einde van de oorlog in Sudan",
+      "en": "UAE quits talks on ending the war in Sudan"
+     },
+     "s": {
+      "nl": "De Emiraten verlaten het overleg met de VS, Saoedi-Arabië en Egypte. De VN beschuldigen het land van steun aan de RSF-milities, wat het ontkent.",
+      "en": "The UAE is leaving talks with the US, Saudi Arabia and Egypt. The UN accuses it of backing the RSF militia, which it denies."
+     },
+     "i": {
+      "nl": "Nederland is een grote donor van noodhulp aan Sudan, waar 13 miljoen mensen op de vlucht zijn.",
+      "en": "The Netherlands is a major aid donor to Sudan, where 13 million people have fled their homes."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642021-emiraten-trekken-zich-terug-uit-gesprekken-over-einde-aan-oorlog-in-sudan"
+    },
+    {
+     "h": {
+      "nl": "Gifgasgeneraal van Assad vanuit Libanon uitgeleverd aan Frankrijk",
+      "en": "Assad's chemical weapons general extradited from Lebanon to France"
+     },
+     "s": {
+      "nl": "Bassam al-Hassan wordt medeverantwoordelijk gehouden voor de sarinaanval in Ghouta in 2013. Frankrijk zocht hem al sinds 2023 voor oorlogsmisdaden.",
+      "en": "Bassam al-Hassan is held partly responsible for the 2013 sarin attack in Ghouta. France had sought him for war crimes since 2023."
+     },
+     "i": {
+      "nl": "Nederland voert samen met Canada een zaak tegen Syrië over marteling bij het Internationaal Gerechtshof.",
+      "en": "The Netherlands and Canada have a torture case against Syria at the International Court of Justice."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642026-ontsnapte-gifgasgeneraal-van-assad-vanuit-libanon-uitgeleverd-aan-frankrijk"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Olieprijs stijgt opnieuw na nieuwe tankerincidenten bij Hormuz",
+      "en": "Oil rises again after new tanker incidents near Hormuz"
+     },
+     "s": {
+      "nl": "Iran meldt dat twee tankers in brand vlogen na het raken van mijnen. Brent steeg naar ruim 95 dollar per vat, de tweede stijging op rij.",
+      "en": "Iran says two tankers caught fire after hitting mines. Brent rose above 95 dollars a barrel, a second straight gain."
+     },
+     "i": {
+      "nl": "Duurdere olie werkt door in benzine, energie en de Nederlandse inflatie.",
+      "en": "Pricier oil feeds into Dutch fuel, energy bills and inflation."
+     },
+     "src": "Nation Thailand",
+     "url": "https://www.nationthailand.com/news/world/40074201"
+    },
+    {
+     "h": {
+      "nl": "Spannende maand voor 2 miljoen gepensioneerden door schommelende beurzen",
+      "en": "Tense month for 2 million Dutch pensioners as markets swing"
+     },
+     "s": {
+      "nl": "Zo'n 37 fondsen stappen over op het nieuwe pensioenstelsel. De dekkingsgraad op 31 december bepaalt hoeveel pensioenen stijgen, mogelijk 12 tot 25 procent.",
+      "en": "Some 37 funds switch to the new pension system. Funding levels on 31 December decide how much pensions rise, possibly 12 to 25 percent."
+     },
+     "i": {
+      "nl": "Een beursdip in december kan direct schelen in je pensioenverhoging.",
+      "en": "A December market dip could directly cut pension increases."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641916-spannende-maand-voor-2-miljoen-gepensioneerden-door-schommelende-beurskoersen"
+    },
+    {
+     "h": {
+      "nl": "KLM stopt met vluchten op Belgrado door sancties tegen Russische olie",
+      "en": "KLM to stop Belgrade flights over sanctions on Russian oil"
+     },
+     "s": {
+      "nl": "KLM kan in Belgrado niet tanken, omdat de lokale oliemaatschappij onder Amerikaanse sancties valt. Eind maart stopt de route.",
+      "en": "KLM cannot refuel in Belgrade because the local oil company is under US sanctions. The route ends in late March."
+     },
+     "i": {
+      "nl": "Air Serbia blijft minstens dagelijks tussen Amsterdam en Belgrado vliegen.",
+      "en": "Air Serbia will still fly at least daily between Amsterdam and Belgrade."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641992-klm-stopt-met-vluchten-op-belgrado-om-sancties-tegen-russische-oliebedrijven"
+    },
+    {
+     "h": {
+      "nl": "NS haalt treinen uit dienst omdat ze te vies zijn door schoonmaakstaking",
+      "en": "NS pulls trains from service as cleaners' strike leaves them too dirty"
+     },
+     "s": {
+      "nl": "De schoonmakers staken al ruim drie weken voor betere lonen en arbeidsvoorwaarden. NS heeft zo'n tien treinen uit de dienstregeling gehaald.",
+      "en": "Cleaners have been striking for over three weeks for better pay and conditions. NS has taken about ten trains out of service."
+     },
+     "i": {
+      "nl": "Reizigers kunnen kortere of minder schone treinen verwachten.",
+      "en": "Travellers may face shorter or dirtier trains."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641952-ns-haalt-treinen-uit-dienstregeling-omdat-ze-te-vies-zijn-door-staking-schoonmakers"
+    },
+    {
+     "h": {
+      "nl": "Jio en Accenture starten AI-bedrijf van 480 miljoen dollar",
+      "en": "Jio and Accenture launch 480 million dollar AI venture"
+     },
+     "s": {
+      "nl": "Het Indiase Jio en Accenture bouwen samen autonome AI-diensten voor bedrijven. Ze richten zich eerst op klanten in telecom, retail en energie in de VS en Europa.",
+      "en": "India's Jio and Accenture will build autonomous AI services for companies, first targeting telecom, retail and energy clients in the US and Europe."
+     },
+     "i": {
+      "nl": "Meer concurrentie voor AI-adviseurs die Europese bedrijven bedienen.",
+      "en": "More competition for AI consultants serving European firms."
+     },
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Nederlands bedrijf Icecat sleept OpenAI voor de rechter en eist 155 miljoen",
+      "en": "Dutch firm Icecat sues OpenAI for 155 million euros"
+     },
+     "s": {
+      "nl": "Icecat stelt dat ChatGPT is getraind op zijn productdatabase zonder licentie. OpenAI zegt binnen de wet te hebben gehandeld.",
+      "en": "Icecat says ChatGPT was trained on its product database without a licence. OpenAI says it acted lawfully."
+     },
+     "i": {
+      "nl": "Het is de eerste Nederlandse rechtszaak tegen OpenAI, met mogelijk gevolgen voor datarechten van bedrijven.",
+      "en": "It is the first Dutch lawsuit against OpenAI, with possible consequences for companies' data rights."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641948-voor-het-eerst-sleept-nederlands-bedrijf-openai-voor-rechter-eist-155-miljoen"
+    },
+    {
+     "h": {
+      "nl": "Klantgegevens van HEMA en Hornbach gelekt na hack bij reviewbedrijf",
+      "en": "HEMA and Hornbach customer data leaked after hack at review firm"
+     },
+     "s": {
+      "nl": "Hackers braken in bij Bazaarvoice, dat reviewverzoeken verstuurt. Bij HEMA gaat het om online bestellingen tussen 10 september en 22 oktober, zonder wachtwoorden of betaalgegevens.",
+      "en": "Hackers breached Bazaarvoice, which sends review requests. At HEMA it concerns online orders between 10 September and 22 October, without passwords or payment data."
+     },
+     "i": {
+      "nl": "Let op phishingmails die verwijzen naar een recente bestelling.",
+      "en": "Watch out for phishing emails referring to a recent order."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642009-gegevens-klanten-hema-en-hornbach-op-straat-na-hack-bij-softwarebedrijf"
+    },
+    {
+     "h": {
+      "nl": "Nvidia-baas Huang geeft na elf uur verhoor toe dat chips in China belandden",
+      "en": "Nvidia boss Huang admits after eleven-hour hearing that chips reached China"
+     },
+     "s": {
+      "nl": "Tijdens een kritisch verhoor in het Amerikaanse Congres erkende Huang dat Nvidia-chips via omwegen in China zijn beland.",
+      "en": "During a tough hearing in the US Congress, Huang acknowledged Nvidia chips reached China through detours."
+     },
+     "i": {
+      "nl": "Strengere Amerikaanse chipregels kunnen ook ASML raken.",
+      "en": "Tighter US chip rules could also hit ASML."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641918-nvidia-baas-elf-uur-verhoord-in-congres-geeft-toe-dat-chips-naar-china-zijn-doorgesluisd"
+    },
+    {
+     "h": {
+      "nl": "AWS en Anthropic brengen topmodellen naar het eigen datacenter van klanten",
+      "en": "AWS and Anthropic bring frontier models to customers' own data centres"
+     },
+     "s": {
+      "nl": "Via de AI Factories van AWS kunnen bedrijven Claude op locatie draaien. Daarnaast komen Claude Managed Agents in bèta op Amazon Bedrock.",
+      "en": "Through AWS AI Factories companies can run Claude on premises. Claude Managed Agents also arrive in beta on Amazon Bedrock."
+     },
+     "i": {
+      "nl": "Voor bedrijven met strenge privacyeisen wordt een alternatief voor Microsoft-cloud-AI concreter.",
+      "en": "For privacy-sensitive companies, an alternative to Microsoft cloud AI becomes more concrete."
+     },
+     "src": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/02/aws-and-anthropic-bring-frontier-ai-to-customers-on-premises-environments/"
+    },
+    {
+     "h": {
+      "nl": "EU verbiedt apps die mensen met AI digitaal uitkleden",
+      "en": "EU bans AI apps that digitally undress people"
+     },
+     "s": {
+      "nl": "Het verbod in de AI-verordening gaat deze maand in. Aanbieders riskeren boetes tot 35 miljoen euro.",
+      "en": "The ban under the AI Act takes effect this month. Providers risk fines of up to 35 million euros."
+     },
+     "i": {
+      "nl": "Ook in Nederland moeten zulke apps uit de appwinkels verdwijnen.",
+      "en": "Such apps must also disappear from Dutch app stores."
+     },
+     "src": "TNW",
+     "url": "https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Arsenal speelt gelijk bij Brentford, voorsprong slinkt tot vier punten",
+      "en": "Arsenal draw at Brentford, lead cut to four points"
+     },
+     "s": {
+      "nl": "Eze zette Arsenal op voorsprong, maar Ouattara maakte twee minuten voor tijd gelijk: 1-1. Arsenal heeft 30 punten, Manchester City volgt met 26.",
+      "en": "Eze put Arsenal ahead but Ouattara equalised two minutes from time: 1-1. Arsenal have 30 points, Manchester City 26."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50666720/premier-league-reaction-results-man-united-lose"
+    },
+    {
+     "h": {
+      "nl": "City en Liverpool winnen, Chelsea draait duel met Palace in blessuretijd om",
+      "en": "City and Liverpool win, Chelsea turn Palace game around in stoppage time"
+     },
+     "s": {
+      "nl": "City won met 2-0 van Leeds. Barcola besliste Liverpool tegen Sunderland laat, en Chelsea won met twee goals in de extra tijd met 2-1 van Palace.",
+      "en": "City beat Leeds 2-0. Barcola settled Liverpool's win over Sunderland late, and Chelsea beat Palace 2-1 with two stoppage-time goals."
+     },
+     "i": {
+      "nl": "Liverpool is nu derde en ontvangt volgende week Porto in de Champions League.",
+      "en": "Liverpool are now third and host Porto in the Champions League next week."
+     },
+     "src": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50666720/premier-league-reaction-results-man-united-lose"
+    },
+    {
+     "h": {
+      "nl": "Manchester United verliest opnieuw, nu met 2-1 bij Newcastle",
+      "en": "Manchester United lose again, 2-1 at Newcastle"
+     },
+     "s": {
+      "nl": "Harvey Barnes scoorde twee keer voor Newcastle, Luke Shaw deed iets terug. De crisis bij United, dat net zijn voetbaldirecteur ontsloeg, houdt aan.",
+      "en": "Harvey Barnes scored twice for Newcastle; Luke Shaw pulled one back. The crisis at United, which just fired its football director, continues."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50666720/premier-league-reaction-results-man-united-lose"
+    },
+    {
+     "h": {
+      "nl": "Verstappen jaagt in Abu Dhabi op record als slot van het F1-seizoen",
+      "en": "Verstappen chases record in Abu Dhabi season finale"
+     },
+     "s": {
+      "nl": "Kampioen is Kimi Antonelli, maar Verstappen kan als eerste zes keer winnen op Yas Marina. Red Bull strijdt met McLaren om plek drie bij de constructeurs.",
+      "en": "Kimi Antonelli is champion, but Verstappen can become the first to win six times at Yas Marina. Red Bull fight McLaren for third among constructors."
+     },
+     "i": {
+      "nl": "Zondag de laatste race van het jaar voor de Nederlandse fans.",
+      "en": "Sunday is the last race of the year for Dutch fans."
+     },
+     "src": "Malay Mail",
+     "url": "https://www.malaymail.com/news/sports/2026/12/03/one-last-race-one-big-prize-verstappen-chases-history-in-abu-dhabi/245726"
+    },
+    {
+     "h": {
+      "nl": "OM eist in hoger beroep 8,5 jaar cel tegen oud-voetballer Promes",
+      "en": "Prosecutors seek 8.5 years on appeal for ex-footballer Promes"
+     },
+     "s": {
+      "nl": "Het OM vraagt in hoger beroep 8,5 jaar celstraf tegen de voormalig Oranje-international. De uitspraak volgt later.",
+      "en": "Prosecutors are seeking 8.5 years in prison on appeal for the former Dutch international. A verdict follows later."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641954-om-eist-in-hoger-beroep-8-5-jaar-cel-tegen-oud-voetballer-promes"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Fortnite stopt met hoofdstukken, Fortnite Infinite start zaterdag met nieuwe map",
+      "en": "Fortnite drops chapters, Fortnite Infinite starts Saturday with new map"
+     },
+     "s": {
+      "nl": "Na het live-event Out of Time begint Season 1 van Fortnite Infinite op een nieuwe map. Ook de Fortnite Crew verandert die dag.",
+      "en": "After the Out of Time live event, Fortnite Infinite Season 1 starts on a new map. Fortnite Crew changes the same day."
+     },
+     "i": {
+      "nl": "Het live-event begint zaterdag om 20:00 Nederlandse tijd.",
+      "en": "The live event starts Saturday at 20:00 Dutch time."
+     },
+     "src": "GGRecon",
+     "url": "https://www.ggrecon.com/articles/fortnite-infinite-season-1-december-5/"
+    },
+    {
+     "h": {
+      "nl": "Bruno Mars en Moët Dat Nou meest gestreamd in Nederland op Spotify",
+      "en": "Bruno Mars and Moët Dat Nou most streamed in the Netherlands on Spotify"
+     },
+     "s": {
+      "nl": "Volgens Spotify Wrapped was I Just Might het populairste nummer. Moët Dat Nou van Robert van Hemert en Donnie was met 34,7 miljoen streams het grootste Nederlandse nummer.",
+      "en": "Spotify Wrapped names I Just Might the top song. Moët Dat Nou by Robert van Hemert and Donnie was the biggest Dutch track with 34.7 million streams."
+     },
+     "i": {
+      "nl": "Lil Kleine, Frenna en Ronnie Flex waren de meest beluisterde Nederlandse artiesten.",
+      "en": "Lil Kleine, Frenna and Ronnie Flex were the most played Dutch artists."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2641963-van-nederlandse-rappers-tot-michael-jackson-dit-luisterde-nederland-op-spotify"
+    },
+    {
+     "h": {
+      "nl": "Bankzitters hebben de meest bekeken Nederlandse YouTube-video van het jaar",
+      "en": "Bankzitters top Dutch YouTube video of the year"
+     },
+     "s": {
+      "nl": "In de winnende video gamen de vijf weer een dag. FrankVD staat tweede met een reportage uit Siberië.",
+      "en": "In the winning video the five game for a day again. FrankVD is second with a report from Siberia."
+     },
+     "i": {
+      "nl": "Met StukTV en Pointer staan meer Nederlandse makers in de top tien.",
+      "en": "StukTV and Pointer put more Dutch creators in the top ten."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642022-video-van-de-bankzitters-trok-dit-jaar-meeste-nederlandse-kijkers-op-youtube"
+    },
+    {
+     "h": {
+      "nl": "Saxofonist Maceo Parker, bekend van James Brown en Prince, overleden",
+      "en": "Saxophonist Maceo Parker, known for James Brown and Prince, dies"
+     },
+     "s": {
+      "nl": "Parker werd 83. Hij was jarenlang de vaste solist van James Brown en speelde later met Parliament, Prince en de Red Hot Chili Peppers.",
+      "en": "Parker was 83. He was James Brown's featured soloist for years and later played with Parliament, Prince and the Red Hot Chili Peppers."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642012-saxofonist-maceo-parker-83-overleden-trad-op-met-james-brown-en-prince"
+    },
+    {
+     "h": {
+      "nl": "Fatherland van Pawlikowski is volgens Sight and Sound de beste film van 2026",
+      "en": "Pawlikowski's Fatherland named best film of 2026 by Sight and Sound"
+     },
+     "s": {
+      "nl": "Het Britse filmblad zet het Cannes-winnende drama over Thomas Mann bovenaan zijn jaarlijst. Project Hail Mary werd door de National Board of Review tot beste film gekozen.",
+      "en": "The British film magazine tops its annual list with the Cannes-winning Thomas Mann drama. The National Board of Review picked Project Hail Mary as best film."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Deadline",
+     "url": "https://deadline.com/2026/12/pawel-pawlikowski-fatherland-sight-sound-2026-best-films-1237238169/"
+    }
+   ]
+  }
+ ]
+}
