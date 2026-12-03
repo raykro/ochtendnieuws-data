@@ -1,13 +1,38 @@
 {
  "dateIso": "2026-12-03",
- "updated": "07:30",
+ "updated": "12:18",
  "items": [
-  {"nl": "<b>21:00</b> KNVB-beker: Ajax tegen FC Den Bosch. Eerder: Emmen tegen Utrecht (18:45)", "en": "<b>21:00</b> Dutch Cup: Ajax v FC Den Bosch. Earlier: Emmen v Utrecht (18:45)"},
-  {"nl": "<b>Vr</b> Ministersoverleg in Parijs over aanpak Russische schaduwvloot", "en": "<b>Fri</b> Ministers meet in Paris on Russia's shadow fleet"},
-  {"nl": "<b>Za 18:00</b> Oranjevrouwen tegen Slovenië in Utrecht, return WK-play-off (heen 4-1)", "en": "<b>Sat 18:00</b> Dutch women v Slovenia in Utrecht, World Cup play-off return (first leg 4-1)"},
-  {"nl": "<b>Za 20:00</b> Fortnite live-event Out of Time, daarna start Fortnite Infinite", "en": "<b>Sat 20:00</b> Fortnite live event Out of Time, then Fortnite Infinite begins"},
-  {"nl": "<b>Zo</b> Formule 1: slotrace in Abu Dhabi, Verstappen jaagt op zesde zege daar", "en": "<b>Sun</b> Formula 1 finale in Abu Dhabi, Verstappen chases sixth win there"},
-  {"nl": "<b>Di 8 dec</b> Champions League: Viking tegen Feyenoord (18:45), Barcelona tegen Man City (21:00)", "en": "<b>Tue 8 Dec</b> Champions League: Viking v Feyenoord (18:45), Barcelona v Man City (21:00)"},
-  {"nl": "<b>Wo 9 dec 21:00</b> PSV tegen Atlético, Arsenal tegen Real Madrid, Liverpool tegen Porto", "en": "<b>Wed 9 Dec 21:00</b> PSV v Atlético, Arsenal v Real Madrid, Liverpool v Porto"}
+  {
+   "nl": "<b>Net binnen</b> Hack bij Intersolve legt meeste cadeaukaarten plat, ook VVV en Bol",
+   "en": "<b>Just in</b> Intersolve hack knocks out most Dutch gift cards, incl. VVV and Bol"
+  },
+  {
+   "nl": "<b>Net binnen</b> Kabinet wil minder verkeersdoden met flitspalen en helmplicht",
+   "en": "<b>Just in</b> Cabinet targets road deaths with speed cameras and helmet rule"
+  },
+  {
+   "nl": "<b>Net binnen</b> Sterkste El Niño ooit gemeten houdt mogelijk aan tot in de lente",
+   "en": "<b>Just in</b> Strongest El Niño on record may last into spring"
+  },
+  {
+   "nl": "<b>21:00</b> KNVB-beker: Ajax tegen FC Den Bosch. Eerder: Emmen tegen Utrecht (18:45)",
+   "en": "<b>21:00</b> Dutch Cup: Ajax v FC Den Bosch. Earlier: Emmen v Utrecht (18:45)"
+  },
+  {
+   "nl": "<b>Za 18:00</b> Oranjevrouwen tegen Slovenië in Utrecht, return WK-play-off (heen 4-1)",
+   "en": "<b>Sat 18:00</b> Dutch women v Slovenia in Utrecht, World Cup play-off return (first leg 4-1)"
+  },
+  {
+   "nl": "<b>Zo</b> Formule 1: slotrace in Abu Dhabi, Verstappen jaagt op zesde zege daar",
+   "en": "<b>Sun</b> Formula 1 finale in Abu Dhabi, Verstappen chases sixth win there"
+  },
+  {
+   "nl": "<b>Di 8 dec</b> Champions League: Viking tegen Feyenoord (18:45), Barcelona tegen Man City (21:00)",
+   "en": "<b>Tue 8 Dec</b> Champions League: Viking v Feyenoord (18:45), Barcelona v Man City (21:00)"
+  },
+  {
+   "nl": "<b>Wo 9 dec 21:00</b> PSV tegen Atlético, Arsenal tegen Real Madrid, Liverpool tegen Porto",
+   "en": "<b>Wed 9 Dec 21:00</b> PSV v Atlético, Arsenal v Real Madrid, Liverpool v Porto"
+  }
  ]
 }
