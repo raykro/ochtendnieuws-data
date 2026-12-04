@@ -1,38 +1,14 @@
 {
- "dateIso": "2026-12-03",
- "updated": "12:18",
+ "dateIso": "2026-12-04",
+ "updated": "17:45",
  "items": [
-  {
-   "nl": "<b>Net binnen</b> Hack bij Intersolve legt meeste cadeaukaarten plat, ook VVV en Bol",
-   "en": "<b>Just in</b> Intersolve hack knocks out most Dutch gift cards, incl. VVV and Bol"
-  },
-  {
-   "nl": "<b>Net binnen</b> Kabinet wil minder verkeersdoden met flitspalen en helmplicht",
-   "en": "<b>Just in</b> Cabinet targets road deaths with speed cameras and helmet rule"
-  },
-  {
-   "nl": "<b>Net binnen</b> Sterkste El Niño ooit gemeten houdt mogelijk aan tot in de lente",
-   "en": "<b>Just in</b> Strongest El Niño on record may last into spring"
-  },
-  {
-   "nl": "<b>21:00</b> KNVB-beker: Ajax tegen FC Den Bosch. Eerder: Emmen tegen Utrecht (18:45)",
-   "en": "<b>21:00</b> Dutch Cup: Ajax v FC Den Bosch. Earlier: Emmen v Utrecht (18:45)"
-  },
-  {
-   "nl": "<b>Za 18:00</b> Oranjevrouwen tegen Slovenië in Utrecht, return WK-play-off (heen 4-1)",
-   "en": "<b>Sat 18:00</b> Dutch women v Slovenia in Utrecht, World Cup play-off return (first leg 4-1)"
-  },
-  {
-   "nl": "<b>Zo</b> Formule 1: slotrace in Abu Dhabi, Verstappen jaagt op zesde zege daar",
-   "en": "<b>Sun</b> Formula 1 finale in Abu Dhabi, Verstappen chases sixth win there"
-  },
-  {
-   "nl": "<b>Di 8 dec</b> Champions League: Viking tegen Feyenoord (18:45), Barcelona tegen Man City (21:00)",
-   "en": "<b>Tue 8 Dec</b> Champions League: Viking v Feyenoord (18:45), Barcelona v Man City (21:00)"
-  },
-  {
-   "nl": "<b>Wo 9 dec 21:00</b> PSV tegen Atlético, Arsenal tegen Real Madrid, Liverpool tegen Porto",
-   "en": "<b>Wed 9 Dec 21:00</b> PSV v Atlético, Arsenal v Real Madrid, Liverpool v Porto"
-  }
+  {"nl": "<b>Net binnen</b> Oppositieleider González na ruim twee jaar ballingschap terug in Venezuela", "en": "<b>Just in</b> Opposition leader González back in Venezuela after over two years in exile"},
+  {"nl": "<b>Net binnen</b> 62 doden en duizenden op de vlucht na onafhankelijkheidsprotesten in Papua", "en": "<b>Just in</b> 62 dead, thousands displaced after independence protests in Papua"},
+  {"nl": "<b>Net binnen</b> Europa overlegt over harde aanpak van Russische schaduwvloot", "en": "<b>Just in</b> Europe holds talks on cracking down on Russia's shadow fleet"},
+  {"nl": "<b>20:00</b> Eredivisie: Telstar tegen FC Groningen", "en": "<b>20:00</b> Eredivisie: Telstar v FC Groningen"},
+  {"nl": "<b>Za 13:30</b> Premier League: Chelsea tegen Liverpool. Om 21:00 Brentford tegen Man City", "en": "<b>Sat 13:30</b> Premier League: Chelsea v Liverpool. At 21:00 Brentford v Man City"},
+  {"nl": "<b>Za 18:00</b> Oranjevrouwen tegen Slovenië in Utrecht, return WK-play-off (heen 4-1)", "en": "<b>Sat 18:00</b> Dutch women v Slovenia in Utrecht, World Cup play-off return (first leg 4-1)"},
+  {"nl": "<b>Za 20:00</b> Topper in Alkmaar: AZ tegen PSV", "en": "<b>Sat 20:00</b> Top clash in Alkmaar: AZ v PSV"},
+  {"nl": "<b>Zo</b> Formule 1: slotrace in Abu Dhabi, Verstappen jaagt op zesde zege daar", "en": "<b>Sun</b> Formula 1 finale in Abu Dhabi, Verstappen chases sixth win there"}
  ]
 }
