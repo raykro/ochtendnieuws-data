@@ -1,14 +1,34 @@
 {
- "dateIso": "2026-12-04",
- "updated": "17:45",
+ "dateIso": "2026-12-05",
+ "updated": "07:30",
  "items": [
-  {"nl": "<b>Net binnen</b> Oppositieleider González na ruim twee jaar ballingschap terug in Venezuela", "en": "<b>Just in</b> Opposition leader González back in Venezuela after over two years in exile"},
-  {"nl": "<b>Net binnen</b> 62 doden en duizenden op de vlucht na onafhankelijkheidsprotesten in Papua", "en": "<b>Just in</b> 62 dead, thousands displaced after independence protests in Papua"},
-  {"nl": "<b>Net binnen</b> Europa overlegt over harde aanpak van Russische schaduwvloot", "en": "<b>Just in</b> Europe holds talks on cracking down on Russia's shadow fleet"},
-  {"nl": "<b>20:00</b> Eredivisie: Telstar tegen FC Groningen", "en": "<b>20:00</b> Eredivisie: Telstar v FC Groningen"},
-  {"nl": "<b>Za 13:30</b> Premier League: Chelsea tegen Liverpool. Om 21:00 Brentford tegen Man City", "en": "<b>Sat 13:30</b> Premier League: Chelsea v Liverpool. At 21:00 Brentford v Man City"},
-  {"nl": "<b>Za 18:00</b> Oranjevrouwen tegen Slovenië in Utrecht, return WK-play-off (heen 4-1)", "en": "<b>Sat 18:00</b> Dutch women v Slovenia in Utrecht, World Cup play-off return (first leg 4-1)"},
-  {"nl": "<b>Za 20:00</b> Topper in Alkmaar: AZ tegen PSV", "en": "<b>Sat 20:00</b> Top clash in Alkmaar: AZ v PSV"},
-  {"nl": "<b>Zo</b> Formule 1: slotrace in Abu Dhabi, Verstappen jaagt op zesde zege daar", "en": "<b>Sun</b> Formula 1 finale in Abu Dhabi, Verstappen chases sixth win there"}
+  {
+   "nl": "<b>13:30</b> Premier League: Chelsea tegen Liverpool. Om 21:00 Brentford tegen Man City",
+   "en": "<b>13:30</b> Premier League: Chelsea v Liverpool. At 21:00 Brentford v Man City"
+  },
+  {
+   "nl": "<b>18:00</b> Oranjevrouwen tegen Slovenië in Utrecht, return WK-play-off (heen 1-4)",
+   "en": "<b>18:00</b> Dutch women v Slovenia in Utrecht, World Cup play-off return (first leg 4-1)"
+  },
+  {
+   "nl": "<b>20:00</b> Topper in Alkmaar: AZ tegen PSV",
+   "en": "<b>20:00</b> Top clash in Alkmaar: AZ v PSV"
+  },
+  {
+   "nl": "<b>Zo 14:00</b> Formule 1: slotrace in Abu Dhabi",
+   "en": "<b>Sun 14:00</b> Formula 1 season finale in Abu Dhabi"
+  },
+  {
+   "nl": "<b>Zo 17:30</b> Noord-Londense derby: Arsenal tegen Tottenham",
+   "en": "<b>Sun 17:30</b> North London derby: Arsenal v Tottenham"
+  },
+  {
+   "nl": "<b>Wo</b> Rentebesluit Fed, verhoging van een kwart procentpunt verwacht",
+   "en": "<b>Wed</b> Fed rate decision, quarter point hike expected"
+  },
+  {
+   "nl": "<b>Do 10 dec</b> The Game Awards, GTA 6 is meerdere keren genomineerd",
+   "en": "<b>Thu 10 Dec</b> The Game Awards, GTA 6 has multiple nominations"
+  }
  ]
 }

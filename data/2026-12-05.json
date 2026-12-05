@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-05",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Amerikaanse F-16 neergestort bij Straat van Hormuz, piloot gered",
+      "en": "US F-16 crashes near Strait of Hormuz, pilot rescued"
+     },
+     "s": {
+      "nl": "Volgens CNN wijzen eerste bevindingen erop dat het toestel is neergeschoten. Trump sluit dat niet uit, maar noemt ook een technisch mankement mogelijk.",
+      "en": "According to CNN, early findings suggest the jet was shot down. Trump does not rule it out but says a technical fault is also possible."
+     },
+     "i": {
+      "nl": "Nieuwe onrust rond Hormuz houdt de olieprijs en dus brandstof en energie in Nederland onder druk.",
+      "en": "Fresh unrest around Hormuz keeps pressure on oil prices and Dutch fuel and energy costs."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642341-piloot-gered-na-crash-f-16-bij-straat-van-hormuz-toestel-mogelijk-neergehaald"
+    },
+    {
+     "h": {
+      "nl": "Zeker 26 doden bij brand in Chinese snelwegtunnel",
+      "en": "At least 26 dead in Chinese motorway tunnel fire"
+     },
+     "s": {
+      "nl": "Een vrachtwagen vloog vannacht in brand in een tunnel bij Ningde in de provincie Fujian. Automobilisten achter de truck raakten ingesloten.",
+      "en": "A truck caught fire overnight in a tunnel near Ningde in Fujian province. Drivers behind it were trapped."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642342-26-doden-bij-brand-waarbij-automobilisten-in-chinese-tunnel-ingesloten-zaten"
+    },
+    {
+     "h": {
+      "nl": "Oud-veiligheidsadviseur Bolton krijgt zes maanden cel voor delen van geheimen",
+      "en": "Former security adviser Bolton gets six months for sharing secrets"
+     },
+     "s": {
+      "nl": "Bolton stuurde geheime aantekeningen naar zichzelf en twee familieleden. De rechter weigerde een voorwaardelijke straf, omdat invloedrijke mensen niet milder bestraft mogen worden.",
+      "en": "Bolton sent classified notes to himself and two relatives. The judge refused probation so the well connected are not treated more leniently."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642299-zes-maanden-cel-voor-oud-trump-adviseur-bolton-na-delen-van-geheimen"
+    },
+    {
+     "h": {
+      "nl": "Drieëntwintig doden bij zinken van migrantenboot voor de kust van Tunesië",
+      "en": "23 dead as migrant boat sinks off Tunisia"
+     },
+     "s": {
+      "nl": "Opnieuw kwamen mensen om op de route vanuit Noord-Afrika naar Europa. Tunesië is een van de belangrijkste vertrekpunten.",
+      "en": "More lives lost on the route from North Africa to Europe. Tunisia is one of the main departure points."
+     },
+     "i": {
+      "nl": "De EU heeft een migratieafspraak met Tunesië, waarover ook in Den Haag de discussie doorloopt.",
+      "en": "The EU has a migration deal with Tunisia, still debated in The Hague."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642338-23-mensen-omgekomen-na-zinken-migrantenboot-voor-kust-tunesie"
+    },
+    {
+     "h": {
+      "nl": "Trump benoemt Mike Waltz tot woordvoerder van het Witte Huis",
+      "en": "Trump names Mike Waltz White House press secretary"
+     },
+     "s": {
+      "nl": "Waltz moest vorig jaar weg als veiligheidsadviseur nadat hij per ongeluk een journalist aan een geheime chat toevoegde. Zijn voorganger vertrok na vijf dagen.",
+      "en": "Waltz lost his security adviser post after adding a journalist to a secret chat. His predecessor quit after five days."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642343-trump-benoemt-mike-waltz-die-journalist-aan-geheime-chat-toevoegde-tot-perschef"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Techaandelen onderuit, Nvidia verliest ruim zeven procent",
+      "en": "Tech stocks slide, Nvidia drops over seven percent"
+     },
+     "s": {
+      "nl": "De Nasdaq zakte 2,3 procent nadat bleek dat Nvidia zijn kwartaalrapport mogelijk opnieuw uitstelt. Ook een bericht over tegenvallende omzet bij OpenAI drukte de stemming.",
+      "en": "The Nasdaq fell 2.3 percent on reports Nvidia may again delay its quarterly filing. A report of weak OpenAI revenue also weighed."
+     },
+     "i": {
+      "nl": "Chipbedrijven als ASML en ASMI voelen zulke AI-twijfels vaak direct op het Damrak.",
+      "en": "Dutch chip firms such as ASML and ASMI often feel such AI doubts directly in Amsterdam."
+     },
+     "src": "AP",
+     "url": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/"
+    },
+    {
+     "h": {
+      "nl": "Amerika verliest onverwacht banen, Fed verhoogt waarschijnlijk toch de rente",
+      "en": "US unexpectedly sheds jobs, Fed still expected to hike"
+     },
+     "s": {
+      "nl": "In november verdwenen per saldo zesduizend banen, terwijl groei werd verwacht. Toch rekenen beleggers woensdag op een renteverhoging van een kwart procentpunt.",
+      "en": "November saw a net loss of 6,000 jobs versus expected growth. Investors still expect a quarter point hike on Wednesday."
+     },
+     "i": {
+      "nl": "Een hogere Amerikaanse rente kan de dollar en ook de Europese hypotheekrente beïnvloeden.",
+      "en": "Higher US rates can affect the dollar and European mortgage rates."
+     },
+     "src": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    },
+    {
+     "h": {
+      "nl": "Bitcoin zakt onder de vijftigduizend dollar, laagste stand in twee jaar",
+      "en": "Bitcoin falls below 50,000 dollars, two-year low"
+     },
+     "s": {
+      "nl": "De munt staat ruim de helft onder het record van vorig jaar. Zorgen over AI die versleuteling kan kraken spelen mee.",
+      "en": "The coin is more than half below last year's record. Fears that AI could break encryption play a role."
+     },
+     "i": {
+      "nl": "Nederlandse beleggers in crypto zien hun bezit flink slinken.",
+      "en": "Dutch crypto investors see their holdings shrink sharply."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642139-bitcoin-zakt-naar-laagste-niveau-in-twee-jaar-door-zorgen-over-ai-en-beveiliging"
+    },
+    {
+     "h": {
+      "nl": "Lagarde vertrekt eerder bij de ECB en wordt voorzitter van het World Economic Forum",
+      "en": "Lagarde leaves ECB early to chair the World Economic Forum"
+     },
+     "s": {
+      "nl": "Lagarde stopt in februari, ruim acht maanden voor het einde van haar termijn. De Spanjaard Hernández de Cos volgt haar op.",
+      "en": "Lagarde steps down in February, eight months early. Spaniard Hernández de Cos succeeds her."
+     },
+     "i": {
+      "nl": "De nieuwe ECB-baas bepaalt mee hoe hoog de rente op Nederlandse hypotheken en spaarrekeningen wordt.",
+      "en": "The new ECB chief will help set rates on Dutch mortgages and savings."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642309-ecb-president-lagarde-wordt-nieuwe-voorzitter-world-economic-forum"
+    },
+    {
+     "h": {
+      "nl": "Minder gedwongen ontslagen bij ASML dan gevreesd",
+      "en": "Fewer forced layoffs at ASML than feared"
+     },
+     "s": {
+      "nl": "Bij de chipmachinemaker verliezen 441 mensen gedwongen hun baan, niet de eerder gevreesde 1400.",
+      "en": "At the chip machine maker 441 people face forced layoffs, not the 1,400 feared earlier."
+     },
+     "i": {
+      "nl": "Goed nieuws voor de regio Eindhoven, waar ASML de grootste werkgever is.",
+      "en": "Good news for the Eindhoven region, where ASML is the largest employer."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642155-een-stuk-minder-gedwongen-ontslagen-bij-asml-niet-1400-maar-441"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "OpenAI blijft volgens de Wall Street Journal achter bij zijn omzetdoel",
+      "en": "OpenAI falls short of revenue target, WSJ reports"
+     },
+     "s": {
+      "nl": "De jaaromzet ligt rond vijftig miljard dollar, bijna twintig procent onder het interne doel en al twee maanden vlak. De beursgang staat gepland voor 2027.",
+      "en": "Annualised revenue is about 50 billion dollars, nearly 20 percent below target and flat for two months. The IPO is planned for 2027."
+     },
+     "i": {
+      "nl": "Voor MKB-klanten een signaal om AI-investeringen op concrete opbrengst te toetsen.",
+      "en": "For SME clients, a signal to test AI spending against concrete returns."
+     },
+     "src": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall"
+    },
+    {
+     "h": {
+      "nl": "Techbedrijven en NSA waarschuwen dat versleuteling straks te kraken is",
+      "en": "Tech firms and NSA warn encryption may soon be breakable"
+     },
+     "s": {
+      "nl": "Grote techbedrijven versnellen hun overstap naar nieuwe versleuteling na waarschuwingen over een nog geheime doorbraak met AI.",
+      "en": "Big tech firms are speeding up encryption upgrades after warnings about a still undisclosed AI breakthrough."
+     },
+     "i": {
+      "nl": "Ook Nederlandse bedrijven krijgen het advies nu te inventariseren welke gevoelige bestanden extra bescherming nodig hebben.",
+      "en": "Dutch firms are also advised to map which sensitive files need extra protection now."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642112-waarschuwing-voor-nederlandse-bedrijven-versleutelde-bestanden-zijn-straks-te-kraken"
+    },
+    {
+     "h": {
+      "nl": "Hackers met banden met China braken met AI in bij CIA en FBI",
+      "en": "China-linked hackers used AI to breach CIA and FBI"
+     },
+     "s": {
+      "nl": "Volgens The New York Times gebruikten de aanvallers een AI-programma om binnen te komen bij meerdere Amerikaanse diensten. China ontkent.",
+      "en": "According to The New York Times, attackers used an AI tool to break into several US agencies. China denies it."
+     },
+     "i": {
+      "nl": "Het laat zien hoe AI aanvallen versnelt, ook op Europese overheden en bedrijven.",
+      "en": "It shows how AI speeds up attacks, including on European governments and firms."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642336-hacks-bij-amerikaanse-overheid-waarschijnlijk-gelinkt-aan-china"
+    },
+    {
+     "h": {
+      "nl": "Hack legt cadeaukaarten plat in het sinterklaasweekend",
+      "en": "Hack knocks out gift cards over Sinterklaas weekend"
+     },
+     "s": {
+      "nl": "Intersolve haalde zijn platform offline, waardoor onder meer VVV-kaarten en de Nationale Bioscoopbon niet werken. Saldo is veilig, wel zijn klantgegevens gestolen.",
+      "en": "Intersolve took its platform offline, disabling VVV cards and cinema vouchers among others. Balances are safe but customer data was stolen."
+     },
+     "i": {
+      "nl": "Wie dit weekend een cadeaukaart wil verzilveren, moet waarschijnlijk wachten.",
+      "en": "Anyone hoping to redeem a gift card this weekend will likely have to wait."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642275-hele-sinterklaasweekend-geen-cadeaukaarten-in-te-wisselen-of-te-kopen-door-hack"
+    },
+    {
+     "h": {
+      "nl": "Amazon en Nvidia breiden open AI-modellen uit",
+      "en": "Amazon and Nvidia expand open-weight AI models"
+     },
+     "s": {
+      "nl": "Beide bedrijven maken meer open modellen beschikbaar nu Amerikaanse spelers strijden om ontwikkelaars en Chinese concurrenten terrein winnen.",
+      "en": "Both firms are widening access to open models as US players compete for developers and Chinese rivals gain ground."
+     },
+     "i": {
+      "nl": "Open modellen kunnen MKB-bedrijven helpen AI op eigen of Europese servers te draaien.",
+      "en": "Open models can help SMEs run AI on their own or European servers."
+     },
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Oranjevrouwen vanavond in Utrecht op weg naar het WK, zonder Beerensteyn en Roord",
+      "en": "Dutch women aim for World Cup tonight in Utrecht, without Beerensteyn and Roord"
+     },
+     "s": {
+      "nl": "Na de 1-4 zege in Slovenië lijkt het ticket binnen handbereik. Beerensteyn en Roord vielen donderdag af, en de KNVB schrok van oude racistische berichten van speelsters.",
+      "en": "After a 4-1 win in Slovenia the ticket looks close. Beerensteyn and Roord dropped out, and the KNVB was shocked by old racist posts by players."
+     },
+     "i": {
+      "nl": "Bij winst of een klein verlies speelt Oranje volgend jaar op het WK in Brazilië.",
+      "en": "Avoid a heavy defeat and the Netherlands go to next year's World Cup in Brazil."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642067-beerensteyn-en-roord-vallen-twee-dagen-voor-return-play-off-wk-af-bij-oranje"
+    },
+    {
+     "h": {
+      "nl": "Topweekend in de Premier League met Chelsea tegen Liverpool en de Londense derby",
+      "en": "Big Premier League weekend with Chelsea v Liverpool and north London derby"
+     },
+     "s": {
+      "nl": "Vanmiddag speelt Chelsea thuis tegen Liverpool, vanavond gaat City naar Brentford. Koploper Arsenal ontvangt zondag Tottenham.",
+      "en": "Chelsea host Liverpool this afternoon and City visit Brentford tonight. Leaders Arsenal host Tottenham on Sunday."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Dave.Sport",
+     "url": "https://dave.sport/news/premier-league-news-today-4-december-2026/"
+    },
+    {
+     "h": {
+      "nl": "Crisis bij Manchester United houdt aan voor duel met Coventry",
+      "en": "Manchester United crisis deepens before Coventry game"
+     },
+     "s": {
+      "nl": "United verloor alle drie de competitieduels onder Pochettino en heeft acht punten uit dertien wedstrijden. Ook de directeur voetbalzaken is vertrokken.",
+      "en": "United lost all three league games under Pochettino and have eight points from 13 matches. The football director has also left."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642034-megacrisis-bij-manchester-united-geen-visie-geen-beleid-geen-resultaat"
+    },
+    {
+     "h": {
+      "nl": "Verstappen tweede in training Abu Dhabi, Norris het snelst",
+      "en": "Verstappen second in Abu Dhabi practice, Norris fastest"
+     },
+     "s": {
+      "nl": "Verstappen was de snelste in de eerste training en eindigde in de tweede op 0,141 seconde van Norris. Antonelli is al wereldkampioen.",
+      "en": "Verstappen topped first practice and finished 0.141s behind Norris in the second. Antonelli is already world champion."
+     },
+     "i": {
+      "nl": "Verstappen staat al vast als nummer twee en jaagt zondag op een zesde zege in Abu Dhabi.",
+      "en": "Verstappen is locked in second and chases a sixth Abu Dhabi win on Sunday."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642240-tweede-tijd-verstappen-achter-mclaren-coureur-norris-in-tweede-training-abu-dhabi"
+    },
+    {
+     "h": {
+      "nl": "Invaller Malen mist penalty bij eerste nederlaag van AS Roma",
+      "en": "Substitute Malen misses penalty in Roma's first defeat"
+     },
+     "s": {
+      "nl": "Roma verloor met 1-0 bij Bologna en staat nu twee punten achter koploper Lazio.",
+      "en": "Roma lost 1-0 at Bologna and are now two points behind leaders Lazio."
+     },
+     "i": {
+      "nl": "In de Eredivisie speelde Groningen gisteravond met 1-1 gelijk bij Telstar.",
+      "en": "In the Eredivisie, Groningen drew 1-1 at Telstar last night."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642334-invaller-malen-mist-penalty-as-roma-lijdt-eerste-nederlaag"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Fortnite sluit vanavond hoofdstuk zeven af, daarna start Fortnite Infinite",
+      "en": "Fortnite closes Chapter 7 tonight, then Fortnite Infinite begins"
+     },
+     "s": {
+      "nl": "Het eenmalige slotevent begint om 20:00 uur Nederlandse tijd. Daarna volgt het eerste seizoen van Fortnite Infinite met een nieuwe map.",
+      "en": "The one-off finale starts at 8pm Dutch time, followed by Fortnite Infinite Season 1 with a new map."
+     },
+     "i": {
+      "nl": "Wie meedoet aan het event krijgt een willekeurige gouden outfit.",
+      "en": "Attendees get a random Solid Gold outfit."
+     },
+     "src": "GGRecon",
+     "url": "https://www.ggrecon.com/articles/fortnite-infinite-season-1-december-5/"
+    },
+    {
+     "h": {
+      "nl": "Activision koopt Methodical Games om de volgende Halo te maken",
+      "en": "Activision buys Methodical Games to make the next Halo"
+     },
+     "s": {
+      "nl": "De nieuwe studio in North Carolina telt veteranen van onder meer Titanfall, Call of Duty en Halo. Halo Studios blijft bestaande games ondersteunen.",
+      "en": "The new North Carolina studio includes veterans of Titanfall, Call of Duty and Halo. Halo Studios will support existing games."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Variety",
+     "url": "https://variety.com/2026/gaming/news/halo-new-game-studio-methodical-activision-xbox-1236964249/"
+    },
+    {
+     "h": {
+      "nl": "Jeroen Kramer neemt na ruim twintig jaar afscheid van het Sinterklaasjournaal",
+      "en": "Jeroen Kramer leaves Sinterklaasjournaal after two decades"
+     },
+     "s": {
+      "nl": "De presentator versloeg sinds 2005 de komst van de Sint. Wie hem opvolgt is nog niet bekend.",
+      "en": "The presenter has covered Sinterklaas's visit since 2005. His successor is not yet known."
+     },
+     "i": {
+      "nl": "Een groot gemis voor veel gezinnen die vanavond pakjesavond vieren.",
+      "en": "A loss for many families celebrating pakjesavond tonight."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642304-jeroen-kramer-70-neemt-afscheid-van-het-sinterklaasjournaal"
+    },
+    {
+     "h": {
+      "nl": "Schlagerproducer Ralph Siegel overleden",
+      "en": "Schlager producer Ralph Siegel dies"
+     },
+     "s": {
+      "nl": "Siegel werd 81 en werkte mee aan ruim tweeduizend liedjes, waaronder Ein bißchen Frieden, de Duitse songfestivalwinnaar van 1982.",
+      "en": "Siegel, 81, worked on over 2,000 songs including Ein bißchen Frieden, Germany's 1982 Eurovision winner."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642340-duitse-schlagerproducer-ralph-siegel-ein-bisschen-frieden-overleden"
+    },
+    {
+     "h": {
+      "nl": "Monster Hunter Wilds nu ook verkrijgbaar op Switch 2",
+      "en": "Monster Hunter Wilds out now on Switch 2"
+     },
+     "s": {
+      "nl": "Capcoms grote actiegame is sinds gisteren ook op de nieuwe Nintendo-console te spelen.",
+      "en": "Capcom's big action game is now playable on Nintendo's new console."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Gematsu",
+     "url": "https://www.gematsu.com/2026/09/monster-hunter-wilds-for-switch-2-launches-december-4"
+    }
+   ]
+  }
+ ]
+}
