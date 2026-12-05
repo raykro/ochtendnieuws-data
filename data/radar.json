@@ -1,14 +1,14 @@
 {
  "dateIso": "2026-12-05",
- "updated": "12:20",
+ "updated": "17:44",
  "items": [
-  {"nl": "<b>07:44</b> Aanval op mijn in Pakistan, circa dertig mijnwerkers gegijzeld", "en": "<b>07:44</b> Attack on Pakistan mine, about thirty miners held hostage"},
-  {"nl": "<b>07:11</b> Inschattingsfout Defensie oorzaak van grote natuurbrand bij 't Harde", "en": "<b>07:11</b> Defence misjudgement caused large wildfire near 't Harde"},
-  {"nl": "<b>13:30</b> Premier League: Chelsea tegen Liverpool. Om 21:00 Brentford tegen Man City", "en": "<b>13:30</b> Premier League: Chelsea v Liverpool. At 21:00 Brentford v Man City"},
+  {"nl": "<b>Net binnen</b> Chelsea wint met 3-0 van Liverpool op Stamford Bridge", "en": "<b>Just in</b> Chelsea beat Liverpool 3-0 at Stamford Bridge"},
+  {"nl": "<b>Net binnen</b> Hadjar pakt pole in Abu Dhabi, Verstappen start als vierde", "en": "<b>Just in</b> Hadjar takes pole in Abu Dhabi, Verstappen starts fourth"},
+  {"nl": "<b>Net binnen</b> Aanval op mijn Pakistan: vijf doden, ruim twintig gijzelaars", "en": "<b>Just in</b> Pakistan mine attack: five dead, over twenty held hostage"},
   {"nl": "<b>18:00</b> Oranjevrouwen tegen Slovenië in Utrecht, return WK-play-off (heen 1-4)", "en": "<b>18:00</b> Dutch women v Slovenia in Utrecht, World Cup play-off return (first leg 4-1)"},
   {"nl": "<b>20:00</b> Topper in Alkmaar: AZ tegen PSV", "en": "<b>20:00</b> Top clash in Alkmaar: AZ v PSV"},
-  {"nl": "<b>Zo 14:00</b> Formule 1: slotrace in Abu Dhabi", "en": "<b>Sun 14:00</b> Formula 1 season finale in Abu Dhabi"},
-  {"nl": "<b>Zo 17:30</b> Noord-Londense derby: Arsenal tegen Tottenham", "en": "<b>Sun 17:30</b> North London derby: Arsenal v Tottenham"},
-  {"nl": "<b>Wo</b> Rentebesluit Fed, verhoging van een kwart procentpunt verwacht", "en": "<b>Wed</b> Fed rate decision, quarter point hike expected"}
+  {"nl": "<b>21:00</b> Premier League: Brentford tegen Manchester City", "en": "<b>21:00</b> Premier League: Brentford v Manchester City"},
+  {"nl": "<b>Zo 14:00</b> Formule 1: slotrace in Abu Dhabi, Hadjar vanaf pole", "en": "<b>Sun 14:00</b> Formula 1 season finale in Abu Dhabi, Hadjar on pole"},
+  {"nl": "<b>Zo 17:30</b> Noord-Londense derby: Arsenal tegen Tottenham", "en": "<b>Sun 17:30</b> North London derby: Arsenal v Tottenham"}
  ]
 }
