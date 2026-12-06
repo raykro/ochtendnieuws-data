@@ -1,34 +1,14 @@
 {
  "dateIso": "2026-12-06",
- "updated": "07:30",
+ "updated": "12:18",
  "items": [
-  {
-   "nl": "<b>14:00</b> Formule 1: slotrace in Abu Dhabi, Hadjar vanaf pole, Verstappen vierde",
-   "en": "<b>14:00</b> Formula 1 finale in Abu Dhabi, Hadjar on pole, Verstappen fourth"
-  },
-  {
-   "nl": "<b>14:30</b> Eredivisie: Ajax tegen FC Utrecht",
-   "en": "<b>14:30</b> Eredivisie: Ajax v FC Utrecht"
-  },
-  {
-   "nl": "<b>17:30</b> Noord-Londense derby: Tottenham tegen koploper Arsenal",
-   "en": "<b>17:30</b> North London derby: Tottenham v leaders Arsenal"
-  },
-  {
-   "nl": "<b>Di 18:45</b> Champions League: Viking tegen Feyenoord, om 21:00 onder meer Barcelona tegen Manchester City",
-   "en": "<b>Tue 18:45</b> Champions League: Viking v Feyenoord, at 21:00 Barcelona v Manchester City among others"
-  },
-  {
-   "nl": "<b>Wo 20:00</b> Fed-rentebesluit, renteverhoging verwacht. Daarna cijfers van Broadcom",
-   "en": "<b>Wed 20:00</b> Fed rate decision, hike expected. Broadcom earnings after"
-  },
-  {
-   "nl": "<b>Wo 21:00</b> Champions League: PSV tegen Atlético Madrid en Arsenal tegen Real Madrid",
-   "en": "<b>Wed 21:00</b> Champions League: PSV v Atlético Madrid and Arsenal v Real Madrid"
-  },
-  {
-   "nl": "<b>Do 14:30</b> Amerikaanse inflatiecijfers, 's nachts The Game Awards",
-   "en": "<b>Thu 14:30</b> US inflation data, The Game Awards overnight"
-  }
+  {"nl": "<b>Net binnen</b> Israël zegt hoofd van militaire tak Hamas te hebben gedood in Gaza-Stad", "en": "<b>Just in</b> Israel says it killed head of Hamas military wing in Gaza City"},
+  {"nl": "<b>Net binnen</b> Bolsonaro uit ziekenhuis ontslagen, terug in huisarrest", "en": "<b>Just in</b> Bolsonaro discharged from hospital, back under house arrest"},
+  {"nl": "<b>14:00</b> Formule 1: slotrace in Abu Dhabi, Hadjar vanaf pole, Verstappen vierde", "en": "<b>14:00</b> Formula 1 finale in Abu Dhabi, Hadjar on pole, Verstappen fourth"},
+  {"nl": "<b>14:30</b> Eredivisie: Ajax tegen FC Utrecht. Om 15:00 Newcastle tegen Sunderland", "en": "<b>14:30</b> Eredivisie: Ajax v FC Utrecht. At 15:00 Newcastle v Sunderland"},
+  {"nl": "<b>17:30</b> Noord-Londense derby: Tottenham tegen koploper Arsenal", "en": "<b>17:30</b> North London derby: Tottenham v leaders Arsenal"},
+  {"nl": "<b>Di 18:45</b> Champions League: Viking tegen Feyenoord, om 21:00 onder meer Barcelona tegen Manchester City", "en": "<b>Tue 18:45</b> Champions League: Viking v Feyenoord, at 21:00 Barcelona v Manchester City among others"},
+  {"nl": "<b>Wo 20:00</b> Fed-rentebesluit, renteverhoging verwacht. Daarna cijfers van Broadcom", "en": "<b>Wed 20:00</b> Fed rate decision, hike expected. Broadcom earnings after"},
+  {"nl": "<b>Wo 21:00</b> Champions League: PSV tegen Atlético Madrid en Arsenal tegen Real Madrid", "en": "<b>Wed 21:00</b> Champions League: PSV v Atlético Madrid and Arsenal v Real Madrid"}
  ]
 }
