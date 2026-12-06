@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-06",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Iran en Amerika zitten muurvast, Qatar probeert escalatie te voorkomen",
+      "en": "Iran and US locked in stalemate as Qatar tries to prevent escalation"
+     },
+     "s": {
+      "nl": "Iran wil alleen praten als Washington eerst aan voorwaarden voldoet. Intussen worden schepen in de Straat van Hormuz geraakt door drones en mijnen.",
+      "en": "Iran will only talk if Washington first meets its conditions. Meanwhile ships in the Strait of Hormuz are being hit by drones and mines."
+     },
+     "i": {
+      "nl": "Zolang Hormuz onveilig blijft, blijven brandstof en energie in Nederland duur.",
+      "en": "As long as Hormuz stays unsafe, fuel and energy in the Netherlands stay expensive."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642431-iran-en-vs-houden-elkaar-in-de-houdgreep-golfregio-probeert-escalatie-te-voorkomen"
+    },
+    {
+     "h": {
+      "nl": "Russische raketten doden twaalf mensen in Kyiv en Kaniv",
+      "en": "Russian missiles kill twelve in Kyiv and Kaniv"
+     },
+     "s": {
+      "nl": "Ballistische raketten troffen onder meer een waterkrachtcentrale. Zelensky zegt dat Oekraïne dringend Patriot-raketten nodig heeft. Europa en de VS vragen Moskou om een datum voor vredesoverleg.",
+      "en": "Ballistic missiles hit targets including a hydropower plant. Zelensky says Ukraine urgently needs Patriot interceptors. Europe and the US urge Moscow to set a date for peace talks."
+     },
+     "i": {
+      "nl": "Nederland levert Patriot-systemen, dus de roep om meer munitie komt ook in Den Haag aan.",
+      "en": "The Netherlands supplies Patriot systems, so the call for more ammunition also reaches The Hague."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642408-russische-ballistische-terreur-op-kyiv-op-dag-van-nationale-rouw"
+    },
+    {
+     "h": {
+      "nl": "Aanvallers doden acht gijzelaars bij mijn in Pakistan",
+      "en": "Attackers kill eight hostages at Pakistan mine"
+     },
+     "s": {
+      "nl": "Onder de doden zijn twee Zuid-Afrikanen en een Australiër. Leger doodde de zeven aanvallers van een Beloetsjische separatistengroep en evacueerde ruim duizend mijnwerkers.",
+      "en": "Among the dead are two South Africans and an Australian. The army killed the seven attackers from a Baloch separatist group and evacuated over a thousand workers."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642476-aanvallers-pakistan-schieten-acht-gijzelaars-dood-onder-wie-buitenlanders"
+    },
+    {
+     "h": {
+      "nl": "Konvooi van Venezolaanse oppositieleider Machado bekogeld",
+      "en": "Convoy of Venezuelan opposition leader Machado pelted"
+     },
+     "s": {
+      "nl": "Aanhangers van Maduro gooiden met stenen en flessen. Er raakte niemand gewond. Het is het eerste fysieke geweld tegen de oppositie sinds haar terugkeer in oktober.",
+      "en": "Maduro supporters threw stones and bottles. Nobody was hurt. It is the first physical violence against the opposition since her return in October."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642437-konvooi-venezolaanse-oppositieleider-machado-bekogeld"
+    },
+    {
+     "h": {
+      "nl": "Brand in asielopvang Maasbree, honderd bewoners geëvacueerd",
+      "en": "Fire at Maasbree asylum centre, hundred residents evacuated"
+     },
+     "s": {
+      "nl": "Een chalet brandde af en een tweede raakte zwaar beschadigd. Er vielen geen gewonden, de oorzaak is nog onbekend.",
+      "en": "One chalet burned down and a second was badly damaged. Nobody was injured, the cause is still unknown."
+     },
+     "i": {
+      "nl": "Het COA vangt de getroffen bewoners elders op het terrein op.",
+      "en": "The COA is housing affected residents elsewhere on the site."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642498-brand-in-asielopvang-in-maasbree-zo-n-100-bewoners-geevacueerd"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Nvidia mist deadline voor kwartaalcijfers door onderzoek naar topman Huang",
+      "en": "Nvidia misses quarterly filing deadline amid probe into CEO Huang"
+     },
+     "s": {
+      "nl": "Nvidia meldt zwakke plekken in zijn financiële controles. Het bestuur onderzoekt relaties van Huang en mogelijk illegale chipexport naar China.",
+      "en": "Nvidia reports material weaknesses in its financial controls. The board is probing Huang's relationships and possible illegal chip exports to China."
+     },
+     "i": {
+      "nl": "Onrust bij Nvidia raakt ook ASML en andere Nederlandse chipaandelen.",
+      "en": "Turmoil at Nvidia also hits ASML and other Dutch chip stocks."
+     },
+     "src": "AP",
+     "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
+    },
+    {
+     "h": {
+      "nl": "Economen verwachten woensdag én begin volgend jaar een Amerikaanse renteverhoging",
+      "en": "Economists expect US rate hikes on Wednesday and early next year"
+     },
+     "s": {
+      "nl": "Alle ondervraagde economen in een Reuters-peiling rekenen op een kwart procentpunt erbij. De Amerikaanse tienjaarsrente staat rond vijf procent.",
+      "en": "All economists in a Reuters poll expect a quarter-point hike. The US ten-year yield is around five percent."
+     },
+     "i": {
+      "nl": "Hogere Amerikaanse rente duwt ook de Nederlandse hypotheekrente omhoog.",
+      "en": "Higher US rates also push up Dutch mortgage rates."
+     },
+     "src": "Reuters",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/fed-raise-interest-rates-month-and-again-early-next-year"
+    },
+    {
+     "h": {
+      "nl": "Olieprijs zakt naar ruim negentig dollar ondanks onrust bij Hormuz",
+      "en": "Oil slips to just over ninety dollars despite Hormuz unrest"
+     },
+     "s": {
+      "nl": "Recordproductie in de VS drukt de prijs. Ladingen uit de Golf zitten weer boven tachtig procent van het niveau van voor de oorlog.",
+      "en": "Record US output weighs on prices. Gulf loadings are back above eighty percent of pre-war levels."
+     },
+     "i": {
+      "nl": "Een lagere olieprijs kan de pompprijs in Nederland iets laten zakken.",
+      "en": "A lower oil price could ease Dutch pump prices slightly."
+     },
+     "src": "The National",
+     "url": "https://thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption"
+    },
+    {
+     "h": {
+      "nl": "Warmtenet wordt volgend jaar tot 530 euro duurder",
+      "en": "District heating up to 530 euros dearer next year"
+     },
+     "s": {
+      "nl": "Toezichthouder ACM heeft de maximumtarieven voor 2027 vastgesteld. Huishoudens op stadsverwarming kunnen fors meer gaan betalen.",
+      "en": "Regulator ACM has set the maximum tariffs for 2027. Households on district heating could pay considerably more."
+     },
+     "i": {
+      "nl": "Het gaat om honderdduizenden Nederlandse huishoudens zonder alternatief.",
+      "en": "It concerns hundreds of thousands of Dutch households with no alternative."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642196-gebruikers-warmtenet-betalen-in-2027-tot-530-euro-meer"
+    },
+    {
+     "h": {
+      "nl": "Bitcoin-ontwikkelaars beloven eind januari plannen tegen quantumdreiging",
+      "en": "Bitcoin developers pledge quantum-safe proposals by end of January"
+     },
+     "s": {
+      "nl": "Na een koersval tot rond vijftigduizend dollar werken negen kernontwikkelaars aan nieuwe, veiligere handtekeningen. Invoering kan nog tot 2028 duren.",
+      "en": "After a slide to around fifty thousand dollars, nine core developers are working on new, safer signatures. Rollout could take until 2028."
+     },
+     "i": {
+      "nl": "Nederlanders hebben zo'n twaalf miljard euro in crypto belegd.",
+      "en": "Dutch investors hold some twelve billion euros in crypto."
+     },
+     "src": "Decrypt",
+     "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "OpenAI en Anthropic: zwakke versleuteling is geen acuut gevaar",
+      "en": "OpenAI and Anthropic: weak encryption is no immediate threat"
+     },
+     "s": {
+      "nl": "Beide labs vonden met nieuwe modellen zwakke plekken in versleuteling en ronden hun overstap naar quantumveilige standaarden medio 2027 af.",
+      "en": "Both labs found encryption weaknesses with new models and will finish moving to post-quantum standards by mid-2027."
+     },
+     "i": {
+      "nl": "Een goed moment om MKB-klanten te helpen hun versleuteling en certificaten in kaart te brengen.",
+      "en": "A good moment to help SME clients map their encryption and certificates."
+     },
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+     "h": {
+      "nl": "Britse inlichtingenchef waarschuwt voor grote cyberverstoringen door AI",
+      "en": "UK spy chief warns of major AI-driven cyber disruption"
+     },
+     "s": {
+      "nl": "MI6-chef Metreweli beschuldigt Rusland van sabotage en desinformatie en pleit voor veiligheidstests en afspraken, ook met China.",
+      "en": "MI6 chief Metreweli accuses Russia of sabotage and disinformation and calls for safety testing and agreements, including with China."
+     },
+     "i": {
+      "nl": "Ook in Nederland werden deze week Veilig Thuis Zuid-Limburg en cadeaukaartenplatform Intersolve gehackt.",
+      "en": "This week the Netherlands also saw hacks at Veilig Thuis South Limburg and gift card platform Intersolve."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642478-mi6-wereld-moet-zich-voorbereiden-op-complexe-cyberverstoringen-door-ai"
+    },
+    {
+     "h": {
+      "nl": "YouTube betaalt niet meer uit voor volledig AI-gemaakte muziek",
+      "en": "YouTube stops paying out for fully AI-made music"
+     },
+     "s": {
+      "nl": "Abonnementsgeld moet naar echte makers gaan. Een nieuwe tool spoort nagemaakte artiestenstemmen op, maar wat volledig AI is blijft vaag.",
+      "en": "Subscription money should go to real creators. A new tool detects cloned artist voices, but what counts as fully AI remains vague."
+     },
+     "i": {
+      "nl": "Goed nieuws voor Nederlandse artiesten die concurreren met AI-nummers.",
+      "en": "Good news for Dutch artists competing with AI tracks."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642380-youtube-schrapt-inkomsten-voor-volledig-ai-gemaakte-muziek-of-ai-slop"
+    },
+    {
+     "h": {
+      "nl": "Chinese AI-bedrijven kopiëren nu vooral Google's Gemini 4",
+      "en": "Chinese AI firms now mainly copy Google's Gemini 4"
+     },
+     "s": {
+      "nl": "Nu OpenAI en Anthropic hun modellen beter afschermen, richten Chinese labs zich op Gemini. Google sluit verdachte accounts, de winst voor de kopieerders lijkt beperkt.",
+      "en": "With OpenAI and Anthropic locking down their models, Chinese labs target Gemini. Google is closing suspect accounts, gains for the copiers seem limited."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Android Headlines",
+     "url": "https://www.androidheadlines.com/2026/12/chinese-ai-firms-google-gemini-4-distillation.html"
+    },
+    {
+     "h": {
+      "nl": "Rivalen OpenAI en Anthropic overleggen over te snelle sprongen in AI",
+      "en": "Rivals OpenAI and Anthropic confer on overly fast AI leaps"
+     },
+     "s": {
+      "nl": "De labs bespreken wanneer een nieuw model te krachtig te snel wordt. Anthropic publiceerde zijn trainingscurve als vertrekpunt.",
+      "en": "The labs discuss when a new model becomes too powerful too fast. Anthropic published its training curve as a starting point."
+     },
+     "i": {
+      "nl": "Zulke afspraken sluiten aan bij de Europese AI-verordening.",
+      "en": "Such arrangements fit with the EU AI Act."
+     },
+     "src": "The Decoder",
+     "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Oranjevrouwen naar het WK in Brazilië na 3-0 tegen Slovenië",
+      "en": "Dutch women reach World Cup in Brazil after 3-0 win over Slovenia"
+     },
+     "s": {
+      "nl": "Na de 1-4 in Slovenië was het in Utrecht een formaliteit. Het is de vierde WK-deelname op rij.",
+      "en": "After the 4-1 win in Slovenia, Utrecht was a formality. It is a fourth straight World Cup."
+     },
+     "i": {
+      "nl": "Een roerige week voor bondscoach Veurink eindigt zo toch met een ticket.",
+      "en": "A turbulent week for coach Veurink still ends with a ticket."
+     },
+     "src": "Nieuws.nl",
+     "url": "https://nieuws.nl/voetbal/voetbalsters-oranje-opnieuw-naar-wk-na-simpele-zege-op-slovenie"
+    },
+    {
+     "h": {
+      "nl": "Koploper PSV wint met 2-1 bij AZ dankzij goal diep in blessuretijd",
+      "en": "Leaders PSV win 2-1 at AZ with a goal deep in stoppage time"
+     },
+     "s": {
+      "nl": "AZ maakte laat gelijk, maar PSV scoorde in de achtennegentigste minuut uit een hoekschop. AZ-trainer Echteld kreeg rood.",
+      "en": "AZ equalised late, but PSV scored from a corner in the 98th minute. AZ coach Echteld was sent off."
+     },
+     "i": {
+      "nl": "PSV houdt zo de koppositie in de eredivisie stevig vast.",
+      "en": "PSV keep a firm grip on top spot in the Eredivisie."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642479-az-lijkt-laat-punt-te-pakken-tegen-psv-maar-frommeldoelpunt-helpt-koploper-aan-winst"
+    },
+    {
+     "h": {
+      "nl": "Manchester City laat punten liggen bij Brentford: 1-1",
+      "en": "Manchester City drop points at Brentford: 1-1"
+     },
+     "s": {
+      "nl": "Haaland scoorde een strafschop, Igor Thiago maakte twee minuten voor tijd gelijk. Arsenal kan vandaag in de derby weer zes punten uitlopen.",
+      "en": "Haaland scored a penalty, Igor Thiago equalised two minutes from time. Arsenal can go six points clear again in today's derby."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13619632/brentford-0-1-man-city-erling-haalands-first-half-penalty-cuts-arsenals-lead-at-top-of-premier-league-to-one-point"
+    },
+    {
+     "h": {
+      "nl": "Chelsea wint met 3-0 van Liverpool, United klopt Coventry",
+      "en": "Chelsea beat Liverpool 3-0, United beat Coventry"
+     },
+     "s": {
+      "nl": "Liverpool, nummer drie, kreeg een flinke tik op Stamford Bridge. Manchester United won met 3-1 en ademt even op.",
+      "en": "Third-placed Liverpool took a heavy blow at Stamford Bridge. Manchester United won 3-1 for some breathing room."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ESPN",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879213"
+    },
+    {
+     "h": {
+      "nl": "Hadjar op pole in Abu Dhabi, Verstappen start vandaag als vierde",
+      "en": "Hadjar on pole in Abu Dhabi, Verstappen starts fourth today"
+     },
+     "s": {
+      "nl": "Verstappens teamgenoot pakte zijn eerste pole, voor Antonelli en Russell. De titels zijn al binnen voor Antonelli en Mercedes.",
+      "en": "Verstappen's teammate took his first pole, ahead of Antonelli and Russell. Antonelli and Mercedes have already won the titles."
+     },
+     "i": {
+      "nl": "Verstappen is al zeker van de tweede plaats in het kampioenschap.",
+      "en": "Verstappen is already sure of second place in the championship."
+     },
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/f1/news/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Fortnite Infinite is live en blijkt gewoon hoofdstuk acht",
+      "en": "Fortnite Infinite is live and turns out to be Chapter 8"
+     },
+     "s": {
+      "nl": "Na het slotevent Out of Time startte het nieuwe tijdperk met een vernieuwde kaart. Skins en emotes gaan mee, een muur rond de kaart hint op nieuwe gebieden.",
+      "en": "After the Out of Time finale, the new era launched with a revamped map. Skins and emotes carry over, a wall around the map hints at new areas."
+     },
+     "i": {
+      "nl": "Je hele locker gaat dus mee naar Infinite.",
+      "en": "So your whole locker carries over to Infinite."
+     },
+     "src": "Gfinity",
+     "url": "https://www.gfinityesports.com/article/fortnite-infinite-is-actually-chapter-8"
+    },
+    {
+     "h": {
+      "nl": "Game Awards donderdag, Keighley belooft mysterieuze nieuwe technologie",
+      "en": "Game Awards on Thursday, Keighley teases mysterious new technology"
+     },
+     "s": {
+      "nl": "Op het podium wordt iets onthuld met de naam Soul dat volgens Keighley je toekomst verandert. GTA 6 leidt met acht nominaties.",
+      "en": "Something called Soul will be revealed on stage that Keighley says will change your future. GTA 6 leads with eight nominations."
+     },
+     "i": {
+      "nl": "In Nederland valt de show in de nacht van donderdag op vrijdag.",
+      "en": "In the Netherlands the show airs overnight Thursday into Friday."
+     },
+     "src": "PC Gamer",
+     "url": "https://pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley"
+    },
+    {
+     "h": {
+      "nl": "Netflix-serie Pride and Prejudice verdeelt critici",
+      "en": "Netflix's Pride and Prejudice series divides critics"
+     },
+     "s": {
+      "nl": "De zesdelige reeks met Emma Corrin en Jack Lowden kreeg wisselende recensies. Olivia Colman steelt volgens velen de show als Mrs Bennet.",
+      "en": "The six-part series with Emma Corrin and Jack Lowden got mixed reviews. Many say Olivia Colman steals the show as Mrs Bennet."
+     },
+     "i": {
+      "nl": "De serie staat ook op Netflix Nederland.",
+      "en": "The series is also on Netflix in the Netherlands."
+     },
+     "src": "TheWrap",
+     "url": "https://thewrap.com/creative-content/reviews/pride-and-prejudice-netflix-review"
+    },
+    {
+     "h": {
+      "nl": "Hunger Games blijft aan kop in Amerikaanse bioscopen",
+      "en": "Hunger Games stays on top at US box office"
+     },
+     "s": {
+      "nl": "De film haalt naar schatting 22 miljoen dollar dit weekend. Nieuwkomer Violent Night 2 blijft steken rond acht miljoen.",
+      "en": "The film takes an estimated 22 million dollars this weekend. Newcomer Violent Night 2 stalls at around eight million."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Deadline",
+     "url": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/"
+    },
+    {
+     "h": {
+      "nl": "Schrijver Margriet de Moor op 85-jarige leeftijd overleden",
+      "en": "Writer Margriet de Moor dies at 85"
+     },
+     "s": {
+      "nl": "De Moor begon pas laat met schrijven en brak door met Eerst grijs dan wit dan blauw. Haar werk werd in tal van talen vertaald.",
+      "en": "De Moor started writing late and broke through with First Grey, Then White, Then Blue. Her work was translated into many languages."
+     },
+     "i": {
+      "nl": "Nederland verliest een van zijn bekendste literaire stemmen.",
+      "en": "The Netherlands loses one of its best-known literary voices."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642436-margriet-de-moor-85-voor-wie-schrijven-een-late-roeping-was-overleden"
+    }
+   ]
+  }
+ ]
+}
