@@ -1,14 +1,30 @@
 {
- "dateIso": "2026-12-06",
- "updated": "17:44",
+ "dateIso": "2026-12-07",
+ "updated": "07:29",
  "items": [
-  {"nl": "<b>Net binnen</b> Verstappen wint slotrace Abu Dhabi, Antonelli wereldkampioen", "en": "<b>Just in</b> Verstappen wins Abu Dhabi finale, Antonelli crowned world champion"},
-  {"nl": "<b>Net binnen</b> Ajax wint ruim van FC Utrecht: 4-0", "en": "<b>Just in</b> Ajax thrash FC Utrecht 4-0"},
-  {"nl": "<b>Net binnen</b> Sunderland wint derby bij Newcastle met 0-1, penalty Hume", "en": "<b>Just in</b> Sunderland win derby at Newcastle 1-0, Hume penalty"},
-  {"nl": "<b>Net binnen</b> Chuck Schumer stelt zich in 2028 niet herkiesbaar", "en": "<b>Just in</b> Chuck Schumer will not seek reelection in 2028"},
-  {"nl": "<b>Nu bezig</b> Noord-Londense derby: Tottenham tegen koploper Arsenal", "en": "<b>Live now</b> North London derby: Tottenham v leaders Arsenal"},
-  {"nl": "<b>Di 18:45</b> Champions League: Viking tegen Feyenoord, om 21:00 onder meer Barcelona tegen Manchester City", "en": "<b>Tue 18:45</b> Champions League: Viking v Feyenoord, at 21:00 Barcelona v Manchester City among others"},
-  {"nl": "<b>Wo 20:00</b> Fed-rentebesluit, renteverhoging verwacht. Daarna cijfers van Broadcom", "en": "<b>Wed 20:00</b> Fed rate decision, hike expected. Broadcom earnings after"},
-  {"nl": "<b>Wo 21:00</b> Champions League: PSV tegen Atlético Madrid en Arsenal tegen Real Madrid", "en": "<b>Wed 21:00</b> Champions League: PSV v Atlético Madrid and Arsenal v Real Madrid"}
+  {
+   "nl": "<b>Vandaag 14:15</b> Golden Globe-nominaties bekend",
+   "en": "<b>Today 14:15</b> Golden Globe nominations announced"
+  },
+  {
+   "nl": "<b>Vandaag</b> Maasvlakte nog urenlang afgesloten na waterstofbrand",
+   "en": "<b>Today</b> Maasvlakte closed for hours after hydrogen fire"
+  },
+  {
+   "nl": "<b>Di 18:45</b> Champions League: Viking tegen Feyenoord, om 21:00 onder meer Barcelona tegen Manchester City",
+   "en": "<b>Tue 18:45</b> Champions League: Viking v Feyenoord, at 21:00 Barcelona v Manchester City among others"
+  },
+  {
+   "nl": "<b>Wo 20:00</b> Fed-rentebesluit, renteverhoging verwacht. Ook deadline Nvidia-kwartaalrapport en cijfers Broadcom",
+   "en": "<b>Wed 20:00</b> Fed rate decision, hike expected. Also Nvidia filing deadline and Broadcom earnings"
+  },
+  {
+   "nl": "<b>Wo 21:00</b> Champions League: PSV tegen Atlético Madrid en Arsenal tegen Real Madrid",
+   "en": "<b>Wed 21:00</b> Champions League: PSV v Atlético Madrid and Arsenal v Real Madrid"
+  },
+  {
+   "nl": "<b>Do</b> Amerikaanse inflatiecijfers, Huang getuigt in Congres en 's nachts The Game Awards",
+   "en": "<b>Thu</b> US CPI, Huang testifies to Congress and The Game Awards overnight"
+  }
  ]
 }

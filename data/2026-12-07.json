@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-07",
+ "updated": "07:29",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Neergestorte Amerikaanse F-16 bij Hormuz werd geraakt door eigen toestel",
+      "en": "US F-16 downed near Hormuz was hit by another US jet"
+     },
+     "s": {
+      "nl": "Volgens eerste onderzoek schoot een ander Amerikaans gevechtsvliegtuig de F-16 neer. De piloot is gered. De VS beschoten ook een tanker die de blokkade van Iraanse havens wilde doorbreken.",
+      "en": "A preliminary probe says another US fighter shot down the F-16; the pilot was rescued. US forces also fired on a tanker trying to break the blockade of Iranian ports."
+     },
+     "i": {
+      "nl": "Meer spanning bij Hormuz houdt de olie- en benzineprijs in Nederland hoog.",
+      "en": "More tension at Hormuz keeps Dutch oil and fuel prices high."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642651-bij-straat-van-hormuz-neergestorte-amerikaanse-f-16-werd-geraakt-door-eigen-vuur"
+    },
+    {
+     "h": {
+      "nl": "Eisenkot vormt Israëlisch minderheidskabinet, einde van Netanyahu komt dichtbij",
+      "en": "Eisenkot forms Israeli minority cabinet, Netanyahu's end draws near"
+     },
+     "s": {
+      "nl": "Vlak voor zijn deadline meldde Eisenkot een kabinet met 47 van de 120 zetels, met steun van buitenaf van Arabische partijen. De Knesset stemt binnen zeven dagen.",
+      "en": "Just before his deadline Eisenkot reported a cabinet with 47 of 120 seats, backed from outside by Arab parties. The Knesset votes within seven days."
+     },
+     "i": {
+      "nl": "Een nieuwe Israëlische regering kan de Nederlandse en Europese houding tegenover Israël veranderen.",
+      "en": "A new Israeli government could shift Dutch and European policy towards Israel."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642642-eisenkot-heeft-israelisch-minderheidskabinet-rond-einde-premierschap-netanyahu-dichtbij"
+    },
+    {
+     "h": {
+      "nl": "Israël doodt leider van gewapende tak van Hamas in Gaza-stad",
+      "en": "Israel kills head of Hamas armed wing in Gaza City"
+     },
+     "s": {
+      "nl": "Nafez Sabih kwam om bij een nachtelijke luchtaanval, samen met vier anderen. Dat gebeurde ondanks het bestand van oktober 2025.",
+      "en": "Nafez Sabih was killed in an overnight airstrike along with four others, despite the October 2025 ceasefire."
+     },
+     "i": {
+      "nl": "Het wankele bestand zet de hulp aan Gaza, waaraan Nederland bijdraagt, verder onder druk.",
+      "en": "The shaky truce puts further pressure on Gaza aid that the Netherlands helps fund."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642534-israel-doodt-leider-gewapende-tak-hamas-bij-luchtaanval-gaza"
+    },
+    {
+     "h": {
+      "nl": "Pakistan beschuldigt India van betrokkenheid bij dodelijke gijzeling in goudmijn",
+      "en": "Pakistan accuses India over deadly gold mine hostage attack"
+     },
+     "s": {
+      "nl": "Bij de aanval op de Reko Diq-mijn kwamen acht gijzelaars en een militair om. India noemt de beschuldigingen ongegrond.",
+      "en": "Eight hostages and a soldier died in the attack on the Reko Diq mine. India calls the accusations baseless."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642613-pakistan-beschuldigt-india-van-betrokkenheid-bij-dodelijke-gijzeling-in-goudmijn"
+    },
+    {
+     "h": {
+      "nl": "Minstens 72 doden door golf van geweld in Nigeria",
+      "en": "At least 72 killed in wave of violence in Nigeria"
+     },
+     "s": {
+      "nl": "Bij aanvallen op dorpen in de deelstaat Plateau werden ook zo'n duizend huizen verwoest. Veel mensen worden nog vermist.",
+      "en": "Attacks on villages in Plateau state also destroyed about a thousand homes. Many people are still missing."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642556-minstens-72-doden-en-1000-huizen-verwoest-door-golf-van-geweld-in-nigeria"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Aziatische beurzen dalen uit angst voor nieuwe klappen bij Nvidia",
+      "en": "Asian stocks slip on fears of fresh Nvidia trouble"
+     },
+     "s": {
+      "nl": "Nvidia moet uiterlijk woensdag zijn uitgestelde kwartaalrapport indienen en Huang getuigt donderdag achter gesloten deuren. Justitie ziet nog geen bewijs voor een misdrijf.",
+      "en": "Nvidia must file its delayed quarterly report by Wednesday and Huang testifies behind closed doors on Thursday. Justice officials see no evidence of a crime so far."
+     },
+     "i": {
+      "nl": "Ook Europese futures staan lager, slecht nieuws voor ASML en ASMI.",
+      "en": "European futures are lower too, bad news for ASML and ASMI."
+     },
+     "src": "Reuters",
+     "url": "https://www.brecorder.com/news/40452403/asia-shares-edge-down-with-wary-eye-on-nvidia"
+    },
+    {
+     "h": {
+      "nl": "Olieprijs stijgt na aanvallen op tankers bij de Emiraten",
+      "en": "Oil climbs after tanker attacks off the UAE"
+     },
+     "s": {
+      "nl": "Brent steeg naar rond de 93 dollar per vat. Bij Fujairah werden mogelijk tot zes tankers aangevallen in twee dagen.",
+      "en": "Brent rose to around 93 dollars a barrel. Up to six tankers may have been attacked off Fujairah in two days."
+     },
+     "i": {
+      "nl": "Duurdere olie werkt door in de prijs aan de pomp en in de inflatie.",
+      "en": "Pricier oil feeds through to Dutch pump prices and inflation."
+     },
+     "src": "Reuters",
+     "url": "https://www.brecorder.com/news/40452406/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks"
+    },
+    {
+     "h": {
+      "nl": "Amerikaanse beurzen handelen voortaan drieëntwintig uur per dag",
+      "en": "US exchanges now trade 23 hours a day"
+     },
+     "s": {
+      "nl": "Sinds zondagavond kunnen aandelen vijf dagen per week bijna de klok rond worden verhandeld. Handelaren verwachten voorlopig weinig volume in de nachtelijke uren.",
+      "en": "Since Sunday night stocks can trade almost around the clock five days a week. Traders expect little volume overnight for now."
+     },
+     "i": {
+      "nl": "Nederlandse beleggers kunnen Amerikaanse aandelen straks gewoon overdag handelen.",
+      "en": "Dutch investors will be able to trade US stocks during their own daytime."
+     },
+     "src": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-streets-23-hour-trading-034700288.html"
+    },
+    {
+     "h": {
+      "nl": "Brand door lek in waterstofleiding legt Maasvlakte urenlang plat",
+      "en": "Hydrogen pipeline leak fire shuts Maasvlakte for hours"
+     },
+     "s": {
+      "nl": "Shell en Gasunie fakkelen de waterstof gecontroleerd af om de leiding leeg te maken. Er zijn geen gewonden, het gebied blijft voorlopig afgesloten.",
+      "en": "Shell and Gasunie are flaring off the hydrogen to empty the pipeline. No one was hurt, the area remains closed for now."
+     },
+     "i": {
+      "nl": "Een tegenvaller voor de waterstofambities van de Rotterdamse haven.",
+      "en": "A setback for the Port of Rotterdam's hydrogen ambitions."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642655-maasvlakte-dicht-om-brand-door-lek-in-waterstofleiding-nog-urenlang-overlast"
+    },
+    {
+     "h": {
+      "nl": "Etsy past AI-voorwaarden aan nadat verkopers hun winkels sluiten",
+      "en": "Etsy to revise AI terms after sellers close shops"
+     },
+     "s": {
+      "nl": "Nieuwe voorwaarden lieten Etsy en partners verkopersinhoud gebruiken om AI te trainen. Na protest midden in het kerstseizoen belooft Etsy herziene regels.",
+      "en": "New terms let Etsy and partners use seller content to train AI. After protests in the middle of the holiday season, Etsy promises revised rules."
+     },
+     "i": {
+      "nl": "Ook Nederlandse makers op Etsy krijgen met de nieuwe voorwaarden te maken.",
+      "en": "Dutch makers selling on Etsy face the new terms too."
+     },
+     "src": "The Next Web",
+     "url": "https://thenextweb.com/news/etsy-ai-terms-sellers-close-shops-revise-policy"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "FBI waarschuwt voor hackers die autonome AI-agents inzetten",
+      "en": "FBI warns hackers are using autonomous AI agents"
+     },
+     "s": {
+      "nl": "Sinds oktober automatiseren aanvallers hele inbraken op overheden en vitale infrastructuur met AI-tools als ARTEX. Het FBI adviseert geautomatiseerde verdediging.",
+      "en": "Since October attackers have automated whole intrusions on governments and critical infrastructure with AI tools such as ARTEX. The FBI urges automated defences."
+     },
+     "i": {
+      "nl": "Een concreet gespreksonderwerp voor MKB-klanten: beveiliging moet net zo snel worden als de aanval.",
+      "en": "A concrete talking point for SME clients: defence must get as fast as the attack."
+     },
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+    },
+    {
+     "h": {
+      "nl": "OpenAI zegt dat zijn AI een beroemd wiskundig vermoeden heeft weerlegd",
+      "en": "OpenAI says its AI disproved a famous math conjecture"
+     },
+     "s": {
+      "nl": "Een intern model zou het gladde vierdimensionale vermoeden van Poincaré hebben weerlegd in zes artikelen. Wiskundigen zijn pas begonnen met controleren.",
+      "en": "An internal model reportedly disproved the smooth four-dimensional Poincaré conjecture in six papers. Mathematicians have only begun checking it."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Unite.AI",
+     "url": "https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/"
+    },
+    {
+     "h": {
+      "nl": "Nadella: Copilot is er alleen als je het wilt, AI moet vertrouwen terugwinnen",
+      "en": "Nadella: Copilot is only there when you want it, AI must earn back trust"
+     },
+     "s": {
+      "nl": "De Microsoft-topman reageerde op kritiek dat Copilot wordt opgedrongen. De sector moet volgens hem het vertrouwen van gebruikers terugverdienen.",
+      "en": "The Microsoft chief responded to criticism that Copilot is forced on users. The industry must earn back users' trust, he said."
+     },
+     "i": {
+      "nl": "Bruikbaar voor partners: adoptie draait om vrijwillig nut, niet om uitrol.",
+      "en": "Useful for partners: adoption is about voluntary value, not rollout."
+     },
+     "src": "Windows Latest",
+     "url": "https://windowslatest.com/2026/12/05/only-there-when-you-want-it-satya-nadella-insists-copilot-isnt-forced-on-you-but-admits-the-ai-industry-has-to-earn-back-the-permission-after-a-massive-b"
+    },
+    {
+     "h": {
+      "nl": "Meta verwijdert opnieuw 750.000 accounts van Australische minderjarigen",
+      "en": "Meta removes another 750,000 accounts of Australian minors"
+     },
+     "s": {
+      "nl": "Dat gebeurt onder de Australische wet die sociale media verbiedt voor kinderen onder de zestien. Dit jaar zijn het er al anderhalf miljoen.",
+      "en": "This is under Australia's law banning social media for under-16s. The total this year is now 1.5 million."
+     },
+     "i": {
+      "nl": "Het kabinet wil een Europese minimumleeftijd, 63 procent van de Nederlanders steunt een verbod onder de zestien.",
+      "en": "The Dutch cabinet wants an EU minimum age, and 63 percent of Dutch people back an under-16 ban."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642554-meta-verwijdert-opnieuw-750-000-accounts-van-minderjarigen-uit-australie"
+    },
+    {
+     "h": {
+      "nl": "Indiase fabrieksarbeiders filmen hun werk om robots te trainen",
+      "en": "Indian factory workers film their work to train robots"
+     },
+     "s": {
+      "nl": "Met camera's op hun hoofd leggen arbeiders in Bangalore hun taken vast voor Amerikaanse AI-bedrijven. Ze krijgen ongeveer vijf euro per week extra.",
+      "en": "Wearing head cameras, workers in Bangalore record their tasks for American AI firms. They earn about five euros a week extra."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642624-met-iphones-op-hun-voorhoofd-maken-indiase-fabrieksarbeiders-hun-eigen-werk-overbodig"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Arsenal speelt gelijk in Noord-Londense derby, maar loopt toch uit",
+      "en": "Arsenal draw North London derby but extend lead"
+     },
+     "s": {
+      "nl": "Kudus zette Tottenham op voorsprong, Gabriel kopte gelijk: 1-1. Omdat City en Liverpool ook niet wonnen, staat Arsenal vier punten los.",
+      "en": "Kudus put Spurs ahead, Gabriel headed the equaliser: 1-1. With City and Liverpool also failing to win, Arsenal lead by four points."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/report/559583"
+    },
+    {
+     "h": {
+      "nl": "Oranje kent zijn mogelijke tegenstanders in de EK-kwalificatie",
+      "en": "Netherlands learn possible Euro 2028 qualifying opponents"
+     },
+     "s": {
+      "nl": "Wint Oranje in maart van Portugal, dan wachten Slovenië, IJsland en Bulgarije. Bij verlies volgen Noord-Ierland, Montenegro, Luxemburg en Litouwen.",
+      "en": "If Oranje beat Portugal in March, Slovenia, Iceland and Bulgaria await. If not, Northern Ireland, Montenegro, Luxembourg and Lithuania."
+     },
+     "i": {
+      "nl": "De kwartfinale tegen Portugal bepaalt dus ook de route naar het EK.",
+      "en": "The Portugal quarter-final also decides the road to Euro 2028."
+     },
+     "src": "Voetbalprimeur",
+     "url": "https://www.voetbalprimeur.nl/nieuws/2167005/oranje-kent-route-naar-ek-2028-dit-zijn-de-tegenstanders-in-de-kwalificatie.html"
+    },
+    {
+     "h": {
+      "nl": "Feyenoord verliest van hekkensluiter Willem II, Ajax klimt naar plek twee",
+      "en": "Feyenoord lose to bottom side Willem II, Ajax climb to second"
+     },
+     "s": {
+      "nl": "Feyenoord ging met 1-0 onderuit en is negen duels zonder zege. Ajax won met 4-0 van FC Utrecht en profiteerde van verlies van Twente.",
+      "en": "Feyenoord lost 1-0 and are nine games without a win. Ajax beat FC Utrecht 4-0 and benefited from Twente's defeat."
+     },
+     "i": {
+      "nl": "PSV blijft koploper na de zege bij AZ.",
+      "en": "PSV stay top after their win at AZ."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/06/feyenoord-lose-bottom-club-willem-ii-twente-also-suffer-defeat"
+    },
+    {
+     "h": {
+      "nl": "Verstappen wint slotrace in Abu Dhabi, emotioneel afscheid van Lambiase",
+      "en": "Verstappen wins Abu Dhabi finale, emotional farewell to Lambiase"
+     },
+     "s": {
+      "nl": "Vanaf plek vier won Verstappen voor Piastri en kampioen Antonelli. Het was zijn laatste race met engineer Lambiase, die naar McLaren gaat.",
+      "en": "From fourth on the grid Verstappen won ahead of Piastri and champion Antonelli. It was his last race with engineer Lambiase, who joins McLaren."
+     },
+     "i": {
+      "nl": "Een sterk slot van het seizoen voor de Nederlandse coureur.",
+      "en": "A strong end to the season for the Dutch driver."
+     },
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
+    },
+    {
+     "h": {
+      "nl": "Heerenveen wint onrustige Friese derby van Cambuur",
+      "en": "Heerenveen win turbulent Frisian derby against Cambuur"
+     },
+     "s": {
+      "nl": "Heerenveen draaide een achterstand om naar 2-1. Het duel lag twee keer stil door vuurwerk en de burgemeester liet uitspelen uit vrees voor meer onrust.",
+      "en": "Heerenveen turned a deficit into a 2-1 win. The match was halted twice for fireworks and the mayor let it finish for fear of more unrest."
+     },
+     "i": {
+      "nl": "Opnieuw discussie over geweld en vuurwerk in Nederlandse stadions.",
+      "en": "Fresh debate over violence and fireworks in Dutch stadiums."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642632-veel-onrust-rond-friese-derby-burgemeester-laat-uitspelen-uit-vrees-voor-meer-ongeregeldheden"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Vandaag worden de nominaties voor de Golden Globes bekendgemaakt",
+      "en": "Golden Globe nominations are announced today"
+     },
+     "s": {
+      "nl": "De genomineerden in 28 categorieën worden vanmiddag rond kwart over twee Nederlandse tijd onthuld. Het is de eerste grote graadmeter richting de Oscars.",
+      "en": "Nominees in 28 categories are revealed this afternoon around 2.15 pm Dutch time. It is the first big indicator on the road to the Oscars."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/news/2027-golden-globes-nominations-what-to-know/"
+    },
+    {
+     "h": {
+      "nl": "Fortnite-evenement met Drake trekt recordaantal van negentien miljoen spelers",
+      "en": "Fortnite event with Drake draws record 19 million players"
+     },
+     "s": {
+      "nl": "Het live-evenement was het grootste ooit. Het nieuwe Infinite-seizoen voegt ook tijdelijk een first-person Battle Royale toe.",
+      "en": "The live event was the biggest ever. The new Infinite season also adds a temporary first-person Battle Royale mode."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Push Square",
+     "url": "https://www.pushsquare.com/news/2026/12/fortnite-live-event-breaks-concurrent-player-record-adds-fps-mode-in-new-infinite-season"
+    },
+    {
+     "h": {
+      "nl": "Insider belooft minstens één grote onthulling bij The Game Awards",
+      "en": "Insider promises at least one big reveal at The Game Awards"
+     },
+     "s": {
+      "nl": "Greg Miller van Kinda Funny zegt dat er een aankondiging komt die het publiek zal laten juichen. Jason Schreier hoorde juist niets over grote verrassingen.",
+      "en": "Kinda Funny's Greg Miller says one announcement will get a big pop. Bloomberg's Jason Schreier says he has not heard of huge surprises."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "TheGamer",
+     "url": "https://www.thegamer.com/the-game-awards-2026-at-least-one-major-reveal-insider-says/"
+    },
+    {
+     "h": {
+      "nl": "Violent Night 2 start matig, Hunger Games blijft bovenaan",
+      "en": "Violent Night 2 opens softly, Hunger Games stays on top"
+     },
+     "s": {
+      "nl": "Het kerstvervolg haalde 7,5 miljoen dollar, flink minder dan deel één. Een verlengde versie van Spider-Man: Brand New Day ging juist hard vooruit.",
+      "en": "The Christmas sequel took 7.5 million dollars, well below the first film. An extended cut of Spider-Man: Brand New Day surged."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Awards Radar",
+     "url": "https://awardsradar.com/2026/12/06/box-office-report-december-6/"
+    },
+    {
+     "h": {
+      "nl": "Officiële GTA 6-score van Justice verschijnt vrijdag",
+      "en": "Justice's official GTA 6 score arrives Friday"
+     },
+     "s": {
+      "nl": "De drie uur lange score van het Franse duo komt op streamingdiensten, cd en vinyl. De gelicentieerde soundtrack verscheen al in november.",
+      "en": "The French duo's three-hour score lands on streaming, CD and vinyl. The licensed soundtrack came out in November."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Game Rant",
+     "url": "https://gamerant.com/gta-6-original-score-release-december-11-2026/"
+    }
+   ]
+  }
+ ]
+}
