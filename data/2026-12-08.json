@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-08",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Trump dreigt hulp aan Oekraïne te stoppen en troepen uit Europa te halen bij een shutdown",
+      "en": "Trump threatens to end Ukraine aid and pull troops from Europe in a shutdown"
+     },
+     "s": {
+      "nl": "Komt het Congres voor het weekend niet tot een begrotingsakkoord, dan ligt er een order klaar om duizenden Amerikaanse militairen uit Europa terug te trekken.",
+      "en": "If Congress fails to agree funding before the weekend, an order is ready to withdraw thousands of US troops from Europe."
+     },
+     "i": {
+      "nl": "Nederland gaf maandag nog 350 miljoen euro voor Amerikaanse wapens voor Oekraïne via de NAVO.",
+      "en": "The Netherlands pledged 350 million euros on Monday for US weapons for Ukraine via NATO."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642800-trump-dreigt-met-vertrek-troepen-uit-europa-en-stop-steun-oekraine-bij-shutdown"
+    },
+    {
+     "h": {
+      "nl": "Saksen-Anhalt stemt vandaag over mogelijk eerste AfD-premier van een Duitse deelstaat",
+      "en": "Saxony-Anhalt votes today on what could be Germany's first AfD state premier"
+     },
+     "s": {
+      "nl": "De AfD heeft 39 van de 83 zetels en komt drie stemmen tekort. In een derde ronde volstaat een gewone meerderheid, waardoor onthoudingen Ulrich Siegmund aan de macht kunnen helpen.",
+      "en": "The AfD holds 39 of 83 seats, three short of a majority. A third round needs only a simple majority, so abstentions could put Ulrich Siegmund in office."
+     },
+     "i": {
+      "nl": "Voor het eerst sinds de oorlog zou extreemrechts een Duitse deelstaat besturen, vlak over de grens van onze grootste handelspartner.",
+      "en": "The far right would run a German state for the first time since the war, in the Netherlands' largest trading partner."
+     },
+     "src": "Reuters",
+     "url": "https://sg.news.yahoo.com/explainer-does-vote-saxony-anhalt-081347449.html"
+    },
+    {
+     "h": {
+      "nl": "Iran meldt vier tankers in brand na mijnexplosies in de Straat van Hormuz",
+      "en": "Iran says four tankers caught fire after hitting mines in the Strait of Hormuz"
+     },
+     "s": {
+      "nl": "Volgens de Revolutionaire Garde voeren de schepen door niet-toegestane vaargeulen. Reuters kon de meldingen nog niet bevestigen.",
+      "en": "The Revolutionary Guards say the ships used unauthorised channels. Reuters could not yet verify the reports."
+     },
+     "i": {
+      "nl": "De scheepvaart naar Rotterdam en de Nederlandse marine-inzet in de regio blijven kwetsbaar.",
+      "en": "Shipping to Rotterdam and the Dutch naval presence in the region remain exposed."
+     },
+     "src": "Reuters",
+     "url": "https://theprint.in/world/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz/3120354/"
+    },
+    {
+     "h": {
+      "nl": "Honderddrieëndertig landen beloven zich aan het oorlogsrecht te houden",
+      "en": "133 countries pledge to uphold the laws of war"
+     },
+     "s": {
+      "nl": "Op een conferentie in Jordanië tekenden ze een verklaring over humanitair oorlogsrecht. Israël en Myanmar deden niet mee.",
+      "en": "At a conference in Jordan they signed a declaration on international humanitarian law. Israel and Myanmar did not join."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference"
+    },
+    {
+     "h": {
+      "nl": "Mona Keijzer presenteert nieuwe partij Vooruit CVN",
+      "en": "Mona Keijzer launches new party Vooruit CVN"
+     },
+     "s": {
+      "nl": "De conservatieve partij wil een kleine overheid en veel minder migratie, en zegt al ruim 4.000 leden te hebben.",
+      "en": "The conservative party wants small government and much lower migration, and claims over 4,000 members."
+     },
+     "i": {
+      "nl": "De partij doet mee aan de Provinciale Statenverkiezingen van 17 maart en trekt nu al BBB-politici weg.",
+      "en": "It will contest the 17 March provincial elections and is already drawing BBB politicians."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642754-nieuwe-partij-mona-keijzer-heet-vooruit-cvn-kleine-overheid-minder-migranten"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Tesla en SpaceX blazen fusie af, Tesla-aandeel keldert tien procent",
+      "en": "Tesla and SpaceX call off merger, Tesla shares sink 10 percent"
+     },
+     "s": {
+      "nl": "De bedrijven werden het niet eens over de waardering. Ook Nvidia daalde verder, waardoor de Nasdaq anderhalf procent verloor.",
+      "en": "The companies could not agree on valuation. Nvidia also fell further, dragging the Nasdaq down 1.5 percent."
+     },
+     "i": {
+      "nl": "Ook de AEX en ASML staan onder druk door de onrust rond AI-aandelen.",
+      "en": "The AEX and ASML are also under pressure from the AI stock jitters."
+     },
+     "src": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/"
+    },
+    {
+     "h": {
+      "nl": "Minister Sjoerdsma reist naar Washington om Amerikaanse exportregels voor ASML te stoppen",
+      "en": "Minister Sjoerdsma heads to Washington to stop US export rules hitting ASML"
+     },
+     "s": {
+      "nl": "Een Amerikaans wetsvoorstel kan ASML ook het onderhoud van machines in China verbieden. Dat kan tien procent omzet kosten.",
+      "en": "A US bill could also bar ASML from servicing machines in China, potentially costing ten percent of revenue."
+     },
+     "i": {
+      "nl": "Het gaat om banen en omzet van ons grootste techbedrijf; half december stemt het Congres.",
+      "en": "Jobs and revenue at the biggest Dutch tech firm are at stake; Congress votes in mid-December."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/07/dutch-minister-heads-us-fight-bill-threatening-10-asmls-projected-revenue"
+    },
+    {
+     "h": {
+      "nl": "Olieprijs daalt toch, ondanks mijnen in de Straat van Hormuz",
+      "en": "Oil falls despite mines in the Strait of Hormuz"
+     },
+     "s": {
+      "nl": "Brent zakte voor de vierde dag op rij naar ruim 89 dollar. OPEC+ houdt de productie gelijk en Saudi-Arabië verlaagt zijn prijzen.",
+      "en": "Brent fell for a fourth day to just over 89 dollars. OPEC+ is holding output steady and Saudi Arabia cut prices."
+     },
+     "i": {
+      "nl": "Dat kan de stijging van brandstofprijzen aan de pomp wat afremmen.",
+      "en": "That could ease fuel prices at Dutch pumps somewhat."
+     },
+     "src": "Reuters",
+     "url": "https://wncy.com/2026/12/07/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk/"
+    },
+    {
+     "h": {
+      "nl": "Wapenindustrie haalt recordomzet, Europese makers groeien het hardst",
+      "en": "Arms makers post record revenue, European firms grow fastest"
+     },
+     "s": {
+      "nl": "De honderd grootste wapenbedrijven zetten volgens SIPRI 766 miljard dollar om. Europese bedrijven groeiden dertien procent.",
+      "en": "The top 100 arms firms took in 766 billion dollars, SIPRI says. European companies grew 13 percent."
+     },
+     "i": {
+      "nl": "Nederlandse toeleveranciers profiteren mee van de hogere Europese defensie-uitgaven.",
+      "en": "Dutch suppliers benefit from higher European defence spending."
+     },
+     "src": "DW",
+     "url": "https://www.dw.com/en/europe-drives-global-arms-sales-to-a-record-high/a-80158880"
+    },
+    {
+     "h": {
+      "nl": "AI-zoekmachines jagen de advertentiemarkt op",
+      "en": "AI search drives up advertising growth"
+     },
+     "s": {
+      "nl": "WPP Media verwacht dit jaar elf procent groei in advertenties wereldwijd. Advertenties in AI-zoekresultaten verdubbelen volgend jaar naar bijna 23 miljard dollar.",
+      "en": "WPP Media now expects 11 percent global ad growth this year. Ads in AI search results should more than double to nearly 23 billion dollars next year."
+     },
+     "i": {
+      "nl": "Voor MKB-klanten wordt zichtbaar zijn in AI-antwoorden net zo belangrijk als in Google.",
+      "en": "For small businesses, showing up in AI answers becomes as important as ranking in Google."
+     },
+     "src": "WSJ",
+     "url": "https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Microsoft zet Claude morgen standaard aan in zakelijke Copilot in Nederland",
+      "en": "Microsoft switches Claude on by default in business Copilot in the Netherlands tomorrow"
+     },
+     "s": {
+      "nl": "Organisaties die geen keuze hebben opgeslagen, krijgen vanaf 9 december toegang voor alle gebruikers. De verwerking gebeurt voorlopig nog in de VS.",
+      "en": "Organisations without a saved choice get access for all users from 9 December. Processing still happens in the US for now."
+     },
+     "i": {
+      "nl": "Beheerders kunnen het vandaag nog uitzetten in het Microsoft 365-beheercentrum, een goed gespreksonderwerp met klanten.",
+      "en": "Admins can still switch it off today in the Microsoft 365 admin center, a timely topic for clients."
+     },
+     "src": "AI Wereld",
+     "url": "https://aiwereld.nl/nieuws/claude-microsoft-365-copilot-standaard-aan-9-december-2026"
+    },
+    {
+     "h": {
+      "nl": "Nvidia, Microsoft en OpenAI willen dat AI-agents met elkaar kunnen samenwerken",
+      "en": "Nvidia, Microsoft and OpenAI want AI agents to work together"
+     },
+     "s": {
+      "nl": "In een open brief kondigen ze met Notion een consortium aan om kennis en instructies tussen assistenten te delen. Gesprekken en geheugen mogen privé blijven.",
+      "en": "In an open letter they and Notion announce a consortium to share knowledge and instructions across assistants. Chats and memory may stay private."
+     },
+     "i": {
+      "nl": "Minder vendor lock-in maakt agents voor MKB-bedrijven makkelijker in te voeren.",
+      "en": "Less vendor lock-in makes agents easier for small businesses to adopt."
+     },
+     "src": "Reuters",
+     "url": "https://www.investing.com/news/stock-market-news/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports-5071503"
+    },
+    {
+     "h": {
+      "nl": "NAVO-chef Rutte waarschuwt dat AI versleuteling eerder kan kraken dan gedacht",
+      "en": "NATO chief Rutte warns AI could crack encryption sooner than expected"
+     },
+     "s": {
+      "nl": "Hij verwijst naar een recente waarschuwing van de Amerikaanse NSA. Bedrijven moeten upgrades die voor vijf jaar gepland stonden mogelijk binnen een jaar afronden.",
+      "en": "He cites a recent US NSA warning. Firms may need to finish upgrades planned over five years within one."
+     },
+     "i": {
+      "nl": "Ook Nederlandse bedrijven doen er goed aan hun overstap naar nieuwe versleuteling te versnellen.",
+      "en": "Dutch firms would also do well to speed up their move to new encryption."
+     },
+     "src": "Anadolu",
+     "url": "https://www.anews.com.tr/world/2026/12/07/nato-chief-warns-ai-could-threaten-encryption-systems-sooner-than-expected"
+    },
+    {
+     "h": {
+      "nl": "Meta brengt zijn AI-agent Muse naar Nederland",
+      "en": "Meta brings its AI agent Muse to the Netherlands"
+     },
+     "s": {
+      "nl": "Muse kan taken uitvoeren, zoals een reis plannen of een mail opstellen. Sinds gisteren is hij in de hele EU beschikbaar.",
+      "en": "Muse can carry out tasks such as planning a trip or drafting an email. It launched across the EU yesterday."
+     },
+     "i": {
+      "nl": "Hoeveel Muse kan, hangt af van de apps en toestemmingen die je koppelt.",
+      "en": "What Muse can do depends on the apps and permissions you connect."
+     },
+     "src": "AI Wereld",
+     "url": "https://aiwereld.nl/nieuws/meta-muse-ai-agent-nederland-beschikbaar-december-2026"
+    },
+    {
+     "h": {
+      "nl": "Zesentwintig datacenterplannen in Noord-Holland, vooral in Haarlemmermeer",
+      "en": "26 data centre plans in North Holland, mostly in Haarlemmermeer"
+     },
+     "s": {
+      "nl": "Onderzoek van NH Nieuws en Leitmotiv laat zien dat ze samen 3,2 procent van de Nederlandse stroom zouden gebruiken.",
+      "en": "Research by NH Nieuws and Leitmotiv shows they would together use 3.2 percent of Dutch electricity."
+     },
+     "i": {
+      "nl": "Dat zet extra druk op het toch al volle stroomnet in de Randstad.",
+      "en": "That adds pressure to the already congested Randstad power grid."
+     },
+     "src": "NH Nieuws",
+     "url": "https://www.nhnieuws.nl/nieuws/366024/onderzoek-toekomstige-datacenters-leitmotiv"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Volledig vonnis tegen Manchester City onthult opgeblazen inkomsten van 830 miljoen pond",
+      "en": "Full Manchester City verdict reveals 830 million pounds of inflated income"
+     },
+     "s": {
+      "nl": "Het 958 pagina's tellende rapport beschrijft verkapte financiering via sponsors. City is in beroep, een uitspraak volgt in het nieuwe jaar.",
+      "en": "The 958-page report describes disguised funding through sponsors. City are appealing, with a ruling due in the new year."
+     },
+     "i": {
+      "nl": "Verliest City het beroep, dan dreigen titelverlies en mogelijk degradatie.",
+      "en": "If City lose the appeal, they risk losing titles and possibly relegation."
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know"
+    },
+    {
+     "h": {
+      "nl": "Barcelona en Manchester City treffen elkaar vanavond in de Champions League",
+      "en": "Barcelona host Manchester City in the Champions League tonight"
+     },
+     "s": {
+      "nl": "Barcelona staat vierde, City achtste. Rodri speelt tegen zijn oude club, Barça mist Pedri en Lamine Yamal. Ook Manchester United en Aston Villa spelen.",
+      "en": "Barcelona are fourth, City eighth. Rodri faces his old club, while Barça miss Pedri and Lamine Yamal. Man United and Aston Villa also play."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Sports Illustrated",
+     "url": "https://www.si.com/soccer/champions-league-predictions-12-8-26-barcelona-man-city-man-utd"
+    },
+    {
+     "h": {
+      "nl": "Feyenoord moet in Noorwegen winnen om nog kans te houden in de Champions League",
+      "en": "Feyenoord must win in Norway to keep Champions League hopes alive"
+     },
+     "s": {
+      "nl": "Met drie punten staat Feyenoord 32e. Tegen Viking ontbreken onder meer Beelen, Bos en Nieuwkoop, en de vorm is slecht met één zege in tien duels.",
+      "en": "On three points Feyenoord are 32nd. Beelen, Bos and Nieuwkoop are among the absentees, and form is poor with one win in ten."
+     },
+     "i": {
+      "nl": "Verlies kost Nederland ook punten op de UEFA-coëfficiëntenlijst.",
+      "en": "Defeat also costs the Netherlands UEFA coefficient points."
+     },
+     "src": "Football.com",
+     "url": "https://football.com/ng/news/167444"
+    },
+    {
+     "h": {
+      "nl": "Kabinet en burgemeesters dreigen met wedstrijden zonder uitsupporters",
+      "en": "Government and mayors threaten matches without away fans"
+     },
+     "s": {
+      "nl": "Na vuurwerk bij Heerenveen tegen Cambuur en Go Ahead tegen Twente willen minister Van Weel en burgemeester Depla uitpubliek weren. Lege stadions sluiten ze niet uit.",
+      "en": "After pyrotechnics halted Heerenveen v Cambuur and Go Ahead v Twente, minister Van Weel and mayor Depla want to bar away fans. Empty stadiums are not ruled out."
+     },
+     "i": {
+      "nl": "Voor supporters in heel het betaald voetbal kan dit grote gevolgen hebben.",
+      "en": "This could have big consequences for fans across Dutch professional football."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642767-minister-van-justitie-en-voetbalburgemeester-depla-dreigen-met-duels-zonder-uitpubliek"
+    },
+    {
+     "h": {
+      "nl": "Gukesh brengt spanning terug in WK schaken met zege met zwart",
+      "en": "Gukesh brings tension back to the world chess title match with a win as Black"
+     },
+     "s": {
+      "nl": "De regerend wereldkampioen boekte een belangrijke overwinning en maakt de tweekamp weer spannend.",
+      "en": "The reigning champion scored a key win to make the match close again."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642787-titelhouder-gukesh-brengt-spanning-terug-op-wk-schaken-door-zege-met-zwarte-stukken"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "GTA 6 maakt kans op game van het jaar bij The Game Awards",
+      "en": "GTA 6 is up for Game of the Year at The Game Awards"
+     },
+     "s": {
+      "nl": "De andere kanshebbers zijn onder meer 007 First Light, Resident Evil Requiem en Zelda: Ocarina of Time. De show is in de nacht van donderdag op vrijdag.",
+      "en": "Rivals include 007 First Light, Resident Evil Requiem and Zelda: Ocarina of Time. The show runs Thursday night."
+     },
+     "i": {
+      "nl": "In Nederland begint de uitzending vrijdag om half twee 's nachts.",
+      "en": "In the Netherlands it starts at 1:30 on Friday morning."
+     },
+     "src": "Forbes",
+     "url": "https://www.forbes.com/sites/brianmazique/2026/12/07/gta-6-is-up-for-game-of-the-year-at-the-game-awards-and-one-of-its-5-rivals-retells-a-story-nintendo-first-told-in-1998/"
+    },
+    {
+     "h": {
+      "nl": "The Odyssey van Christopher Nolan leidt de Golden Globe-nominaties met negen",
+      "en": "Christopher Nolan's The Odyssey leads Golden Globe nominations with nine"
+     },
+     "s": {
+      "nl": "La Bola Negra en The Invite volgen met zeven. Bij series is Beef koploper met vijf nominaties. De uitreiking is op 10 januari.",
+      "en": "La Bola Negra and The Invite follow with seven. Beef leads TV with five. The ceremony is on 10 January."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/odyssey-tops-2027-golden-globes-133252774.html"
+    },
+    {
+     "h": {
+      "nl": "Fortnite Infinite is begonnen met een nieuwe kaart en een eerste-persoonsweergave",
+      "en": "Fortnite Infinite has begun with a new map and a first-person view"
+     },
+     "s": {
+      "nl": "Epic noemt het nieuwe seizoen het einde van een tijdperk. Er is een kaart met verschillende gebieden en een grote muur.",
+      "en": "Epic calls the new season the end of an era, with a varied map and a huge wall."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "GamesRadar",
+     "url": "https://www.gamesradar.com/games/fortnite/fortnite-infinite/"
+    },
+    {
+     "h": {
+      "nl": "Banksy eert de overleden acteur Michael Caine met een nieuw kunstwerk",
+      "en": "Banksy honours the late actor Michael Caine with a new artwork"
+     },
+     "s": {
+      "nl": "De anonieme kunstenaar maakte een eerbetoon aan de Britse filmlegende, die op 93-jarige leeftijd overleed.",
+      "en": "The anonymous artist paid tribute to the British film legend, who died aged 93."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642801-banksy-eert-overleden-acteur-michael-caine-93-met-nieuw-kunstwerk"
+    },
+    {
+     "h": {
+      "nl": "Queen weer op één in de Top 2000, Jolene van Dolly Parton op tien",
+      "en": "Queen back at number one in the Top 2000, Dolly Parton's Jolene at ten"
+     },
+     "s": {
+      "nl": "Queen staat opnieuw bovenaan de jaarlijkse lijst van NPO Radio 2.",
+      "en": "Queen tops the annual NPO Radio 2 list once again."
+     },
+     "i": {
+      "nl": "De lijst is vanaf Kerst weer te horen op Radio 2.",
+      "en": "The list airs on Radio 2 from Christmas."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642764-jolene-van-dolly-parton-op-tien-in-top-2000-queen-weer-op-een"
+    }
+   ]
+  }
+ ]
+}

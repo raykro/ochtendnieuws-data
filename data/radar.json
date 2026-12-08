@@ -1,14 +1,34 @@
 {
- "dateIso": "2026-12-07",
- "updated": "17:44",
+ "dateIso": "2026-12-08",
+ "updated": "07:30",
  "items": [
-  {"nl": "<b>Net binnen</b> Minister Sjoerdsma met spoed naar VS om exportbeperking ASML te stoppen", "en": "<b>Just in</b> Minister Sjoerdsma rushes to US to fight ASML export curbs"},
-  {"nl": "<b>Net binnen</b> Nasdaq opent ruim 1 procent lager, Nvidia zakt verder", "en": "<b>Just in</b> Nasdaq opens over 1 percent lower as Nvidia slides further"},
-  {"nl": "<b>Net binnen</b> Taiwanese beurs ruim 5 procent omlaag na Nvidia-onderzoek naar zendingen", "en": "<b>Just in</b> Taiwan stocks fall over 5 percent after Nvidia shipment review"},
-  {"nl": "<b>Net binnen</b> The Odyssey leidt Golden Globe-nominaties met negen nominaties", "en": "<b>Just in</b> The Odyssey leads Golden Globe nominations with nine nods"},
-  {"nl": "<b>Di 18:45</b> Champions League: Viking tegen Feyenoord, om 21:00 onder meer Barcelona tegen Manchester City", "en": "<b>Tue 18:45</b> Champions League: Viking v Feyenoord, at 21:00 Barcelona v Manchester City among others"},
-  {"nl": "<b>Wo 20:00</b> Fed-rentebesluit, renteverhoging verwacht. Ook deadline Nvidia-kwartaalrapport en cijfers Broadcom", "en": "<b>Wed 20:00</b> Fed rate decision, hike expected. Also Nvidia filing deadline and Broadcom earnings"},
-  {"nl": "<b>Wo 21:00</b> Champions League: PSV tegen Atlético Madrid en Arsenal tegen Real Madrid", "en": "<b>Wed 21:00</b> Champions League: PSV v Atlético Madrid and Arsenal v Real Madrid"},
-  {"nl": "<b>Do</b> Amerikaanse inflatiecijfers, Huang getuigt in Congres en 's nachts The Game Awards", "en": "<b>Thu</b> US CPI, Huang testifies to Congress and The Game Awards overnight"}
+  {
+   "nl": "<b>Di 09:15</b> Saksen-Anhalt stemt over AfD'er Siegmund als deelstaatpremier",
+   "en": "<b>Tue 09:15</b> Saxony-Anhalt votes on AfD's Siegmund as state premier"
+  },
+  {
+   "nl": "<b>Di 18:45</b> Champions League: Viking tegen Feyenoord, om 21:00 Barcelona tegen Manchester City",
+   "en": "<b>Tue 18:45</b> Champions League: Viking v Feyenoord, at 21:00 Barcelona v Manchester City"
+  },
+  {
+   "nl": "<b>Wo</b> Claude standaard aan in zakelijke Copilot, Sjoerdsma in Washington over ASML",
+   "en": "<b>Wed</b> Claude on by default in business Copilot, Sjoerdsma in Washington over ASML"
+  },
+  {
+   "nl": "<b>Wo 20:00</b> Fed-rentebesluit, renteverhoging verwacht",
+   "en": "<b>Wed 20:00</b> Fed rate decision, hike expected"
+  },
+  {
+   "nl": "<b>Wo 21:00</b> Champions League: PSV tegen Atlético Madrid en Arsenal tegen Real Madrid",
+   "en": "<b>Wed 21:00</b> Champions League: PSV v Atlético Madrid and Arsenal v Real Madrid"
+  },
+  {
+   "nl": "<b>Do</b> Amerikaanse inflatiecijfers, 's nachts om 01:30 The Game Awards",
+   "en": "<b>Thu</b> US CPI, The Game Awards at 01:30 CET overnight"
+  },
+  {
+   "nl": "<b>Vr</b> Deadline Amerikaanse begroting, anders dreigt een shutdown",
+   "en": "<b>Fri</b> US funding deadline, shutdown looms otherwise"
+  }
  ]
 }
