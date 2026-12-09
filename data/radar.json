@@ -1,34 +1,14 @@
 {
  "dateIso": "2026-12-09",
- "updated": "07:30",
+ "updated": "12:18",
  "items": [
-  {
-   "nl": "<b>Vandaag</b> Deadline voor Nvidia om uitgestelde kwartaalcijfers in te dienen",
-   "en": "<b>Today</b> Deadline for Nvidia to file its delayed quarterly report"
-  },
-  {
-   "nl": "<b>20:00</b> Fed-rentebesluit, verhoging naar 4 tot 4,25 procent verwacht",
-   "en": "<b>20:00</b> Fed rate decision, hike to 4 to 4.25 percent expected"
-  },
-  {
-   "nl": "<b>21:00</b> Champions League: PSV tegen Atlético Madrid, Arsenal tegen Real Madrid",
-   "en": "<b>21:00</b> Champions League: PSV v Atlético Madrid, Arsenal v Real Madrid"
-  },
-  {
-   "nl": "<b>Do</b> Tweede Kamer stemt over de begrotingen, waaronder klimaat",
-   "en": "<b>Thu</b> Dutch parliament votes on budgets, including climate"
-  },
-  {
-   "nl": "<b>Do-nacht</b> The Game Awards, GTA 6 favoriet voor game van het jaar",
-   "en": "<b>Thu night</b> The Game Awards, GTA 6 favourite for game of the year"
-  },
-  {
-   "nl": "<b>Vr</b> Deadline Amerikaanse begroting, Kamerbrief over kerncentrale Terneuzen",
-   "en": "<b>Fri</b> US funding deadline, Dutch letter on Terneuzen nuclear plant"
-  },
-  {
-   "nl": "<b>Volgende week</b> Avengers: Doomsday en Dune: Part Three in de bioscoop",
-   "en": "<b>Next week</b> Avengers: Doomsday and Dune: Part Three hit cinemas"
-  }
+  {"nl": "<b>11:31</b> Spotify sluit Nederlands kantoor en schrapt wereldwijd honderden banen", "en": "<b>11:31</b> Spotify closes Dutch office, cuts hundreds of jobs worldwide"},
+  {"nl": "<b>11:40</b> Bestuurder van busje met gewapende mannen in Overasselt bekent", "en": "<b>11:40</b> Driver of van with armed men in Overasselt confesses"},
+  {"nl": "<b>Net binnen</b> Protesten van Hezbollah-aanhangers zorgen al dagen voor chaos in Libanon", "en": "<b>Just in</b> Hezbollah supporters' protests cause days of chaos in Lebanon"},
+  {"nl": "<b>Vandaag</b> Deadline voor Nvidia om uitgestelde kwartaalcijfers in te dienen", "en": "<b>Today</b> Deadline for Nvidia to file its delayed quarterly report"},
+  {"nl": "<b>20:00</b> Fed-rentebesluit, verhoging naar 4 tot 4,25 procent verwacht", "en": "<b>20:00</b> Fed rate decision, hike to 4 to 4.25 percent expected"},
+  {"nl": "<b>21:00</b> Champions League: PSV tegen Atlético Madrid, Arsenal tegen Real Madrid", "en": "<b>21:00</b> Champions League: PSV v Atlético Madrid, Arsenal v Real Madrid"},
+  {"nl": "<b>Do</b> Tweede Kamer stemt over de begrotingen, waaronder klimaat", "en": "<b>Thu</b> Dutch parliament votes on budgets, including climate"},
+  {"nl": "<b>Vr</b> Deadline Amerikaanse begroting, Kamerbrief over kerncentrale Terneuzen", "en": "<b>Fri</b> US funding deadline, Dutch letter on Terneuzen nuclear plant"}
  ]
 }
