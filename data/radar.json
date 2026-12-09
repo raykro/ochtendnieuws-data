@@ -1,14 +1,34 @@
 {
- "dateIso": "2026-12-08",
- "updated": "17:44",
+ "dateIso": "2026-12-09",
+ "updated": "07:30",
  "items": [
-  {"nl": "<b>Net binnen</b> AfD'er Siegmund in tweede ronde gekozen tot premier van Saksen-Anhalt", "en": "<b>Just in</b> AfD's Siegmund elected Saxony-Anhalt premier in second round"},
-  {"nl": "<b>Net binnen</b> Siegmund kreeg 44 van 83 stemmen, ook steun van buiten de AfD", "en": "<b>Just in</b> Siegmund won 44 of 83 votes, including support beyond the AfD"},
-  {"nl": "<b>Net binnen</b> Europese beurzen vlak, Thyssenkrupp ruim 6 procent lager na winstwaarschuwing", "en": "<b>Just in</b> European stocks flat, Thyssenkrupp down over 6 percent on cash flow warning"},
-  {"nl": "<b>Di 18:45</b> Champions League: Viking tegen Feyenoord, om 21:00 Barcelona tegen Manchester City", "en": "<b>Tue 18:45</b> Champions League: Viking v Feyenoord, at 21:00 Barcelona v Manchester City"},
-  {"nl": "<b>Wo</b> Claude standaard aan in zakelijke Copilot, Sjoerdsma in Washington over ASML", "en": "<b>Wed</b> Claude on by default in business Copilot, Sjoerdsma in Washington over ASML"},
-  {"nl": "<b>Wo 20:00</b> Fed-rentebesluit, renteverhoging verwacht", "en": "<b>Wed 20:00</b> Fed rate decision, hike expected"},
-  {"nl": "<b>Wo 21:00</b> Champions League: PSV tegen Atlético Madrid en Arsenal tegen Real Madrid", "en": "<b>Wed 21:00</b> Champions League: PSV v Atlético Madrid and Arsenal v Real Madrid"},
-  {"nl": "<b>Vr</b> Deadline Amerikaanse begroting, Huis en Senaat nog verdeeld, shutdown dreigt", "en": "<b>Fri</b> US funding deadline, House and Senate still split, shutdown looms"}
+  {
+   "nl": "<b>Vandaag</b> Deadline voor Nvidia om uitgestelde kwartaalcijfers in te dienen",
+   "en": "<b>Today</b> Deadline for Nvidia to file its delayed quarterly report"
+  },
+  {
+   "nl": "<b>20:00</b> Fed-rentebesluit, verhoging naar 4 tot 4,25 procent verwacht",
+   "en": "<b>20:00</b> Fed rate decision, hike to 4 to 4.25 percent expected"
+  },
+  {
+   "nl": "<b>21:00</b> Champions League: PSV tegen Atlético Madrid, Arsenal tegen Real Madrid",
+   "en": "<b>21:00</b> Champions League: PSV v Atlético Madrid, Arsenal v Real Madrid"
+  },
+  {
+   "nl": "<b>Do</b> Tweede Kamer stemt over de begrotingen, waaronder klimaat",
+   "en": "<b>Thu</b> Dutch parliament votes on budgets, including climate"
+  },
+  {
+   "nl": "<b>Do-nacht</b> The Game Awards, GTA 6 favoriet voor game van het jaar",
+   "en": "<b>Thu night</b> The Game Awards, GTA 6 favourite for game of the year"
+  },
+  {
+   "nl": "<b>Vr</b> Deadline Amerikaanse begroting, Kamerbrief over kerncentrale Terneuzen",
+   "en": "<b>Fri</b> US funding deadline, Dutch letter on Terneuzen nuclear plant"
+  },
+  {
+   "nl": "<b>Volgende week</b> Avengers: Doomsday en Dune: Part Three in de bioscoop",
+   "en": "<b>Next week</b> Avengers: Doomsday and Dune: Part Three hit cinemas"
+  }
  ]
 }

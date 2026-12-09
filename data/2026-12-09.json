@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-09",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "AfD'er Siegmund is gekozen als eerste extreemrechtse premier van een Duitse deelstaat",
+      "en": "AfD's Siegmund elected as first far-right premier of a German state"
+     },
+     "s": {
+      "nl": "Ulrich Siegmund werd premier van Saksen-Anhalt, mede met stemmen van buiten de AfD. Bondskanselier Merz spreekt van een ingrijpende breuk, Söder van een zwarte dag.",
+      "en": "Ulrich Siegmund became premier of Saxony-Anhalt, helped by votes from outside the AfD. Chancellor Merz called it a profound break, Söder a black day."
+     },
+     "i": {
+      "nl": "Duitsland is onze grootste handelspartner, politieke onrust daar raakt de Nederlandse export.",
+      "en": "Germany is the Netherlands' largest trading partner, so political turmoil there affects Dutch exports."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642934-geschokte-reacties-in-duitsland-met-extreemrechts-aan-de-macht-in-saksen-anhalt"
+    },
+    {
+     "h": {
+      "nl": "Houthi's treffen opnieuw een wolkenkrabber in Riyad, dertien gewonden",
+      "en": "Houthis hit another Riyadh skyscraper, thirteen injured"
+     },
+     "s": {
+      "nl": "De Kingdom Tower raakte beschadigd, al was de oorzaak nog niet duidelijk. Het is de derde aanval op het centrum van Riyad in ongeveer een week.",
+      "en": "The Kingdom Tower was damaged, though the exact cause was not yet clear. It is the third attack on central Riyadh in about a week."
+     },
+     "i": {
+      "nl": "Meer onrust in de Golf houdt de olieprijs en dus de prijs aan de Nederlandse pomp hoog.",
+      "en": "More unrest in the Gulf keeps oil prices, and Dutch fuel prices, high."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642962-opnieuw-wolkenkrabber-in-riyad-doelwit-van-houthi-aanval-13-gewonden"
+    },
+    {
+     "h": {
+      "nl": "Amerikaans Congres heeft tot vrijdag om een shutdown te voorkomen",
+      "en": "US Congress has until Friday to avert a shutdown"
+     },
+     "s": {
+      "nl": "Het geld raakt op 11 december op. Democraten willen geld voor aanvallen op Iran blokkeren zonder instemming van het Congres, Republikeinen willen begrotingen voor een heel jaar.",
+      "en": "Funding runs out on December 11. Democrats want to block money for offensive operations against Iran without congressional approval, Republicans want full-year budgets."
+     },
+     "i": {
+      "nl": "Trump dreigde eerder bij een shutdown troepen uit Europa te halen en de steun aan Oekraïne te stoppen.",
+      "en": "Trump previously threatened to pull troops from Europe and halt Ukraine aid in a shutdown."
+     },
+     "src": "IBTimes",
+     "url": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057"
+    },
+    {
+     "h": {
+      "nl": "Pakistan voert luchtaanvallen uit op Afghanistan als vergelding voor aanval op mijn",
+      "en": "Pakistan launches airstrikes on Afghanistan in retaliation for mine attack"
+     },
+     "s": {
+      "nl": "Bij aanvallen in de provincie Nimruz kwamen volgens Kabul drie Afghaanse militairen om. Pakistan zegt tientallen militanten te hebben gedood na een dodelijke aanval op een goudmijn.",
+      "en": "Kabul says strikes in Nimruz province killed three Afghan soldiers. Pakistan claims it killed dozens of militants after a deadly attack on a gold mine."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642889-meerdere-doden-bij-pakistaanse-luchtaanvallen-op-afghanistan"
+    },
+    {
+     "h": {
+      "nl": "Tweede Kamer wil dat gewelddadige neonazigroepen sneller verboden kunnen worden",
+      "en": "Dutch parliament wants violent neo-Nazi groups banned faster"
+     },
+     "s": {
+      "nl": "Een VVD-motie kreeg brede steun na een Zembla-documentaire over neonazistische vechtbijeenkomsten. Ook wordt onderzocht of symbolen van verboden groepen strafbaar kunnen worden.",
+      "en": "A VVD motion won broad support after a Zembla documentary on neo-Nazi fight gatherings. Parliament also wants to examine banning symbols of outlawed groups."
+     },
+     "i": {
+      "nl": "Een Hitlergroet is in Nederland nu niet altijd strafbaar, dat kan veranderen.",
+      "en": "A Nazi salute is currently not always punishable in the Netherlands, that may change."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642948-tweede-kamer-wil-sneller-verbod-op-neonazistische-groeperingen"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Amerikaanse centrale bank verhoogt vanavond naar verwachting de rente",
+      "en": "US Federal Reserve expected to raise rates tonight"
+     },
+     "s": {
+      "nl": "Economen en markten rekenen op een kwart procentpunt erbij, naar 4 tot 4,25 procent, omdat de inflatie boven de 3 procent blijft. Om 20.00 uur volgt het besluit.",
+      "en": "Economists and markets expect a quarter-point hike to 4 to 4.25 percent as inflation stays above 3 percent. The decision is due at 20:00 CET."
+     },
+     "i": {
+      "nl": "Een hogere Amerikaanse rente maakt de dollar duurder en zet druk op de ECB en Nederlandse hypotheekrentes.",
+      "en": "Higher US rates strengthen the dollar and put pressure on the ECB and Dutch mortgage rates."
+     },
+     "src": "Political.org",
+     "url": "https://political.org/2026/12/02/fed-expected-to-raise-interest-rates-on-december-9-and-again-in-early-2027-economists-say/"
+    },
+    {
+     "h": {
+      "nl": "Kabinet kiest Terneuzen voor de eerste nieuwe kerncentrale",
+      "en": "Dutch cabinet picks Terneuzen for first new nuclear plant"
+     },
+     "s": {
+      "nl": "Eemshaven was technisch aantrekkelijker, maar daar was te veel lokaal verzet. Vrijdag volgt de officiële brief aan de Kamer.",
+      "en": "Eemshaven was technically better, but faced too much local opposition. The official letter to parliament follows on Friday."
+     },
+     "i": {
+      "nl": "Het Zeeuwse stroomnet moet duur worden versterkt, dat geld moet nog gevonden worden.",
+      "en": "Zeeland's power grid needs costly reinforcement, and the money still has to be found."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642909-kabinet-kiest-terneuzen-als-locatie-voor-nieuwe-kerncentrale"
+    },
+    {
+     "h": {
+      "nl": "Hack bij Intersolve legt tachtig procent van de Nederlandse cadeaukaarten plat",
+      "en": "Intersolve hack knocks out eighty percent of Dutch gift cards"
+     },
+     "s": {
+      "nl": "Het systeem ligt al sinds vorige week stil en werkt pas na het weekend weer. Saldo's zouden veilig zijn, maar winkels missen hun drukste maand.",
+      "en": "The system has been down since last week and won't return until after the weekend. Balances are said to be safe, but shops lose their busiest month."
+     },
+     "i": {
+      "nl": "Ook boodschappenkaarten van het Rode Kruis voor gezinnen in armoede werken niet.",
+      "en": "Red Cross grocery cards for families in poverty are also not working."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642900-systeem-achter-cadeaukaarten-langer-plat-we-krijgen-schrijnende-berichten"
+    },
+    {
+     "h": {
+      "nl": "Pro en Volt sluiten deal met kabinet om de energierekening te verlagen",
+      "en": "Pro and Volt strike deal with cabinet to cut energy bills"
+     },
+     "s": {
+      "nl": "Er komt volgend jaar 120 miljoen euro extra voor woningisolatie. Daarmee heeft de klimaatbegroting een meerderheid, donderdag wordt gestemd.",
+      "en": "An extra 120 million euros will go to home insulation next year. That gives the climate budget a majority, with a vote on Thursday."
+     },
+     "i": {
+      "nl": "Huishoudens krijgen meer hulp bij isoleren en dus een lagere energierekening.",
+      "en": "Households get more help with insulation and thus lower energy bills."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642897-pro-en-volt-afspraken-met-kabinet-over-verlagen-energierekening"
+    },
+    {
+     "h": {
+      "nl": "Belastingvrije personeelskorting is nog niet gered, ondanks verzet van de Eerste Kamer",
+      "en": "Tax-free employee discount not yet saved despite Senate opposition"
+     },
+     "s": {
+      "nl": "De Eerste Kamer wil de korting van 20 procent tot 500 euro per jaar unaniem behouden. Staatssecretaris Eerenberg kijkt er pas in het voorjaar opnieuw naar.",
+      "en": "The Senate unanimously wants to keep the 20 percent discount of up to 500 euros a year. State secretary Eerenberg will only review it in spring."
+     },
+     "i": {
+      "nl": "Veel werkgevers stoppen per 1 januari met de korting voor hun personeel.",
+      "en": "Many Dutch employers will stop offering the discount from January 1."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642890-belastingvrije-personeelskorting-nog-niet-gered-ondanks-verzet-eerste-kamer"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Anthropic verbiedt het gebruik van Claude om versleuteling te kraken",
+      "en": "Anthropic bans using Claude to break encryption"
+     },
+     "s": {
+      "nl": "Het verbod volgt op een NSA-waarschuwing en op wiskundige doorbraken van Anthropic en OpenAI die de basis van versleuteling kunnen bedreigen.",
+      "en": "The ban follows an NSA warning and mathematical breakthroughs by Anthropic and OpenAI that could threaten the basis of encryption."
+     },
+     "i": {
+      "nl": "Voor je klanten in het MKB een goed moment om naar quantumveilige en AI-bestendige versleuteling te kijken.",
+      "en": "A good moment for SME clients to look at quantum-safe and AI-resistant encryption."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642961-anthropic-verbiedt-gebruik-ai-modellen-voor-kraken-van-versleutelde-data"
+    },
+    {
+     "h": {
+      "nl": "Microsoft-president Brad Smith waarschuwt dat AI uit de hand loopt",
+      "en": "Microsoft president Brad Smith warns AI is slipping out of control"
+     },
+     "s": {
+      "nl": "Smith wil dat cloudbedrijven het gebruik van hun rekenkracht controleren, zoals banken verdachte transacties melden. Overheden moeten de riskantste toepassingen reguleren.",
+      "en": "Smith wants cloud firms to monitor use of their computing power, like banks report suspicious transactions. Governments should regulate the riskiest uses."
+     },
+     "i": {
+      "nl": "Strengere controles in Azure kunnen ook Nederlandse Microsoft-klanten en partners raken.",
+      "en": "Stricter Azure controls could also affect Dutch Microsoft customers and partners."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642943-na-ai-bedrijven-waarschuwt-ook-microsoft-topman-voor-gevaren-van-ai"
+    },
+    {
+     "h": {
+      "nl": "Nvidia moet vandaag zijn uitgestelde kwartaalcijfers inleveren",
+      "en": "Nvidia faces deadline today for delayed quarterly filing"
+     },
+     "s": {
+      "nl": "De chipmaker stelde de cijfers uit vanwege zwakke interne controles, na onthullingen over affaires van topman Jensen Huang. Het aandeel verloor bijna 40 procent.",
+      "en": "The chipmaker delayed its filing over weak internal controls after revelations about CEO Jensen Huang's affairs. The stock has lost nearly 40 percent."
+     },
+     "i": {
+      "nl": "Onrust bij de grootste AI-chipmaker raakt de hele chipsector, waar ASML deel van uitmaakt.",
+      "en": "Turmoil at the biggest AI chipmaker hits the whole chip sector, including ASML."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642883-geplaagde-chipmaker-nvidia-worstelt-met-eigen-cijfers-deadline-nadert"
+    },
+    {
+     "h": {
+      "nl": "The New York Times klaagt SpaceXSI van Elon Musk aan om Grok",
+      "en": "The New York Times sues Elon Musk's SpaceXSI over Grok"
+     },
+     "s": {
+      "nl": "De krant beschuldigt het AI-bedrijf van auteursrechtschending bij het trainen van chatbot Grok. Volgens de Times staat het auteursrecht op de helling.",
+      "en": "The paper accuses the AI firm of copyright infringement in training chatbot Grok. The Times says copyright itself is at stake."
+     },
+     "i": {
+      "nl": "De uitkomst bepaalt mee hoe ook Nederlandse uitgevers hun werk kunnen beschermen.",
+      "en": "The outcome will help shape how Dutch publishers can protect their work."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642821-the-new-york-times-klaagt-elon-musks-spacexsi-aan-wegens-auteursrechtschending-grok"
+    },
+    {
+     "h": {
+      "nl": "Microsofts AI-baas Suleyman haalt uit naar Anthropic over bewustzijn van AI",
+      "en": "Microsoft AI chief Suleyman takes aim at Anthropic over AI consciousness"
+     },
+     "s": {
+      "nl": "Suleyman vindt dat Claude bewustzijn leert nabootsen, wat AI moeilijker te beheersen maakt. Hij verwacht dat AI in 2028 de mens verslaat in het meeste kenniswerk.",
+      "en": "Suleyman says Claude is taught to imitate consciousness, making AI harder to control. He expects AI to beat humans at most knowledge work by 2028."
+     },
+     "i": {
+      "nl": "Nu Claude in Copilot zit, wordt deze discussie ook relevant voor Microsoft-partners hier.",
+      "en": "With Claude now in Copilot, this debate matters for Microsoft partners here too."
+     },
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Feyenoord verliest met 3-2 bij Viking en zakt naar plek 33",
+      "en": "Feyenoord lose 3-2 at Viking and drop to 33rd"
+     },
+     "s": {
+      "nl": "Read en Valente scoorden, maar een late gelijkmaker van Diarra werd afgekeurd voor hands. Met drie punten uit zes duels zijn de play-offs bijna uit zicht.",
+      "en": "Read and Valente scored, but Diarra's late equaliser was ruled out for handball. With three points from six games, the play-offs are nearly out of reach."
+     },
+     "i": {
+      "nl": "Opnieuw minder punten voor de Nederlandse UEFA-coëfficiënt.",
+      "en": "Another blow to the Dutch UEFA coefficient."
+     },
+     "src": "VAVEL",
+     "url": "https://www.vavel.com/en-us/soccer/2026/12/08/1282683-viking-vs-feyenoord-live-score-uefa-champions-league.html"
+    },
+    {
+     "h": {
+      "nl": "Barcelona verslaat Manchester City met 2-1 en gaat aan kop in de Champions League",
+      "en": "Barcelona beat Manchester City 2-1 to top the Champions League"
+     },
+     "s": {
+      "nl": "Fermín López scoorde, Haaland maakte gelijk en Raphinha besliste het duel. City zakt naar plek tien en moet vrezen voor de top acht.",
+      "en": "Fermín López scored, Haaland equalised and Raphinha won it. City drop to tenth and risk missing the top eight."
+     },
+     "i": {
+      "nl": "Liverpool staat vijfde, Arsenal zevende, Manchester United zeventiende.",
+      "en": "Liverpool are fifth, Arsenal seventh, Manchester United seventeenth."
+     },
+     "src": "ESPN",
+     "url": "https://www.espn.com.au/football/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city"
+    },
+    {
+     "h": {
+      "nl": "Bayern München gaat thuis met 3-5 onderuit tegen Slavia Praag",
+      "en": "Bayern Munich lose 3-5 at home to Slavia Prague"
+     },
+     "s": {
+      "nl": "Het is Bayerns eerste thuisnederlaag in de Champions League tegen een club van buiten de top vijf competities sinds 1997. Manchester United speelde 1-1 tegen Leipzig.",
+      "en": "It is Bayern's first home Champions League loss to a club outside the top five leagues since 1997. Manchester United drew 1-1 with Leipzig."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "CBS Sports",
+     "url": "https://www.cbssports.com/soccer/news/champions-league-matchday-6-tuesday-scores-barca-down-man-city-bayern-munich-upset-man-united-draw-more/live/"
+    },
+    {
+     "h": {
+      "nl": "PSV moet vanavond punten pakken tegen Atlético Madrid",
+      "en": "PSV need points against Atlético Madrid tonight"
+     },
+     "s": {
+      "nl": "PSV staat 31e met vier punten en heeft nog drie wedstrijden om bij de play-offs te komen. Arsenal, al geplaatst, speelt thuis tegen Real Madrid.",
+      "en": "PSV are 31st with four points and have three games left to reach the play-offs. Arsenal, already through, host Real Madrid."
+     },
+     "i": {
+      "nl": "Een PSV-zege is goud waard voor de Nederlandse coëfficiënt.",
+      "en": "A PSV win would be valuable for the Dutch coefficient."
+     },
+     "src": "Khel Now",
+     "url": "https://khelnow.com/football/psv-vs-atletico-madrid-preview-champions-league-202612"
+    },
+    {
+     "h": {
+      "nl": "Toezichthouder onderzoekt bestuurders van Manchester City na veroordeling",
+      "en": "Regulator assesses Manchester City executives after ruling"
+     },
+     "s": {
+      "nl": "De nieuwe Engelse voetbaltoezichthouder toetst of personen uit het City-vonnis geschikt zijn als bestuurder. City is in beroep, de uitkomst volgt begin 2027.",
+      "en": "The new English football regulator is assessing whether individuals named in the City ruling are fit to run a club. City's appeal outcome is expected in early 2027."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Dave Sport",
+     "url": "https://dave.sport/news/premier-league-news-today-8-december-2026/"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Stripmaker Frank Miller, bedenker van Sin City en 300, is op 69-jarige leeftijd overleden",
+      "en": "Comics creator Frank Miller, of Sin City and 300, dies at 69"
+     },
+     "s": {
+      "nl": "Miller vernieuwde Batman met The Dark Knight Returns en bedacht Elektra. Hij regisseerde Sin City samen met Robert Rodriguez.",
+      "en": "Miller reinvented Batman with The Dark Knight Returns and created Elektra. He co-directed Sin City with Robert Rodriguez."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69"
+    },
+    {
+     "h": {
+      "nl": "Stemmen voor The Game Awards sluit vannacht, GTA 6 heeft acht nominaties",
+      "en": "Voting for The Game Awards closes tonight, GTA 6 has eight nominations"
+     },
+     "s": {
+      "nl": "GTA 6 strijdt om game van het jaar met onder meer 007 First Light en Resident Evil Requiem. De show is in de nacht van donderdag op vrijdag.",
+      "en": "GTA 6 competes for game of the year with 007 First Light and Resident Evil Requiem among others. The show airs Thursday night."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "VGC",
+     "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/"
+    },
+    {
+     "h": {
+      "nl": "Avengers: Doomsday stevent af op het grootste decemberdebuut ooit",
+      "en": "Avengers: Doomsday heading for biggest December opening ever"
+     },
+     "s": {
+      "nl": "Prognoses wijzen op zo'n 270 miljoen dollar in het Amerikaanse openingsweekend. De film draait vanaf volgende week, tegelijk met Dune: Part Three.",
+      "en": "Projections point to about 270 million dollars in its US opening weekend. It opens next week, alongside Dune: Part Three."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ABC News",
+     "url": "https://abcnews.com/culture/story/avengers-doomsday-domestic-presale-numbers-set-shatter-box/?id=138454842"
+    },
+    {
+     "h": {
+      "nl": "Duitse zangeres en actrice Cornelia Froboess is overleden",
+      "en": "German singer and actress Cornelia Froboess has died"
+     },
+     "s": {
+      "nl": "Froboess werd als kind beroemd met de schlager Zwei kleine Italiener. Later werd ze ook actrice.",
+      "en": "Froboess became famous as a child with the hit Zwei kleine Italiener. She later also became an actress."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642937-duitse-zangeres-en-actrice-cornelia-froboess-zwei-kleine-italiener-overleden"
+    },
+    {
+     "h": {
+      "nl": "Gaza-documentaire NAZA is wereldwijd gratis online te zien",
+      "en": "Gaza documentary NAZA free to watch online worldwide"
+     },
+     "s": {
+      "nl": "De makers zetten de film gratis online, ook in Israël.",
+      "en": "The makers released the film free online, including in Israel."
+     },
+     "i": {
+      "nl": "Ook Nederlandse kijkers kunnen de film gewoon thuis bekijken.",
+      "en": "Dutch viewers can also watch it at home."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642760-gaza-docu-naza-wereldwijd-gratis-online-te-bekijken-ook-in-israel"
+    }
+   ]
+  }
+ ]
+}
