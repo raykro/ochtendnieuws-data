@@ -1,7 +1,19 @@
 {
  "dateIso": "2026-12-10",
- "updated": "07:30",
+ "updated": "12:18",
  "items": [
+  {
+   "nl": "<b>Net binnen</b> EU akkoord over digitale euro, beschikbaar vanaf 2029",
+   "en": "<b>Just in</b> EU agrees on digital euro, available from 2029"
+  },
+  {
+   "nl": "<b>Net binnen</b> Kabinet: buitenland achter waterstoflek nadrukkelijk mogelijk",
+   "en": "<b>Just in</b> Cabinet: foreign role in hydrogen leak firmly on the table"
+  },
+  {
+   "nl": "<b>Net binnen</b> Brussel: geen stikstofvergunning nodig voor uitbreiding stroomnet",
+   "en": "<b>Just in</b> Brussels: no nitrogen permit needed to expand power grid"
+  },
   {
    "nl": "<b>14:30</b> Israëlisch parlement stemt over regering-Eisenkot",
    "en": "<b>14:30</b> Knesset confidence vote on Eisenkot government"
@@ -17,10 +29,6 @@
   {
    "nl": "<b>Vrijdag</b> Deadline Amerikaanse begroting, shutdown dreigt vanaf zaterdag",
    "en": "<b>Friday</b> US funding deadline, shutdown looms from Saturday"
-  },
-  {
-   "nl": "<b>Medio dec</b> Amerikaans Congres stemt over anti-ASML-wet",
-   "en": "<b>Mid-Dec</b> US Congress votes on anti-ASML bill"
   },
   {
    "nl": "<b>Za/Zo</b> Premier League: Arsenal zoekt na zes duels weer een zege",
