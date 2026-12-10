@@ -1,38 +1,14 @@
 {
  "dateIso": "2026-12-10",
- "updated": "12:18",
+ "updated": "17:44",
  "items": [
-  {
-   "nl": "<b>Net binnen</b> EU akkoord over digitale euro, beschikbaar vanaf 2029",
-   "en": "<b>Just in</b> EU agrees on digital euro, available from 2029"
-  },
-  {
-   "nl": "<b>Net binnen</b> Kabinet: buitenland achter waterstoflek nadrukkelijk mogelijk",
-   "en": "<b>Just in</b> Cabinet: foreign role in hydrogen leak firmly on the table"
-  },
-  {
-   "nl": "<b>Net binnen</b> Brussel: geen stikstofvergunning nodig voor uitbreiding stroomnet",
-   "en": "<b>Just in</b> Brussels: no nitrogen permit needed to expand power grid"
-  },
-  {
-   "nl": "<b>14:30</b> Israëlisch parlement stemt over regering-Eisenkot",
-   "en": "<b>14:30</b> Knesset confidence vote on Eisenkot government"
-  },
-  {
-   "nl": "<b>Vandaag</b> Tweede Kamer stemt over alle begrotingen voor 2027",
-   "en": "<b>Today</b> Dutch parliament votes on all 2027 budgets"
-  },
-  {
-   "nl": "<b>01:30</b> The Game Awards in Los Angeles, GTA 6 met acht nominaties",
-   "en": "<b>01:30</b> The Game Awards in Los Angeles, GTA 6 with eight nominations"
-  },
-  {
-   "nl": "<b>Vrijdag</b> Deadline Amerikaanse begroting, shutdown dreigt vanaf zaterdag",
-   "en": "<b>Friday</b> US funding deadline, shutdown looms from Saturday"
-  },
-  {
-   "nl": "<b>Za/Zo</b> Premier League: Arsenal zoekt na zes duels weer een zege",
-   "en": "<b>Sat/Sun</b> Premier League: Arsenal seek first win in six"
-  }
+  {"nl": "<b>Net binnen</b> Kamer keurt 14 van 15 begrotingen goed, landbouw volgt dinsdag", "en": "<b>Just in</b> Dutch MPs pass 14 of 15 budgets, agriculture vote Tuesday"},
+  {"nl": "<b>Net binnen</b> Copernicus: november voor het eerst ruim 2 graden te warm", "en": "<b>Just in</b> Copernicus: November first month over 2C above pre-industrial"},
+  {"nl": "<b>Net binnen</b> VS-Senaat nog zonder akkoord, shutdown dreigt vanaf zaterdag", "en": "<b>Just in</b> US Senate still without deal, shutdown looms from Saturday"},
+  {"nl": "<b>18:45</b> Europa League: AZ tegen Sturm Graz, NEC bij Ararat-Armenia", "en": "<b>18:45</b> Europa League: AZ host Sturm Graz, NEC at Ararat-Armenia"},
+  {"nl": "<b>21:00</b> Europa League: AC Milan tegen Sunderland, Bournemouth tegen Plzen", "en": "<b>21:00</b> Europa League: AC Milan v Sunderland, Bournemouth v Plzen"},
+  {"nl": "<b>Vanavond</b> Knesset stemt laat op de avond over regering-Eisenkot", "en": "<b>Tonight</b> Knesset votes late tonight on Eisenkot government"},
+  {"nl": "<b>01:30</b> The Game Awards in Los Angeles, GTA 6 met acht nominaties", "en": "<b>01:30</b> The Game Awards in Los Angeles, GTA 6 with eight nominations"},
+  {"nl": "<b>Za/Zo</b> Premier League: Arsenal zoekt na zes duels weer een zege", "en": "<b>Sat/Sun</b> Premier League: Arsenal seek first win in six"}
  ]
 }
