@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-10",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Amerikaanse overheid dreigt vrijdagnacht stil te vallen",
+      "en": "US government faces shutdown on Friday night"
+     },
+     "s": {
+      "nl": "Het Huis keurde een noodbegroting tot maart goed, maar de Senaat stemde een breder pakket weg met 45 tegen 50. De deadline verloopt vrijdag om middernacht Amerikaanse tijd.",
+      "en": "The House passed a stopgap to March, but the Senate rejected a broader package 45-50. Funding expires Friday at midnight US time."
+     },
+     "i": {
+      "nl": "Trump dreigt bij een shutdown de steun aan Oekraïne te stoppen, wat de druk op Europa en Nederland vergroot.",
+      "en": "Trump threatens to halt aid to Ukraine in a shutdown, raising pressure on Europe and the Netherlands."
+     },
+     "src": "Political.org",
+     "url": "https://political.org/2026/12/09/senate-megabill-fails-45-50-as-house-passes-stopgap-leaving-government-funding-deadline-friday-in-doubt/"
+    },
+    {
+     "h": {
+      "nl": "Israëlisch parlement stemt vandaag over regering van Eisenkot",
+      "en": "Israeli parliament votes today on Eisenkot government"
+     },
+     "s": {
+      "nl": "Gadi Eisenkot sloot een deal met de ultraorthodoxe partij UTJ en komt op 54 zetels, met gedoogsteun van Arabische partijen. Netanyahu roept op tot protest.",
+      "en": "Gadi Eisenkot struck a deal with ultra-Orthodox UTJ, reaching 54 seats with backing from Arab parties. Netanyahu calls for protests."
+     },
+     "i": {
+      "nl": "Een regeringswissel na ruim tien jaar Netanyahu kan de Nederlandse en Europese omgang met Israël veranderen.",
+      "en": "A change of government after years of Netanyahu could reshape Dutch and European ties with Israel."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643079-eisenkot-dichter-bij-israelisch-premierschap-met-steun-van-ultraorthodoxe-partij"
+    },
+    {
+     "h": {
+      "nl": "Rubio zegt tegen Zelensky dat hij de VS alleen moet bedanken",
+      "en": "Rubio tells Zelensky to limit himself to thanking the US"
+     },
+     "s": {
+      "nl": "Zelensky zei dat Washington niet wil dat Oekraïne wint. Ondertussen vielen acht doden in het Russische Taganrog en twintig gewonden in Tsjernihiv.",
+      "en": "Zelensky said Washington doesn't want Ukraine to win. Meanwhile eight died in Russia's Taganrog and twenty were hurt in Chernihiv."
+     },
+     "i": {
+      "nl": "Europa, waaronder Nederland, levert inmiddels het grootste deel van de hulp aan Oekraïne.",
+      "en": "Europe, including the Netherlands, now supplies most aid to Ukraine."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643116-nieuwe-aanvallen-rusland-en-oekraine-vs-minister-rubio-beklaagt-zich-over-zelensky"
+    },
+    {
+     "h": {
+      "nl": "FBI-directeur Patel was onaangekondigd in Moskou",
+      "en": "FBI director Patel made unannounced Moscow trip"
+     },
+     "s": {
+      "nl": "Het is het eerste bezoek van een FBI-directeur aan Rusland sinds 2013. Volgens Axios sprak Patel met de baas van de geheime dienst FSB.",
+      "en": "It is the first FBI director visit to Russia since 2013. Axios reports Patel met the head of the FSB."
+     },
+     "i": {
+      "nl": "Het toont hoe Washington toenadering zoekt tot Moskou, terwijl Europa juist afstand houdt.",
+      "en": "It shows Washington courting Moscow while Europe keeps its distance."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643129-fbi-directeur-bezocht-moskou-voor-het-eerst-sinds-2013"
+    },
+    {
+     "h": {
+      "nl": "Iran legt openbaar leven deels stil door gastekort en griep",
+      "en": "Iran partly shuts public life over gas shortage and flu"
+     },
+     "s": {
+      "nl": "Scholen en universiteiten gaan online en er is een extra vrije dag. Iran kampt dagelijks met een gastekort tot 300 miljoen kubieke meter.",
+      "en": "Schools and universities move online and a holiday was declared. Iran faces a daily gas gap of up to 300 million cubic metres."
+     },
+     "i": {
+      "nl": "Meer onrust rond Iran houdt de energieprijzen voor Nederlandse huishoudens onder druk.",
+      "en": "More turmoil around Iran keeps energy prices for Dutch households under pressure."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643050-iran-sluit-openbare-voorzieningen-vanwege-brandstoftekorten-en-griepuitbraak"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Amerikaanse centrale bank verhoogt de rente opnieuw, tegen de wens van Trump",
+      "en": "US Fed raises rates again, against Trump's wishes"
+     },
+     "s": {
+      "nl": "De Fed verhoogde unaniem naar 4 tot 4,25 procent en verwacht eind volgend jaar zo'n 4,6 procent. De inflatie staat op 3,8 procent.",
+      "en": "The Fed unanimously raised to 4-4.25 percent and sees about 4.6 percent by end of next year. Inflation is 3.8 percent."
+     },
+     "i": {
+      "nl": "Een duurdere dollar en hogere Amerikaanse rente drukken op Nederlandse exporteurs en beleggers.",
+      "en": "A stronger dollar and higher US rates weigh on Dutch exporters and investors."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643113-fed-verhoogt-rente-opnieuw-tegen-wens-van-president-trump-in"
+    },
+    {
+     "h": {
+      "nl": "Minister Sjoerdsma ziet weinig kans om Amerikaanse anti-ASML-wet te stoppen",
+      "en": "Minister sees little chance of stopping US anti-ASML bill"
+     },
+     "s": {
+      "nl": "De wet beperkt de export en het onderhoud van ASML-machines in China verder. Het Congres stemt half december, de kans op aanname is volgens hem ruim 90 procent.",
+      "en": "The bill further curbs ASML exports and servicing in China. Congress votes mid-December, he puts passage odds above 90 percent."
+     },
+     "i": {
+      "nl": "Dit raakt direct de grootste Nederlandse techexporteur en duizenden banen in Brabant.",
+      "en": "This directly hits the largest Dutch tech exporter and thousands of jobs in Brabant."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643093-minister-sjoerdsma-ziet-weinig-kans-om-amerikaanse-anti-asml-wet-tegen-te-houden"
+    },
+    {
+     "h": {
+      "nl": "Tweede Kamer stemt vandaag over alle begrotingen van het minderheidskabinet",
+      "en": "Dutch parliament votes today on all cabinet budgets"
+     },
+     "s": {
+      "nl": "Het gaat om bijna 517 miljard euro. Pro, Volt, SGP en andere oppositiepartijen kregen kleine toezeggingen, maar de VVD wil niet afhankelijk lijken van links.",
+      "en": "The budgets total nearly 517 billion euros. Opposition parties won small concessions, but the VVD fears looking reliant on the left."
+     },
+     "i": {
+      "nl": "Zo staat onder meer 120 miljoen euro extra voor woningisolatie en warmtepompen op de begroting.",
+      "en": "Among others, 120 million euros extra goes to home insulation and heat pumps."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643073-alle-begrotingen-minderheidskabinet-rond-nog-slag-om-de-beeldvorming"
+    },
+    {
+     "h": {
+      "nl": "Vergrijzing brengt steeds meer koopwoningen op de markt",
+      "en": "Ageing puts more owner-occupied homes on the market"
+     },
+     "s": {
+      "nl": "Volgens het Kadaster kwam vorig jaar 40 procent van de vrijgekomen huizen door vergrijzing vrij, tegen 25 procent in 2019. Het kabinet wil 290.000 seniorenwoningen erbij.",
+      "en": "Kadaster says 40 percent of vacated homes last year were due to ageing, up from 25 percent in 2019. The cabinet wants 290,000 senior homes."
+     },
+     "i": {
+      "nl": "Grote gezinswoningen kunnen zo de doorstroming voor starters op gang helpen.",
+      "en": "Large family homes could help unlock the market for first-time buyers."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643122-steeds-meer-vrijgekomen-koopwoningen-door-vergrijzing-grote-invloed-op-huizenmarkt"
+    },
+    {
+     "h": {
+      "nl": "Spotify wil Nederlands kantoor sluiten en schrapt honderden banen",
+      "en": "Spotify to close Dutch office, cutting hundreds of jobs"
+     },
+     "s": {
+      "nl": "De muziekdienst schrapt wereldwijd honderden banen en wil daarbij ook het kantoor in Nederland dichtdoen.",
+      "en": "The music service is cutting hundreds of jobs worldwide and plans to close its Dutch office."
+     },
+     "i": {
+      "nl": "Voor Nederlandse medewerkers en artiesten valt een lokaal aanspreekpunt weg.",
+      "en": "Dutch staff and artists lose a local point of contact."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643012-spotify-wil-nederlands-kantoor-sluiten-schrapt-honderden-banen-wereldwijd"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Nvidia verlaagt salaris van topman Huang naar één dollar",
+      "en": "Nvidia cuts CEO Huang's salary to one dollar"
+     },
+     "s": {
+      "nl": "In het uitgestelde kwartaalrapport waarschuwt Nvidia ook voor mogelijk forse boetes om chipleveringen aan een klant in Taiwan, die exportregels kunnen hebben geschonden.",
+      "en": "In its delayed quarterly report Nvidia also warns of possibly significant fines over chip sales to a Taiwan customer that may have broken export rules."
+     },
+     "i": {
+      "nl": "De Nvidia-affaire voedt in Washington de roep om strengere exportregels, ook voor ASML.",
+      "en": "The Nvidia affair fuels calls in Washington for stricter export rules, including for ASML."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643125-nvidia-verlaagt-salaris-huang-naar-1-dollar-en-vreest-boetes-om-leveringen-naar-taiwan"
+    },
+    {
+     "h": {
+      "nl": "UWV ziet minder werk in klantenservice, financiën en reclame door AI",
+      "en": "UWV sees fewer jobs in customer service, finance and advertising due to AI"
+     },
+     "s": {
+      "nl": "Het UWV signaleert dat AI het werk in deze beroepen zichtbaar verandert en dat er minder vacatures zijn.",
+      "en": "The Dutch benefits agency sees AI visibly changing these jobs, with fewer vacancies."
+     },
+     "i": {
+      "nl": "Voor het MKB is dit het moment om medewerkers om te scholen in plaats van alleen te automatiseren.",
+      "en": "For small businesses this is the moment to retrain staff, not just automate."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642964-uwv-ziet-minder-werk-op-klantenservice-financiele-afdelingen-en-reclame-door-ai"
+    },
+    {
+     "h": {
+      "nl": "Stichting Lira stapt naar de rechter tegen Meta om AI-training",
+      "en": "Dutch rights group Lira sues Meta over AI training"
+     },
+     "s": {
+      "nl": "De auteursrechtenorganisatie vindt dat Meta zonder toestemming teksten van Nederlandse schrijvers en journalisten gebruikte om zijn AI te trainen.",
+      "en": "The copyright body says Meta trained its AI on texts by Dutch writers and journalists without permission."
+     },
+     "i": {
+      "nl": "De zaak kan bepalen of AI-bedrijven in Nederland moeten betalen voor trainingsdata.",
+      "en": "The case could decide whether AI firms in the Netherlands must pay for training data."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643028-stichting-lira-klaagt-meta-aan-om-ai-training-op-auteursrechtelijke-teksten"
+    },
+    {
+     "h": {
+      "nl": "Canva lanceert AI-agent Cora voor complete presentaties en campagnes",
+      "en": "Canva launches AI agent Cora for full decks and campaigns"
+     },
+     "s": {
+      "nl": "Cora bouwt op basis van een korte opdracht bewerkbare projecten, met de huisstijl en gekoppelde apps van de gebruiker. Hij komt wereldwijd naar gratis en Pro-gebruikers.",
+      "en": "Cora builds editable projects from a brief using brand guidelines and connected apps. It is rolling out to Free and Pro users worldwide."
+     },
+     "i": {
+      "nl": "Handig voor MKB-bedrijven zonder eigen ontwerper, en een concurrent voor Copilot in PowerPoint.",
+      "en": "Useful for small firms without a designer, and a rival to Copilot in PowerPoint."
+     },
+     "src": "Canva",
+     "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+    },
+    {
+     "h": {
+      "nl": "Claude vindt in openbare telescoopdata een mogelijke nieuwe dwergplaneet",
+      "en": "Claude finds possible new dwarf planet in public telescope data"
+     },
+     "s": {
+      "nl": "Bij een zoektocht naar Planeet Negen vond de AI van Anthropic een kandidaat van ongeveer een derde van Pluto. Het object is nog niet officieel erkend.",
+      "en": "Searching for Planet Nine, Anthropic's AI found a candidate about a third the size of Pluto. It is not yet officially recognised."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Anthropic",
+     "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Real Madrid wint met 4-2 bij Arsenal en staat als eerste in de achtste finales",
+      "en": "Real Madrid win 4-2 at Arsenal, first into last 16"
+     },
+     "s": {
+      "nl": "Mbappé scoorde twee keer, Real won alle zes duels. Arsenal is al zes wedstrijden zonder zege en staat negende, net buiten de directe plaatsing.",
+      "en": "Mbappé scored twice and Real have won all six games. Arsenal are winless in six and ninth, just outside direct qualification."
+     },
+     "i": {
+      "nl": "Jurriën Timber miste bij 3-4 een grote kans voor Arsenal.",
+      "en": "Jurrien Timber missed a big chance for Arsenal at 3-4."
+     },
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696"
+    },
+    {
+     "h": {
+      "nl": "PSV pakt laat een punt tegen Atlético Madrid",
+      "en": "PSV snatch late draw against Atletico Madrid"
+     },
+     "s": {
+      "nl": "Na een omstreden strafschop van Grimaldo maakte Ricardo Pepi in de 86e minuut gelijk: 1-1. Van Bommel kreeg geel voor een schwalbe die een penalty leek.",
+      "en": "After a disputed Grimaldo penalty, Ricardo Pepi equalised in the 86th minute for 1-1. Van Bommel was booked for diving in what looked like a penalty."
+     },
+     "i": {
+      "nl": "PSV staat 31e met vijf punten en moet nog naar Viking en thuis tegen Stuttgart.",
+      "en": "PSV are 31st on five points with Viking away and Stuttgart at home left."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/09/psv-fight-back-draw-atletico-madrid-controversial-penalty"
+    },
+    {
+     "h": {
+      "nl": "Liverpool verliest in blessuretijd thuis van Porto",
+      "en": "Liverpool lose late at home to Porto"
+     },
+     "s": {
+      "nl": "Wirtz zette Liverpool op voorsprong, maar Pepê en Borja Sainz in de 89e minuut bezorgden Porto een 1-2 zege. Liverpool zakt naar plek zeven.",
+      "en": "Wirtz gave Liverpool the lead, but Pepê and an 89th-minute Borja Sainz goal won it 2-1 for Porto. Liverpool drop to seventh."
+     },
+     "i": {
+      "nl": "Liverpool loopt nu het risico op een extra play-offronde.",
+      "en": "Liverpool now risk an extra play-off round."
+     },
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/football/liverpool-vs-fc-porto/7984661971928762232"
+    },
+    {
+     "h": {
+      "nl": "Nederlandse handbalsters als groepswinnaar door op het EK",
+      "en": "Dutch women's handball team top group at Euros"
+     },
+     "s": {
+      "nl": "Na een verrassende nederlaag tegen Oostenrijk herstelde Oranje zich met een ruime zege op Kroatië en gaat het als groepswinnaar naar de hoofdronde.",
+      "en": "After a surprise loss to Austria, the Netherlands beat Croatia comfortably and advance to the main round as group winners."
+     },
+     "i": {
+      "nl": "Zonder de zwaar geblesseerde Sprengers blijft Oranje in de race voor de medailles.",
+      "en": "Even without the badly injured Sprengers, the team stays in the medal race."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642931-handbalsters-dankzij-ruime-zege-op-kroatie-als-groepswinnaar-door-op-ek"
+    },
+    {
+     "h": {
+      "nl": "McLaren tekent protest aan tegen tijdstraf voor Norris",
+      "en": "McLaren protests Norris time penalty"
+     },
+     "s": {
+      "nl": "Door de straf in Abu Dhabi schoof Red Bull langs McLaren naar de derde plek bij de teams. Die plek is door het protest nog niet zeker.",
+      "en": "The Abu Dhabi penalty moved Red Bull past McLaren into third in the constructors' standings, which is now in doubt."
+     },
+     "i": {
+      "nl": "Het gaat om de teamstand van Verstappen, die de seizoensfinale won.",
+      "en": "It concerns the team standing of Verstappen, who won the season finale."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2642944-mclaren-tekent-protest-aan-tegen-tijdstraf-norris-derde-plek-red-bull-nog-in-gevaar"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "The Game Awards vannacht, GTA 6 is de grote favoriet",
+      "en": "The Game Awards tonight, GTA 6 the big favourite"
+     },
+     "s": {
+      "nl": "De show begint om half twee Nederlandse tijd. Voor beste game strijden onder meer GTA 6, 007 First Light, Resident Evil Requiem en Control Resonant.",
+      "en": "The show starts at 1:30 Dutch time. GOTY nominees include GTA 6, 007 First Light, Resident Evil Requiem and Control Resonant."
+     },
+     "i": {
+      "nl": "Verwacht ook nieuwe aankondigingen en trailers, met muziek uit GTA 6 live op het podium.",
+      "en": "Expect new reveals and trailers, plus live GTA 6 music."
+     },
+     "src": "Gaming Trend",
+     "url": "https://gamingtrend.com/news/tune-in-to-the-game-awards-2026-on-december-10th/"
+    },
+    {
+     "h": {
+      "nl": "NOS-presentator Jeroen Overbeek op 60-jarige leeftijd overleden",
+      "en": "NOS presenter Jeroen Overbeek dies at 60"
+     },
+     "s": {
+      "nl": "Overbeek was jarenlang de stem van de Nationale Dodenherdenking en versloeg de rouwdag na MH17. Premier Jetten noemt hem een vertrouwd gezicht.",
+      "en": "Overbeek was for years the voice of the national Remembrance Day broadcast and covered the MH17 day of mourning. PM Jetten called him a familiar face."
+     },
+     "i": {
+      "nl": "De NOS ontving duizenden condoleances van kijkers.",
+      "en": "NOS received thousands of condolences from viewers."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643117-bedroefde-reacties-op-overlijden-presentator-overbeek-vakman-die-rust-uitstraalde"
+    },
+    {
+     "h": {
+      "nl": "Oud-filmbazen van Warner Bros starten eigen filmlabel bij Netflix",
+      "en": "Former Warner Bros film chiefs launch Netflix label"
+     },
+     "s": {
+      "nl": "Pam Abdy en Mike De Luca, bekend van Oscarwinnaars Sinners en One Battle After Another, gaan vijf films per jaar maken voor Netflix.",
+      "en": "Pam Abdy and Mike De Luca, known for Oscar winners Sinners and One Battle After Another, will make five films a year for Netflix."
+     },
+     "i": {
+      "nl": "Meer grote films van eigen bodem voor Netflix, ook voor Nederlandse abonnees.",
+      "en": "More big in-house films for Netflix, including for Dutch subscribers."
+     },
+     "src": "Screen Daily",
+     "url": "https://www.screendaily.com/news/pam-abdy-mike-de-luca-to-head-netflix-film-production-label/5222909.article"
+    },
+    {
+     "h": {
+      "nl": "Rob Trip neemt na 35 jaar afscheid van radioprogramma Met het Oog op Morgen",
+      "en": "Rob Trip leaves radio show after 35 years"
+     },
+     "s": {
+      "nl": "De presentator stopt bij het avondprogramma op NPO Radio 1. Hij noemt het werk een jongensdroom.",
+      "en": "The presenter leaves the evening programme on NPO Radio 1, calling it a boyhood dream."
+     },
+     "i": {
+      "nl": "Een bekende stem verdwijnt van de Nederlandse radio.",
+      "en": "A familiar voice leaves Dutch radio."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643124-rob-trip-neemt-na-35-jaar-afscheid-van-het-oog-het-was-een-jongensdroom"
+    },
+    {
+     "h": {
+      "nl": "Wraakjurk van prinses Diana geveild voor ruim vijf miljoen euro",
+      "en": "Princess Diana's revenge dress sells for over five million euros"
+     },
+     "s": {
+      "nl": "De beroemde zwarte jurk uit 1994 bracht een recordbedrag op bij een veiling.",
+      "en": "The famous 1994 black dress fetched a record price at auction."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643067-wraakjurk-van-britse-prinses-diana-geveild-voor-recordbedrag-van-ruim-5-miljoen-euro"
+    }
+   ]
+  }
+ ]
+}

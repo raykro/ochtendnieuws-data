@@ -1,14 +1,30 @@
 {
- "dateIso": "2026-12-09",
- "updated": "17:44",
+ "dateIso": "2026-12-10",
+ "updated": "07:30",
  "items": [
-  {"nl": "<b>Net binnen</b> Koningspaar op staatsbezoek in Qatar terwijl spanning in de Golf oploopt", "en": "<b>Just in</b> Dutch royals on state visit to Qatar as Gulf tensions rise"},
-  {"nl": "<b>Net binnen</b> ASML belandt in Amerikaanse politieke storm over export naar China", "en": "<b>Just in</b> ASML caught in US political storm over China exports"},
-  {"nl": "<b>Net binnen</b> Wratziekte op aardappelvelden in Groningen en Drenthe, twintig jaar teeltverbod", "en": "<b>Just in</b> Potato wart found in Groningen and Drenthe, twenty-year growing ban"},
-  {"nl": "<b>11:31</b> Spotify sluit Nederlands kantoor en schrapt wereldwijd honderden banen", "en": "<b>11:31</b> Spotify closes Dutch office, cuts hundreds of jobs worldwide"},
-  {"nl": "<b>20:00</b> Fed-rentebesluit, verhoging naar 4 tot 4,25 procent verwacht", "en": "<b>20:00</b> Fed rate decision, hike to 4 to 4.25 percent expected"},
-  {"nl": "<b>21:00</b> Champions League: PSV tegen Atlético Madrid, Arsenal tegen Real Madrid", "en": "<b>21:00</b> Champions League: PSV v Atlético Madrid, Arsenal v Real Madrid"},
-  {"nl": "<b>23:30</b> Deadline voor Nvidia om uitgestelde kwartaalrapport in te dienen", "en": "<b>23:30</b> Deadline for Nvidia to file its delayed quarterly report"},
-  {"nl": "<b>Do/Vr</b> Kamer stemt over begrotingen, vrijdag deadline Amerikaanse begroting", "en": "<b>Thu/Fri</b> Dutch parliament votes on budgets, US funding deadline Friday"}
+  {
+   "nl": "<b>14:30</b> Israëlisch parlement stemt over regering-Eisenkot",
+   "en": "<b>14:30</b> Knesset confidence vote on Eisenkot government"
+  },
+  {
+   "nl": "<b>Vandaag</b> Tweede Kamer stemt over alle begrotingen voor 2027",
+   "en": "<b>Today</b> Dutch parliament votes on all 2027 budgets"
+  },
+  {
+   "nl": "<b>01:30</b> The Game Awards in Los Angeles, GTA 6 met acht nominaties",
+   "en": "<b>01:30</b> The Game Awards in Los Angeles, GTA 6 with eight nominations"
+  },
+  {
+   "nl": "<b>Vrijdag</b> Deadline Amerikaanse begroting, shutdown dreigt vanaf zaterdag",
+   "en": "<b>Friday</b> US funding deadline, shutdown looms from Saturday"
+  },
+  {
+   "nl": "<b>Medio dec</b> Amerikaans Congres stemt over anti-ASML-wet",
+   "en": "<b>Mid-Dec</b> US Congress votes on anti-ASML bill"
+  },
+  {
+   "nl": "<b>Za/Zo</b> Premier League: Arsenal zoekt na zes duels weer een zege",
+   "en": "<b>Sat/Sun</b> Premier League: Arsenal seek first win in six"
+  }
  ]
 }
