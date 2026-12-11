@@ -1,34 +1,14 @@
 {
  "dateIso": "2026-12-11",
- "updated": "07:19",
+ "updated": "12:18",
  "items": [
-  {
-   "nl": "<b>Vandaag</b> Kabinet maakt locatie voor nieuwe kerncentrales bekend, Terneuzen ligt voor de hand",
-   "en": "<b>Today</b> Cabinet names site for new nuclear plants, Terneuzen expected"
-  },
-  {
-   "nl": "<b>Vandaag</b> Limburg stemt over meerderheidsbelang van Schiphol in Maastricht Aachen Airport",
-   "en": "<b>Today</b> Limburg votes on Schiphol majority stake in Maastricht Aachen Airport"
-  },
-  {
-   "nl": "<b>Vanavond</b> EK handbal: Oranje-vrouwen tegen Frankrijk, WK darts opent met onder meer Kist tegen Littler",
-   "en": "<b>Tonight</b> EURO handball: Dutch women v France, darts worlds open with Kist v Littler"
-  },
-  {
-   "nl": "<b>06:00</b> Deadline Amerikaanse begroting, de Senaat stemt eerder op de avond over de noodbegroting",
-   "en": "<b>06:00</b> US funding deadline, Senate votes on stopgap earlier in the evening"
-  },
-  {
-   "nl": "<b>Za 18:30</b> Premier League: Manchester City tegen Chelsea, eerder Liverpool tegen Leeds",
-   "en": "<b>Sat 18:30</b> Premier League: Manchester City v Chelsea, earlier Liverpool v Leeds"
-  },
-  {
-   "nl": "<b>Zo</b> Arsenal tegen Bournemouth (15:00), Crystal Palace tegen Man United (20:00), AZ tegen NEC",
-   "en": "<b>Sun</b> Arsenal v Bournemouth (15:00), Crystal Palace v Man United (20:00), AZ v NEC"
-  },
-  {
-   "nl": "<b>Volgende week</b> Avengers Doomsday en Dune Part Three in de bioscoop",
-   "en": "<b>Next week</b> Avengers Doomsday and Dune Part Three hit cinemas"
-  }
+  {"nl": "<b>Net binnen</b> Duizenden huishoudens in Overijssel zonder stroom na brand in elektrakast", "en": "<b>Just in</b> Thousands of homes in Overijssel lose power after fire in electrical cabinet"},
+  {"nl": "<b>Net binnen</b> Amerikaans wetsvoorstel met gevolgen voor ASML nog niet aangenomen", "en": "<b>Just in</b> US bill that would hit ASML not passed yet"},
+  {"nl": "<b>Vandaag</b> Staatssecretaris De Bat maakt voorkeurslocatie voor twee kerncentrales bekend, Terneuzen verwacht", "en": "<b>Today</b> State secretary De Bat names preferred site for two nuclear plants, Terneuzen expected"},
+  {"nl": "<b>Vandaag</b> Limburg stemt over meerderheidsbelang van Schiphol in Maastricht Aachen Airport", "en": "<b>Today</b> Limburg votes on Schiphol majority stake in Maastricht Aachen Airport"},
+  {"nl": "<b>Vanavond</b> EK handbal: Oranje-vrouwen tegen Frankrijk, WK darts opent met onder meer Kist tegen Littler", "en": "<b>Tonight</b> EURO handball: Dutch women v France, darts worlds open with Kist v Littler"},
+  {"nl": "<b>06:00</b> Deadline Amerikaanse begroting, de Senaat stemt eerder op de avond over de noodbegroting", "en": "<b>06:00</b> US funding deadline, Senate votes on stopgap earlier in the evening"},
+  {"nl": "<b>Za 18:30</b> Premier League: Manchester City tegen Chelsea, eerder Liverpool tegen Leeds", "en": "<b>Sat 18:30</b> Premier League: Manchester City v Chelsea, earlier Liverpool v Leeds"},
+  {"nl": "<b>Zo</b> Arsenal tegen Bournemouth (15:00), Crystal Palace tegen Man United (20:00), AZ tegen NEC", "en": "<b>Sun</b> Arsenal v Bournemouth (15:00), Crystal Palace v Man United (20:00), AZ v NEC"}
  ]
 }
