@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-11",
+ "updated": "07:19",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Gadi Eisenkot is de nieuwe premier van Israël, Netanyahu moet naar de oppositie",
+      "en": "Gadi Eisenkot sworn in as Israel's prime minister, Netanyahu moves to opposition"
+     },
+     "s": {
+      "nl": "Het parlement steunde zijn regering met 58 tegen 50 stemmen, dankzij onthouding van Arabische partijen. Eisenkot belooft binnen een week een onderzoek naar 7 oktober.",
+      "en": "Parliament backed his government 58 to 50, helped by Arab parties abstaining. Eisenkot promises an October 7 inquiry within a week."
+     },
+     "i": {
+      "nl": "Den Haag krijgt een nieuwe gesprekspartner, de toon richting Gaza en Iran wordt belangrijk voor het Nederlandse beleid.",
+      "en": "The Hague gets a new counterpart, his tone on Gaza and Iran will shape Dutch policy."
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    },
+    {
+     "h": {
+      "nl": "Amerikaanse Senaat stemt vandaag over noodbegroting om shutdown te voorkomen",
+      "en": "US Senate votes today on stopgap to avert shutdown"
+     },
+     "s": {
+      "nl": "De Senaat neemt het voorstel van het Huis over, dat de overheid tot 19 maart financiert. Een shutdown lijkt daardoor onwaarschijnlijk, de deadline valt vannacht.",
+      "en": "The Senate takes up the House bill funding the government until March 19. A shutdown now looks unlikely, the deadline is tonight."
+     },
+     "i": {
+      "nl": "Een shutdown zou Amerikaanse data vertragen waar ook Nederlandse beleggers op letten.",
+      "en": "A shutdown would delay US data that Dutch investors also watch."
+     },
+     "src": "Washington Times",
+     "url": "https://www.washingtontimes.com/news/2026/dec/10/senate-take-house-passed-stopgap-spending-bill-avert-shutdown/"
+    },
+    {
+     "h": {
+      "nl": "Von der Leyen gaat niet voor een derde termijn als Commissievoorzitter",
+      "en": "Von der Leyen will not seek a third term as Commission president"
+     },
+     "s": {
+      "nl": "Tegen Politico zei ze dat het tijd is om verder te gaan. Haar huidige termijn loopt tot 2029.",
+      "en": "She told Politico it is time to move on. Her current term runs until 2029."
+     },
+     "i": {
+      "nl": "De strijd om haar opvolging bepaalt mede de Europese koers op defensie, klimaat en handel.",
+      "en": "The race to succeed her will shape EU policy on defence, climate and trade."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643262-von-der-leyen-gaat-niet-op-voor-derde-termijn-als-voorzitter-europese-commissie"
+    },
+    {
+     "h": {
+      "nl": "Kabinet sluit niet uit dat een ander land achter het waterstoflek op de Maasvlakte zit",
+      "en": "Cabinet says foreign state may be behind Maasvlakte hydrogen leak"
+     },
+     "s": {
+      "nl": "Het OM ziet aanwijzingen voor opzet, graafwerk lijkt niet de oorzaak. Ook een extremistische groep wordt onderzocht.",
+      "en": "Prosecutors see signs of deliberate action, digging appears not to be the cause. An extremist group is also being investigated."
+     },
+     "i": {
+      "nl": "Als het sabotage blijkt, staat de beveiliging van de Rotterdamse haven en energie-infrastructuur onder druk.",
+      "en": "If sabotage is confirmed, security of Rotterdam port and energy infrastructure comes under pressure."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643156-kabinet-scenario-dat-ander-land-achter-waterstoflek-zit-nadrukkelijk-op-tafel"
+    },
+    {
+     "h": {
+      "nl": "Verenigd Koninkrijk sluit de grens voor alle inwoners van Eritrea",
+      "en": "UK closes border to all Eritrean citizens"
+     },
+     "s": {
+      "nl": "Londen grijpt in omdat Eritrea weigert afgewezen asielzoekers en veroordeelden terug te nemen. Het moet ook een signaal zijn aan andere landen.",
+      "en": "London acts because Eritrea refuses to take back rejected asylum seekers and convicts. It is also meant as a signal to other countries."
+     },
+     "i": {
+      "nl": "Ook Nederland worstelt met terugkeer naar Eritrea, de Britse aanpak voedt het debat in Den Haag.",
+      "en": "The Netherlands also struggles with returns to Eritrea, the UK move feeds the Dutch debate."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643263-verenigd-koninkrijk-sluit-grens-voor-alle-staatsburgers-van-eritrea"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Wall Street beleeft zware dag, de Dow Jones zakt ruim drie procent",
+      "en": "Wall Street slumps, Dow falls more than 3 percent"
+     },
+     "s": {
+      "nl": "Zorgen over hardnekkige inflatie, verdere renteverhogingen en de financiering van AI drukten bijna alle aandelen. De S&P 500 verloor 2,9 procent.",
+      "en": "Worries about sticky inflation, more rate hikes and AI financing hit almost all stocks. The S&P 500 lost 2.9 percent."
+     },
+     "i": {
+      "nl": "Dat kan het Damrak vandaag drukken, vooral chipfondsen als ASML en BESI.",
+      "en": "That may weigh on Amsterdam today, especially chip stocks like ASML and BESI."
+     },
+     "src": "AP",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+    },
+    {
+     "h": {
+      "nl": "EU bereikt akkoord over de digitale euro, beschikbaar vanaf 2029",
+      "en": "EU agrees on digital euro, available from 2029"
+     },
+     "s": {
+      "nl": "Je kunt er straks direct mee betalen zonder bank of betaalverwerker. In een wallet mag maximaal 3000 euro staan.",
+      "en": "It will allow direct payments without a bank or processor. Wallets are capped at 3,000 euros."
+     },
+     "i": {
+      "nl": "Voor Nederlandse banken en betaalbedrijven als Adyen verandert het speelveld.",
+      "en": "The playing field changes for Dutch banks and payment firms like Adyen."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643158-eu-bereikt-akkoord-over-invoering-digitale-euro-vanaf-2029-beschikbaar"
+    },
+    {
+     "h": {
+      "nl": "Kabinet wil vanaf 2030 een suikertaks op zoete producten",
+      "en": "Dutch cabinet plans sugar tax from 2030"
+     },
+     "s": {
+      "nl": "De heffing geldt voor verpakte producten met meer dan 13 procent suiker, in drie tarieven. Het moet zo'n 900 miljoen euro per jaar opleveren.",
+      "en": "The levy covers packaged products with over 13 percent sugar, in three tiers. It should raise about 900 million euros a year."
+     },
+     "i": {
+      "nl": "Frisdrank, snoep en koek worden duurder, eind december volgt een internetconsultatie.",
+      "en": "Soft drinks, sweets and biscuits get pricier, a public consultation follows in late December."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/10/dutch-sugar-tax-set-make-sweet-foods-drinks-expensive-2030"
+    },
+    {
+     "h": {
+      "nl": "Broadcom verdubbelt omzet bijna dankzij vraag naar AI-chips",
+      "en": "Broadcom nearly doubles revenue on AI chip demand"
+     },
+     "s": {
+      "nl": "De kwartaalomzet steeg 97 procent naar 35,4 miljard dollar, AI-chips leverden 22,3 miljard op. Ook de prognose ligt boven verwachting.",
+      "en": "Quarterly revenue jumped 97 percent to 35.4 billion dollars, AI chips brought in 22.3 billion. Guidance also beat forecasts."
+     },
+     "i": {
+      "nl": "Een signaal dat de investeringen in AI-datacenters doorgaan, gunstig voor toeleveranciers als ASML.",
+      "en": "A sign AI data centre spending continues, good for suppliers like ASML."
+     },
+     "src": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-shares-rise-quarterly-revenue-104840799.html"
+    },
+    {
+     "h": {
+      "nl": "Limburg beslist vandaag of Schiphol de meerderheid krijgt in Maastricht Aachen Airport",
+      "en": "Limburg decides today on Schiphol majority stake in Maastricht airport"
+     },
+     "s": {
+      "nl": "Schiphol wil zijn belang verhogen van 40 naar 80 procent. De provincie heeft nu 60 procent in handen.",
+      "en": "Schiphol wants to raise its stake from 40 to 80 percent. The province now holds 60 percent."
+     },
+     "i": {
+      "nl": "Het bepaalt de rol van Maastricht als vrachtluchthaven naast een krappe Schiphol.",
+      "en": "It shapes Maastricht's role as a cargo airport next to a capacity-constrained Schiphol."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/11/06/schiphol-take-majority-stake-maastricht-aachen-airport-eu33-million-investment"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Bouw van groot Anthropic-datacenter in West Virginia ligt stil",
+      "en": "Construction of major Anthropic data centre in West Virginia paused"
+     },
+     "s": {
+      "nl": "Nscale pauzeert het project tot de financiering rond is, waarschijnlijk pas in 2027. Nvidia staat minder snel garant voor zulke deals.",
+      "en": "Nscale is pausing the project until financing is secured, likely into 2027. Nvidia is less willing to backstop such deals."
+     },
+     "i": {
+      "nl": "Teken dat de geldstroom naar AI-infrastructuur hapert, relevant voor wie AI-kosten voor klanten inschat.",
+      "en": "A sign AI infrastructure funding is stalling, relevant when estimating AI costs for clients."
+     },
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+     "h": {
+      "nl": "Google brengt Gemini-agent en minis naar Workspace, ook met koppeling naar Microsoft 365",
+      "en": "Google brings Gemini agent and minis to Workspace, also connecting to Microsoft 365"
+     },
+     "s": {
+      "nl": "De agent voert doelen uit over Workspace, Microsoft 365, Salesforce en Slack. Minis zijn aanpasbare AI-collega's, eerst voor individuen.",
+      "en": "The agent carries out goals across Workspace, Microsoft 365, Salesforce and Slack. Minis are customisable AI coworkers, first for individuals."
+     },
+     "i": {
+      "nl": "Directe concurrentie voor Copilot bij Nederlandse MKB-klanten, ook in Microsoft-omgevingen.",
+      "en": "Direct competition for Copilot among Dutch SMEs, even in Microsoft shops."
+     },
+     "src": "9to5Google",
+     "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/"
+    },
+    {
+     "h": {
+      "nl": "Copilot-baas van Microsoft erkent dat het product te vroeg werd uitgebracht",
+      "en": "Microsoft Copilot chief admits product shipped too early"
+     },
+     "s": {
+      "nl": "Jacob Andreou zegt dat betalende zakelijke klanten de verbeteringen al hebben. Gratis gebruikers moeten nog drie tot zes maanden wachten.",
+      "en": "Jacob Andreou says paying business customers already have the fixes. Free users must wait three to six months."
+     },
+     "i": {
+      "nl": "Handig argument in MKB-gesprekken: de betaalde Copilot-versie loopt duidelijk voor.",
+      "en": "Useful in SME conversations: the paid Copilot version is clearly ahead."
+     },
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/09/microsoft-copilot-jacob-andreou-nature-is-healing-brainstorm-ai/"
+    },
+    {
+     "h": {
+      "nl": "Apple laat zijn HomeView-scherm praten met ChatGPT, Gemini en Claude",
+      "en": "Apple's HomeView opens up to ChatGPT, Gemini and Claude"
+     },
+     "s": {
+      "nl": "Met software-update 27.3 kunnen gebruikers op het slimme scherm met AI-chatbots van derden praten. Apple opent zo verder de deur naar concurrenten.",
+      "en": "With software 27.3, users can talk to third-party AI chatbots on the smart display. Apple further opens its door to rivals."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "The Verge",
+     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    },
+    {
+     "h": {
+      "nl": "Wall Street vreest voor AI-financiering, aandelen van Nvidia en datacenterbedrijven onderuit",
+      "en": "Wall Street fears for AI financing, Nvidia and data centre stocks fall"
+     },
+     "s": {
+      "nl": "Nvidia zakte na een kwartaalrapport vol risico's en onderzoeken. Ook CoreWeave en Nebius gingen fors omlaag.",
+      "en": "Nvidia fell after a quarterly filing full of risks and probes. CoreWeave and Nebius also dropped sharply."
+     },
+     "i": {
+      "nl": "Nebius heeft een groot deel van zijn activiteiten in Amsterdam, de koersdaling raakt de Nederlandse AI-sector.",
+      "en": "Nebius runs much of its business from Amsterdam, the drop hits the Dutch AI sector."
+     },
+     "src": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Ajax verliest met 2-0 bij Sint-Truiden, maar is zeker van de tussenronde",
+      "en": "Ajax lose 2-0 at Sint-Truiden but are sure of play-off round"
+     },
+     "s": {
+      "nl": "Samed Bazdar scoorde twee keer voor de Belgen. Ajax zakt naar plek tien en speelt volgende week thuis tegen Getafe.",
+      "en": "Samed Bazdar scored twice for the Belgians. Ajax drop to tenth and host Getafe next week."
+     },
+     "i": {
+      "nl": "Direct naar de achtste finales zit er niet meer in, Ajax moet een extra ronde spelen.",
+      "en": "Direct qualification is gone, Ajax face an extra round."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643253-ajax-ondanks-zeperd-in-sint-truiden-zeker-van-tussenronde-conference-league"
+    },
+    {
+     "h": {
+      "nl": "NEC wint laat in Armenië, AZ met tien man langs Sturm Graz",
+      "en": "NEC win late in Armenia, ten-man AZ beat Sturm Graz"
+     },
+     "s": {
+      "nl": "Bryan Linssen besliste het in de 89e minuut, 2-3. AZ won met 1-0 door een kopbal van invaller Kovács.",
+      "en": "Bryan Linssen settled it in the 89th minute, 2-3. AZ won 1-0 through a header from substitute Kovacs."
+     },
+     "i": {
+      "nl": "NEC staat zesde, AZ zevende. Zondag treffen ze elkaar in de Eredivisie.",
+      "en": "NEC are sixth, AZ seventh. They meet in the Eredivisie on Sunday."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/10/nec-extend-europa-league-winning-streak-four-dramatic-late-victory-armenia"
+    },
+    {
+     "h": {
+      "nl": "Arsenal zoekt na zes duels zonder zege houvast, Man United vecht tegen degradatie",
+      "en": "Arsenal seek answers after six without a win, Man United fight relegation"
+     },
+     "s": {
+      "nl": "City kan zaterdag tegen Chelsea het gat met koploper Arsenal verkleinen. United speelt zondag bij Palace, Opta geeft 37 procent kans op degradatie.",
+      "en": "City can close the gap on leaders Arsenal against Chelsea on Saturday. United visit Palace on Sunday, Opta gives a 37 percent relegation chance."
+     },
+     "i": {
+      "nl": "Matthijs de Ligt ziet bij United onder Pochettino toch tekenen van vooruitgang.",
+      "en": "Matthijs de Ligt sees signs of progress at United under Pochettino."
+     },
+     "src": "Arab News",
+     "url": "https://arabnews.com/football/arteta-seeks-answers-to-arsenal-struggles-man-utd-basement-battle-3016070"
+    },
+    {
+     "h": {
+      "nl": "WK darts begint vanavond, Christian Kist mag meteen tegen Luke Littler",
+      "en": "World Darts Championship starts tonight, Christian Kist faces Luke Littler"
+     },
+     "s": {
+      "nl": "Het toernooi in Londen duurt tot 3 januari, Littler is titelverdediger. Achttien Nederlanders doen mee.",
+      "en": "The London event runs to January 3, Littler is defending champion. Eighteen Dutch players take part."
+     },
+     "i": {
+      "nl": "Zondag volgen onder meer Gian van Veen en Jurjen van der Velde.",
+      "en": "Gian van Veen and Jurjen van der Velde play on Sunday."
+     },
+     "src": "Squawka",
+     "url": "https://www.squawka.com/nl/wk-darts/"
+    },
+    {
+     "h": {
+      "nl": "Handbalsters beginnen hoofdronde van het EK tegen Frankrijk",
+      "en": "Dutch women's handball team open EURO main round against France"
+     },
+     "s": {
+      "nl": "Oranje speelt in Katowice daarna nog tegen Zweden, Polen en Duitsland. Het team ging als groepswinnaar door.",
+      "en": "The Dutch then face Sweden, Poland and Germany in Katowice. They advanced as group winners."
+     },
+     "i": {
+      "nl": "Alleen de beste twee uit de groep gaan naar de halve finales.",
+      "en": "Only the top two in the group reach the semi-finals."
+     },
+     "src": "TeamNL",
+     "url": "https://www.teamnl.org/toernooien/ek-handbal-v"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "GTA 6 is game van het jaar en wint acht prijzen bij The Game Awards",
+      "en": "GTA 6 wins Game of the Year and eight awards at The Game Awards"
+     },
+     "s": {
+      "nl": "Rockstar sleepte de hoofdprijs binnen. Big Walk won vier prijzen, Pokémon Pokopia twee.",
+      "en": "Rockstar took the top prize. Big Walk won four awards, Pokemon Pokopia two."
+     },
+     "i": {
+      "nl": "EA FC 27 en Fortnite grepen naast hun prijs, Star Wars Galactic Racer won bij sport.",
+      "en": "EA FC 27 and Fortnite missed out, Star Wars Galactic Racer won the sports award."
+     },
+     "src": "Deadline",
+     "url": "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/"
+    },
+    {
+     "h": {
+      "nl": "Nieuwe trailer van The Witcher 4 onthult Lady Gaga als schurk",
+      "en": "New Witcher 4 trailer reveals Lady Gaga as villain"
+     },
+     "s": {
+      "nl": "Ze speelt Aurelia, de heerseres van Cintra. Een releasedatum gaf CD Projekt nog niet.",
+      "en": "She plays Aurelia, ruler of Cintra. CD Projekt gave no release date yet."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/the-witcher/lady-gaga-the-witcher-4/"
+    },
+    {
+     "h": {
+      "nl": "Zanger Don McLean, bekend van American Pie, op 81-jarige leeftijd overleden",
+      "en": "Singer Don McLean, known for American Pie, dies at 81"
+     },
+     "s": {
+      "nl": "Hij overleed in Californië na een hartstilstand. American Pie uit 1971 was een eerbetoon aan Buddy Holly.",
+      "en": "He died in California after cardiac arrest. American Pie from 1971 paid tribute to Buddy Holly."
+     },
+     "i": {
+      "nl": "Het nummer is ook in Nederland een klassieker in de Top 2000.",
+      "en": "The song is a classic in the Dutch Top 2000 too."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643255-singer-songwriter-don-mclean-overleden-bekend-van-hit-american-pie"
+    },
+    {
+     "h": {
+      "nl": "The Simpsons Hit and Run keert terug als remaster in de zomer van 2027",
+      "en": "The Simpsons Hit and Run returns as a remaster in summer 2027"
+     },
+     "s": {
+      "nl": "De geliefde game uit 2003 werd bij The Game Awards officieel aangekondigd. Ook een nieuw BioShock-spel werd onthuld.",
+      "en": "The beloved 2003 game was officially announced at The Game Awards. A new BioShock game was also revealed."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "GameSpot",
+     "url": "https://www.gamespot.com/articles/the-simpsons-hit-and-run-returns-in-summer-2027/"
+    },
+    {
+     "h": {
+      "nl": "Avengers Doomsday en Dune Part Three stevenen af op recordweekend",
+      "en": "Avengers Doomsday and Dune Part Three head for record weekend"
+     },
+     "s": {
+      "nl": "Beide films komen volgende week uit. Voorverkoop wijst op een van de grootste bioscoopweekenden ooit.",
+      "en": "Both films open next week. Presales point to one of the biggest cinema weekends ever."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-and-dune-3-are-already-setting-the-foundation-for-a-historic-box-office-dunesday/"
+    }
+   ]
+  }
+ ]
+}
