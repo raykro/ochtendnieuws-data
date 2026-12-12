@@ -1,14 +1,34 @@
 {
- "dateIso": "2026-12-11",
- "updated": "17:44",
+ "dateIso": "2026-12-12",
+ "updated": "07:30",
  "items": [
-  {"nl": "<b>Net binnen</b> Kabinet kiest Paulinapolder bij Terneuzen voor twee kerncentrales, Eemshaven valt af", "en": "<b>Just in</b> Cabinet picks Paulinapolder near Terneuzen for two nuclear plants, Eemshaven dropped"},
-  {"nl": "<b>Net binnen</b> Limburg lijkt tegen luchthavendeal met Schiphol voor Maastricht Aachen Airport te stemmen", "en": "<b>Just in</b> Limburg looks set to vote against Schiphol deal for Maastricht Aachen Airport"},
-  {"nl": "<b>Net binnen</b> Amerikaanse Senaat ligt op koers om noodbegroting tot 19 maart goed te keuren", "en": "<b>Just in</b> US Senate on track to approve stopgap funding until March 19"},
-  {"nl": "<b>Vanavond</b> EK handbal: Oranje-vrouwen tegen Frankrijk", "en": "<b>Tonight</b> EURO handball: Dutch women v France"},
-  {"nl": "<b>Vanavond</b> WK darts gaat van start, Christian Kist opent tegen Luke Littler", "en": "<b>Tonight</b> Darts worlds begin, Christian Kist faces Luke Littler"},
-  {"nl": "<b>06:00</b> Deadline Amerikaanse begroting, een shutdown lijkt afgewend", "en": "<b>06:00</b> US funding deadline, a shutdown looks averted"},
-  {"nl": "<b>Za 18:30</b> Premier League: Manchester City tegen Chelsea, eerder Liverpool tegen Leeds", "en": "<b>Sat 18:30</b> Premier League: Manchester City v Chelsea, earlier Liverpool v Leeds"},
-  {"nl": "<b>Zo</b> Arsenal tegen Bournemouth (15:00), Crystal Palace tegen Man United (20:00)", "en": "<b>Sun</b> Arsenal v Bournemouth (15:00), Crystal Palace v Man United (20:00)"}
+  {
+   "nl": "<b>18:30</b> Premier League: Manchester City tegen Chelsea, eerder vandaag Liverpool tegen Leeds",
+   "en": "<b>18:30</b> Premier League: Manchester City v Chelsea, earlier today Liverpool v Leeds"
+  },
+  {
+   "nl": "<b>Zo 15:00</b> Arsenal tegen Bournemouth, om 20:00 Crystal Palace tegen Manchester United",
+   "en": "<b>Sun 15:00</b> Arsenal v Bournemouth, at 20:00 Crystal Palace v Manchester United"
+  },
+  {
+   "nl": "<b>Zo 20:30</b> EK handbal: Oranje-vrouwen tegen Zweden na 31-41 nederlaag tegen Frankrijk",
+   "en": "<b>Sun 20:30</b> EURO handball: Dutch women v Sweden after 31-41 defeat to France"
+  },
+  {
+   "nl": "<b>15 of 16 dec</b> Rusland en Oekraïne ruilen 3404 krijgsgevangenen",
+   "en": "<b>15 or 16 Dec</b> Russia and Ukraine swap 3,404 prisoners of war"
+  },
+  {
+   "nl": "<b>Volgende week</b> G20-top in Miami, Jetten wil mogelijk Musks satellietplan aankaarten",
+   "en": "<b>Next week</b> G20 summit in Miami, Jetten may raise Musk's satellite plan"
+  },
+  {
+   "nl": "<b>Vr 18 dec</b> Avengers: Doomsday in de bioscoop",
+   "en": "<b>Fri 18 Dec</b> Avengers: Doomsday hits cinemas"
+  },
+  {
+   "nl": "<b>24 dec</b> Eerste gevechtspauze in Oekraïne gaat in",
+   "en": "<b>24 Dec</b> First Ukraine truce takes effect"
+  }
  ]
 }

@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-12",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Trump: drie gevechtspauzes in Oekraïne rond kerst en nieuwjaar",
+      "en": "Trump: three truces in Ukraine around Christmas and New Year"
+     },
+     "s": {
+      "nl": "Volgens Trump zwijgen de wapens van 24 tot 26 december, van 31 december tot 2 januari en van 6 tot 8 januari. Ook worden 3404 krijgsgevangenen geruild.",
+      "en": "Trump says guns fall silent 24 to 26 December, 31 December to 2 January and 6 to 8 January. 3,404 prisoners of war will also be swapped."
+     },
+     "i": {
+      "nl": "Een eerste concrete adempauze, maar Nederland blijft Oekraïne steunen zolang een echt bestand ontbreekt.",
+      "en": "A first concrete pause, but the Netherlands keeps backing Ukraine while a real ceasefire is lacking."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643434-trump-gevechtspauzes-afgesproken-rond-kerst-en-nieuwjaar-in-oekraine"
+    },
+    {
+     "h": {
+      "nl": "Amerikaanse shutdown afgewend, Senaat stemt in met noodbegroting tot 19 maart",
+      "en": "US shutdown averted as Senate passes stopgap funding to March 19"
+     },
+     "s": {
+      "nl": "De Senaat steunde de noodbegroting van het Huis met ruime meerderheid, vlak voor de deadline. Het wetsvoorstel gaat naar Trump voor ondertekening.",
+      "en": "The Senate backed the House stopgap by a wide margin just before the deadline. The bill goes to Trump for signature."
+     },
+     "i": {
+      "nl": "Rust op de financiële markten, en Amerikaanse diensten waar Nederlanders mee te maken hebben blijven open.",
+      "en": "Calm for markets, and US services Dutch travellers rely on stay open."
+     },
+     "src": "ABC News",
+     "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+    },
+    {
+     "h": {
+      "nl": "Kabinet kiest Terneuzen voor twee nieuwe kerncentrales",
+      "en": "Cabinet picks Terneuzen for two new nuclear plants"
+     },
+     "s": {
+      "nl": "De centrales staan op zijn vroegst eind jaren dertig. Netaansluiting, kosten en personeel zijn nog grote vragen, en de bouwer is nog niet gekozen.",
+      "en": "The plants will be ready at the end of the 2030s at the earliest. Grid connection, costs and staff remain big questions, and no builder has been chosen."
+     },
+     "i": {
+      "nl": "Zeeland wordt de energiehub van Nederland, mits er genoeg industrie en datacenters komen om de stroom af te nemen.",
+      "en": "Zeeland becomes the Dutch energy hub, if enough industry and data centres come to use the power."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643384-knoop-doorgehakt-maar-nog-veel-praktische-vragen-over-bouw-kerncentrales-in-terneuzen"
+    },
+    {
+     "h": {
+      "nl": "Iran sluit scholen en universiteiten door energietekort, studenten protesteren",
+      "en": "Iran shuts schools and universities over energy shortage, students protest"
+     },
+     "s": {
+      "nl": "Meerdere provincies sloten scholen en universiteiten om energie te besparen. Studenten gingen daarop de straat op.",
+      "en": "Several provinces closed schools and universities to save energy. Students then took to the streets."
+     },
+     "i": {
+      "nl": "Onrust in Iran houdt de olie- en gasprijs gevoelig, en dat merk je in je energierekening.",
+      "en": "Unrest in Iran keeps oil and gas prices jittery, which shows up in Dutch energy bills."
+     },
+     "src": "Times of Israel",
+     "url": "https://www.timesofisrael.com/several-iranian-provinces-shutter-schools-and-universities-to-save-energy/"
+    },
+    {
+     "h": {
+      "nl": "Stroomstoring in Salland: deel van spanningsstation onherstelbaar beschadigd",
+      "en": "Power cut in Salland: part of substation damaged beyond repair"
+     },
+     "s": {
+      "nl": "Na brand in een station in Heino zaten op het hoogtepunt 22.000 huishoudens zonder stroom. Een noodvoorziening blijft maanden staan.",
+      "en": "After a fire at a substation in Heino, 22,000 households lost power at the peak. An emergency unit will stay for months."
+     },
+     "i": {
+      "nl": "Een les in kwetsbaarheid van het net: een noodpakket in huis is geen overbodige luxe.",
+      "en": "A lesson in grid fragility: an emergency kit at home is no luxury."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643354-nog-4000-aansluitingen-raalte-zonder-stroom-deel-spanningsstation-onherstelbaar-beschadigd"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Wall Street veert op na zware donderdag, olieprijs zakt hard",
+      "en": "Wall Street rebounds after heavy Thursday as oil slumps"
+     },
+     "s": {
+      "nl": "De beurzen herstelden vrijdag, geholpen door een daling van Brent-olie met ruim vijf procent. Chipaandelen als Broadcom trokken weer aan.",
+      "en": "Stocks recovered on Friday, helped by Brent crude falling more than five percent. Chip stocks such as Broadcom bounced back."
+     },
+     "i": {
+      "nl": "Goedkopere olie kan op termijn doorwerken in lagere brandstof- en energieprijzen in Nederland.",
+      "en": "Cheaper oil may eventually feed into lower Dutch fuel and energy prices."
+     },
+     "src": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
+    },
+    {
+     "h": {
+      "nl": "Amerikaanse wet die ASML hard raakt, is onverwacht nog niet aangenomen",
+      "en": "US bill that would hit ASML hard unexpectedly not yet passed"
+     },
+     "s": {
+      "nl": "De MATCH Act moet chipmachine-export naar China verder beperken. Senatoren vinden hem te breed, behandeling kan naar 2027 schuiven.",
+      "en": "The MATCH Act would further curb chip tool exports to China. Senators call it too broad, and it may slip to 2027."
+     },
+     "i": {
+      "nl": "China levert ASML zo'n vijfde van de omzet op, dus uitstel is goed nieuws voor Veldhoven en de Brainport-regio.",
+      "en": "China makes up about a fifth of ASML revenue, so delay is good news for Veldhoven and Brainport."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643277-wetsvoorstel-vs-met-grote-gevolgen-voor-asml-onverwacht-nog-niet-aangenomen"
+    },
+    {
+     "h": {
+      "nl": "Vaste energiecontracten voor het eerst sinds juli goedkoper",
+      "en": "Fixed energy contracts cheaper for the first time since July"
+     },
+     "s": {
+      "nl": "Volgens de ACM daalden vaste tarieven bijna 6,5 procent. Variabel gas werd juist tien procent duurder, variabele stroom vijf procent.",
+      "en": "According to regulator ACM, fixed rates fell almost 6.5 percent. Variable gas rose ten percent, variable power five percent."
+     },
+     "i": {
+      "nl": "Loopt je contract af, dan is dit een goed moment om te vergelijken en vast te zetten.",
+      "en": "If your contract is ending, now is a good moment to compare and lock in."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643347-tarieven-vaste-energiecontracten-gedaald-variabele-contracten-juist-duurder"
+    },
+    {
+     "h": {
+      "nl": "Wennink: te weinig actie, Nederland heeft meer stroom en datacenters nodig",
+      "en": "Wennink: too little action, the Netherlands needs more power and data centres"
+     },
+     "s": {
+      "nl": "Een jaar na zijn rapport waarschuwt de oud-ASML-topman voor stilstand. Hij wil windparken op zee en grote datacenters aan de Noordzeekust.",
+      "en": "A year after his report, the former ASML chief warns of standstill. He wants offshore wind and large data centres on the North Sea coast."
+     },
+     "i": {
+      "nl": "Meer datacentercapaciteit in Nederland maakt AI-diensten voor het MKB sneller en dichterbij.",
+      "en": "More Dutch data centre capacity brings AI services closer to small businesses."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643346-een-jaar-na-rapport-wennink-snelheid-maken-meer-stroom-en-datacenters-nodig"
+    },
+    {
+     "h": {
+      "nl": "Limburg stemt tegen overname Maastricht Aachen Airport door Schiphol",
+      "en": "Limburg votes against Schiphol takeover of Maastricht Aachen Airport"
+     },
+     "s": {
+      "nl": "Provinciale Staten wezen het voorstel af met 28 tegen 18 stemmen. Het verlieslatende vliegveld heeft tot 2035 nog 90 miljoen euro nodig.",
+      "en": "The provincial council rejected it 28 to 18. The loss-making airport needs another 90 million euros by 2035."
+     },
+     "i": {
+      "nl": "De provincie blijft voor zestig procent eigenaar en moet nu zelf een oplossing vinden.",
+      "en": "The province stays sixty percent owner and must now find its own solution."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643405-geen-schipholdeal-voor-noodlijdend-maastricht-aachen-airport-limburg-tegen-overname"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "OpenAI lanceert GPT-6.3 Astra met audio, video en een dagenlange werkmodus",
+      "en": "OpenAI launches GPT-6.3 Astra with audio, video and a day-long work mode"
+     },
+     "s": {
+      "nl": "Het nieuwe topmodel begrijpt geluid en beeld direct en kan in Codex en de API meer dan een dag aan één taak werken. Plus- en Business-gebruikers krijgen drie keer meer gebruik.",
+      "en": "The new flagship understands sound and video natively and can work on one task for over a day in Codex and the API. Plus and Business users get three times the usage."
+     },
+     "i": {
+      "nl": "Voor MKB-klanten wordt langlopende automatisering met AI-agents een stuk realistischer.",
+      "en": "For SME clients, long-running automation with AI agents becomes far more realistic."
+     },
+     "src": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/"
+    },
+    {
+     "h": {
+      "nl": "Hackers misbruiken ernstig lek in Microsoft .NET, ook Exchange en SharePoint geraakt",
+      "en": "Hackers exploit critical Microsoft .NET flaw, Exchange and SharePoint affected"
+     },
+     "s": {
+      "nl": "Het Britse NCSC roept bedrijven op direct te patchen. Voor Exchange Server bestaat daarnaast een nog ongepatcht zerodaylek.",
+      "en": "The UK NCSC urges firms to patch immediately. Exchange Server also has a still unpatched zero-day."
+     },
+     "i": {
+      "nl": "Check maandag bij klanten met eigen Exchange- of IIS-servers of de december-updates staan.",
+      "en": "On Monday, check that clients running their own Exchange or IIS servers have the December updates."
+     },
+     "src": "The Next Web",
+     "url": "https://thenextweb.com/news/microsoft-net-flaw-exploited-exchange-zero-day-patch-tuesday"
+    },
+    {
+     "h": {
+      "nl": "Time kiest Anthropic-topman Dario Amodei als persoon van het jaar",
+      "en": "Time names Anthropic chief Dario Amodei Person of the Year"
+     },
+     "s": {
+      "nl": "Het blad noemt de maker van Claude de architect van dit duizelingwekkende AI-moment. Amodei richtte Anthropic in 2021 op na zijn vertrek bij OpenAI.",
+      "en": "The magazine calls the Claude maker the architect of this dizzying AI moment. Amodei founded Anthropic in 2021 after leaving OpenAI."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643331-time-magazine-kiest-topman-van-ai-bedrijf-anthropic-als-persoon-van-het-jaar"
+    },
+    {
+     "h": {
+      "nl": "Jetten over Musks miljoen AI-satellieten: dit moeten we niet willen",
+      "en": "Jetten on Musk's million AI satellites: we should not want this"
+     },
+     "s": {
+      "nl": "De premier noemt het Amerikaanse groene licht voor datacenters in de ruimte heel slecht nieuws. Hij wil Europese samenwerking en internationale regels.",
+      "en": "The prime minister calls US approval for data centres in space very bad news. He wants European cooperation and international rules."
+     },
+     "i": {
+      "nl": "Jetten kan het onderwerp volgende week aankaarten op de G20-top in Miami.",
+      "en": "Jetten may raise the issue at next week's G20 summit in Miami."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643365-jetten-over-miljoen-satellieten-van-musk-dit-moeten-we-niet-willen"
+    },
+    {
+     "h": {
+      "nl": "Amerikaanse veiligheidsdiensten: AI-labs zijn veel te slecht beveiligd",
+      "en": "US security officials: AI labs are far too poorly secured"
+     },
+     "s": {
+      "nl": "Volgens Axios worden de krachtigste modellen gebouwd in gewone kantoren. De NSA dringt aan op strengere beveiliging, Trump wil niet reguleren.",
+      "en": "According to Axios, the most powerful models are built in ordinary offices. The NSA urges tighter security, while Trump refuses to regulate."
+     },
+     "i": {
+      "nl": "Strengere eisen in de VS kunnen ook Europese regels onder de AI Act beïnvloeden.",
+      "en": "Stricter US demands could also shape European rules under the AI Act."
+     },
+     "src": "Axios",
+     "url": "https://axios.com/2026/12/10/ai-nsa-safety-offices"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Anthony Joshua verslaat Tyson Fury op punten en is weer wereldkampioen",
+      "en": "Anthony Joshua outpoints Tyson Fury to become world champion again"
+     },
+     "s": {
+      "nl": "In Cardiff won Joshua de Britse krachtmeting op punten. Hij pakt de door Usyk vrijgegeven WBA-titel en is voor de derde keer wereldkampioen zwaargewicht.",
+      "en": "In Cardiff, Joshua won the all-British clash on points. He takes the WBA belt vacated by Usyk and is heavyweight world champion for a third time."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643435-anthony-joshua-wint-battle-of-britain-op-punten-van-tyson-fury"
+    },
+    {
+     "h": {
+      "nl": "Manchester City in vormcrisis tegen Chelsea, Arsenal blijft koploper",
+      "en": "Struggling Manchester City host Chelsea, Arsenal stay top"
+     },
+     "s": {
+      "nl": "City won slechts één van de laatste zeven competitieduels en verloor midweeks van Barcelona. Chelsea won zijn laatste twee, onder meer met 3-0 van Liverpool.",
+      "en": "City have won only one of their last seven league games and lost to Barcelona midweek. Chelsea won their last two, including 3-0 against Liverpool."
+     },
+     "i": {
+      "nl": "Vanavond om 18:30 uur, en een misstap van City is goed nieuws voor Arsenal.",
+      "en": "Kick-off tonight at 18:30 CET, and a City slip helps Arsenal."
+     },
+     "src": "The Analyst",
+     "url": "https://theanalyst.com/articles/man-city-vs-chelsea-prediction-premier-league-preview-12-2026"
+    },
+    {
+     "h": {
+      "nl": "Oranje-vrouwen loten Japan, Mexico en Algerije op WK 2027",
+      "en": "Dutch women draw Japan, Mexico and Algeria for 2027 World Cup"
+     },
+     "s": {
+      "nl": "Het WK in Brazilië duurt van 24 juni tot 25 juli 2027. Oranje kan onder meer in het Maracanã spelen, met aftrap in de Nederlandse nacht.",
+      "en": "The World Cup in Brazil runs from 24 June to 25 July 2027. The Netherlands may play in the Maracanã, with kick-offs during the Dutch night."
+     },
+     "i": {
+      "nl": "Een gunstige poule, dus de knock-outfase is het minimale doel.",
+      "en": "A kind group, so the knockout stage is the minimum goal."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643387-oranje-voetbalsters-loten-gunstig-voor-wk-2027-japan-mexico-en-algerije"
+    },
+    {
+     "h": {
+      "nl": "Picnic-PostNL krijgt geen WorldTour-licentie voor 2027",
+      "en": "Picnic-PostNL denied a WorldTour licence for 2027"
+     },
+     "s": {
+      "nl": "De UCI bevestigde dat de ploeg, sinds 2013 in de WorldTour, buiten de boot valt. De ploeg gaat in beroep bij het sporttribunaal CAS.",
+      "en": "The UCI confirmed the team, in the WorldTour since 2013, misses out. The team is appealing to the CAS sports court."
+     },
+     "i": {
+      "nl": "Zonder licentie is de Tour de France voor de enige Nederlandse topploeg onzeker.",
+      "en": "Without a licence, the Tour de France is uncertain for the only Dutch top team."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643257-wielerploeg-picnic-postnl-krijgt-geen-worldtour-licentie-voor-2027"
+    },
+    {
+     "h": {
+      "nl": "Littler laat Christian Kist kansloos op openingsavond WK darts",
+      "en": "Littler crushes Christian Kist on darts worlds opening night"
+     },
+     "s": {
+      "nl": "De titelhouder won met 3-0 en gooide gemiddeld ruim 102. Kist kwam tot bijna 92.",
+      "en": "The defending champion won 3-0 with an average above 102. Kist averaged almost 92."
+     },
+     "i": {
+      "nl": "Er doen dit jaar recordveel Nederlanders mee, met Van Gerwen als grootste hoop.",
+      "en": "A record number of Dutch players take part, with Van Gerwen the main hope."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643426-titelhouder-littler-laat-kist-kansloos-op-openingsavond-wk-darts-ik-speelde-oke"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Remake van Star Wars: Knights of the Old Republic officieel onthuld",
+      "en": "Star Wars: Knights of the Old Republic remake officially revealed"
+     },
+     "s": {
+      "nl": "Saber Interactive toonde de remake op The Game Awards na een uitgelekte trailer. De game krijgt realtime gevechten met tactische pauze, een releasedatum ontbreekt nog.",
+      "en": "Saber Interactive showed the remake at The Game Awards after a trailer leaked. It gets real-time combat with tactical pause, with no release date yet."
+     },
+     "i": {
+      "nl": "Een gelekte winkelpagina wijst op Game Pass, mogelijk al op de eerste dag.",
+      "en": "A leaked store page points to Game Pass, possibly from day one."
+     },
+     "src": "Game Informer",
+     "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-star-wars-knights-of-the-old-republic-remake-trailer-has-leaked"
+    },
+    {
+     "h": {
+      "nl": "JK Rowling slaat première van nieuwe Harry Potter-serie over",
+      "en": "JK Rowling skips premiere of new Harry Potter series"
+     },
+     "s": {
+      "nl": "Waarom is onduidelijk, Rowling feliciteerde cast en crew wel online. De HBO-serie begint op eerste kerstdag met twee afleveringen.",
+      "en": "Why is unclear, though Rowling congratulated cast and crew online. The HBO series starts on Christmas Day with two episodes."
+     },
+     "i": {
+      "nl": "In Nederland is de serie te zien via HBO Max.",
+      "en": "In the Netherlands the series streams on HBO Max."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643417-jk-rowling-slaat-premiere-nieuwe-harry-potter-serie-over"
+    },
+    {
+     "h": {
+      "nl": "Avengers: Doomsday op koers voor grootste openingsweekend ooit",
+      "en": "Avengers: Doomsday on track for biggest opening weekend ever"
+     },
+     "s": {
+      "nl": "Prognoses wijzen op 375 tot 424 miljoen dollar in Noord-Amerika bij de start op 18 december. Het record staat op naam van Spider-Man: Brand New Day.",
+      "en": "Forecasts point to 375 to 424 million dollars in North America when it opens on 18 December. Spider-Man: Brand New Day holds the record."
+     },
+     "i": {
+      "nl": "Reken op uitverkochte IMAX-zalen in Nederlandse bioscopen.",
+      "en": "Expect sold-out IMAX screens in Dutch cinemas."
+     },
+     "src": "SlashFilm",
+     "url": "https://www.slashfilm.com/2326965/marvel-avengers-doomsday-box-office-preview/"
+    },
+    {
+     "h": {
+      "nl": "Game Awards zet releasedata vast voor Forza Horizon 6-uitbreiding en Injustice 3",
+      "en": "Game Awards locks dates for Forza Horizon 6 expansion and Injustice 3"
+     },
+     "s": {
+      "nl": "Racers Paradise voor Forza Horizon 6 komt op 21 januari, Tifa in Street Fighter 6 op 26 januari en Injustice 3 op 27 april.",
+      "en": "Racers Paradise for Forza Horizon 6 lands 21 January, Tifa joins Street Fighter 6 on 26 January and Injustice 3 arrives 27 April."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "BGR",
+     "url": "https://www.bgr.com/2341611/game-awards-2026-liveblog-winners-reveals-trailers/"
+    },
+    {
+     "h": {
+      "nl": "Wes Anderson-expositie met ruim 700 objecten geopend in Groningen",
+      "en": "Wes Anderson exhibition with over 700 objects opens in Groningen"
+     },
+     "s": {
+      "nl": "In Forum Groningen zijn kostuums, poppen en decors te zien, zoals de maquette van het Grand Budapest Hotel en DDR-meubels uit die film.",
+      "en": "Forum Groningen shows costumes, puppets and sets, including the Grand Budapest Hotel model and East German furniture from that film."
+     },
+     "i": {
+      "nl": "Een unieke kans om het archief van de regisseur in Nederland te bekijken.",
+      "en": "A rare chance to see the director's archive in the Netherlands."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643351-yakuza-inkt-en-ddr-meubels-wes-anderson-expo-toont-zijn-streven-naar-perfectie"
+    }
+   ]
+  }
+ ]
+}
