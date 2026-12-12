@@ -1,34 +1,14 @@
 {
  "dateIso": "2026-12-12",
- "updated": "07:30",
+ "updated": "12:18",
  "items": [
-  {
-   "nl": "<b>18:30</b> Premier League: Manchester City tegen Chelsea, eerder vandaag Liverpool tegen Leeds",
-   "en": "<b>18:30</b> Premier League: Manchester City v Chelsea, earlier today Liverpool v Leeds"
-  },
-  {
-   "nl": "<b>Zo 15:00</b> Arsenal tegen Bournemouth, om 20:00 Crystal Palace tegen Manchester United",
-   "en": "<b>Sun 15:00</b> Arsenal v Bournemouth, at 20:00 Crystal Palace v Manchester United"
-  },
-  {
-   "nl": "<b>Zo 20:30</b> EK handbal: Oranje-vrouwen tegen Zweden na 31-41 nederlaag tegen Frankrijk",
-   "en": "<b>Sun 20:30</b> EURO handball: Dutch women v Sweden after 31-41 defeat to France"
-  },
-  {
-   "nl": "<b>15 of 16 dec</b> Rusland en Oekraïne ruilen 3404 krijgsgevangenen",
-   "en": "<b>15 or 16 Dec</b> Russia and Ukraine swap 3,404 prisoners of war"
-  },
-  {
-   "nl": "<b>Volgende week</b> G20-top in Miami, Jetten wil mogelijk Musks satellietplan aankaarten",
-   "en": "<b>Next week</b> G20 summit in Miami, Jetten may raise Musk's satellite plan"
-  },
-  {
-   "nl": "<b>Vr 18 dec</b> Avengers: Doomsday in de bioscoop",
-   "en": "<b>Fri 18 Dec</b> Avengers: Doomsday hits cinemas"
-  },
-  {
-   "nl": "<b>24 dec</b> Eerste gevechtspauze in Oekraïne gaat in",
-   "en": "<b>24 Dec</b> First Ukraine truce takes effect"
-  }
+  {"nl": "<b>Net binnen</b> Explosie bij springstoffabriek bij Belgrado: één dode, zo'n 700 gewonden", "en": "<b>Just in</b> Blast at explosives plant near Belgrade: one dead, about 700 injured"},
+  {"nl": "<b>Net binnen</b> Lek in grenssystemen zes landen legt paspoorten Altman en Gates bloot", "en": "<b>Just in</b> Border system flaws in six countries expose Altman and Gates passports"},
+  {"nl": "<b>16:00</b> Premier League: Liverpool tegen Leeds, om 18:30 Manchester City tegen Chelsea", "en": "<b>16:00</b> Premier League: Liverpool v Leeds, at 18:30 Manchester City v Chelsea"},
+  {"nl": "<b>Zo 15:00</b> Arsenal tegen Bournemouth, om 20:00 Crystal Palace tegen Manchester United", "en": "<b>Sun 15:00</b> Arsenal v Bournemouth, at 20:00 Crystal Palace v Manchester United"},
+  {"nl": "<b>Zo 20:30</b> EK handbal: Oranje-vrouwen tegen Zweden na 31-41 nederlaag tegen Frankrijk", "en": "<b>Sun 20:30</b> EURO handball: Dutch women v Sweden after 31-41 defeat to France"},
+  {"nl": "<b>15 of 16 dec</b> Rusland en Oekraïne ruilen 3404 krijgsgevangenen", "en": "<b>15 or 16 Dec</b> Russia and Ukraine swap 3,404 prisoners of war"},
+  {"nl": "<b>Volgende week</b> G20-top in Miami, Jetten wil mogelijk Musks satellietplan aankaarten", "en": "<b>Next week</b> G20 summit in Miami, Jetten may raise Musk's satellite plan"},
+  {"nl": "<b>24 dec</b> Eerste gevechtspauze in Oekraïne gaat in", "en": "<b>24 Dec</b> First Ukraine truce takes effect"}
  ]
 }
