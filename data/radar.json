@@ -1,34 +1,14 @@
 {
  "dateIso": "2026-12-13",
- "updated": "07:30",
+ "updated": "12:18",
  "items": [
-  {
-   "nl": "<b>Vandaag</b> Nieuwe NS-dienstregeling met extra treinen en lijnnummers",
-   "en": "<b>Today</b> New NS rail timetable with extra trains and line numbers"
-  },
-  {
-   "nl": "<b>12:15</b> PSV tegen Telstar, 14:30 Groningen tegen Feyenoord, 20:00 Ajax tegen Cambuur",
-   "en": "<b>12:15</b> PSV v Telstar, 14:30 Groningen v Feyenoord, 20:00 Ajax v Cambuur"
-  },
-  {
-   "nl": "<b>14:35</b> Slotdag wereldbeker schaatsen Stavanger: 500 meter, massastart en ploegachtervolging",
-   "en": "<b>14:35</b> Final day of the Stavanger speed skating World Cup: 500m, mass start, team pursuit"
-  },
-  {
-   "nl": "<b>15:00</b> Arsenal tegen Bournemouth, om 20:00 Crystal Palace tegen Manchester United",
-   "en": "<b>15:00</b> Arsenal v Bournemouth, 20:00 Crystal Palace v Manchester United"
-  },
-  {
-   "nl": "<b>20:30</b> EK handbal: Oranje-vrouwen tegen Zweden",
-   "en": "<b>20:30</b> Women's Euro handball: Netherlands v Sweden"
-  },
-  {
-   "nl": "<b>Di 16 dec</b> Overleg in Parijs over luchtverdediging voor Oekraïne",
-   "en": "<b>Tue 16 Dec</b> Paris meeting on air defence for Ukraine"
-  },
-  {
-   "nl": "<b>Do 17 dec</b> ECB-rentebesluit, verhoging naar 2,75 procent verwacht",
-   "en": "<b>Thu 17 Dec</b> ECB rate decision, hike to 2.75 percent expected"
-  }
+  {"nl": "<b>Net binnen</b> VS-Congres voorkomt shutdown met noodbegroting van drie maanden", "en": "<b>Just in</b> US Congress averts shutdown with three-month stopgap funding"},
+  {"nl": "<b>Net binnen</b> Republikeinen winnen laatste Louisiana-runoffs van de midterms", "en": "<b>Just in</b> Republicans win final Louisiana midterm runoffs"},
+  {"nl": "<b>14:30</b> Groningen tegen Feyenoord, 20:00 Ajax tegen Cambuur", "en": "<b>14:30</b> Groningen v Feyenoord, 20:00 Ajax v Cambuur"},
+  {"nl": "<b>14:35</b> Slotdag wereldbeker schaatsen Stavanger: 500 meter, massastart en ploegachtervolging", "en": "<b>14:35</b> Final day of the Stavanger speed skating World Cup: 500m, mass start, team pursuit"},
+  {"nl": "<b>15:00</b> Arsenal tegen Bournemouth, om 20:00 Crystal Palace tegen Manchester United", "en": "<b>15:00</b> Arsenal v Bournemouth, 20:00 Crystal Palace v Manchester United"},
+  {"nl": "<b>20:30</b> EK handbal: Oranje-vrouwen tegen Zweden", "en": "<b>20:30</b> Women's Euro handball: Netherlands v Sweden"},
+  {"nl": "<b>Di 16 dec</b> Overleg in Parijs over luchtverdediging voor Oekraïne", "en": "<b>Tue 16 Dec</b> Paris meeting on air defence for Ukraine"},
+  {"nl": "<b>Do 17 dec</b> ECB-rentebesluit, verhoging naar 2,75 procent verwacht", "en": "<b>Thu 17 Dec</b> ECB rate decision, hike to 2.75 percent expected"}
  ]
 }
