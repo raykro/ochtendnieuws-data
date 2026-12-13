@@ -1,14 +1,34 @@
 {
- "dateIso": "2026-12-12",
- "updated": "17:45",
+ "dateIso": "2026-12-13",
+ "updated": "07:30",
  "items": [
-  {"nl": "<b>Net binnen</b> Explosies bij springstoffabriek Servië: 11 doden, ruim 1600 gewonden", "en": "<b>Just in</b> Blasts at Serbian explosives plant: 11 dead, over 1,600 injured"},
-  {"nl": "<b>Net binnen</b> Belgische premier De Wever biedt opnieuw ontslag aan, geen begrotingsakkoord", "en": "<b>Just in</b> Belgian PM De Wever again offers resignation, no budget deal"},
-  {"nl": "<b>Net binnen</b> Britse premier Burnham meldt 54 contacten met Manchester City als burgemeester", "en": "<b>Just in</b> UK PM Burnham discloses 54 contacts with Manchester City as mayor"},
-  {"nl": "<b>18:30</b> Premier League: Manchester City tegen Chelsea", "en": "<b>18:30</b> Premier League: Manchester City v Chelsea"},
-  {"nl": "<b>18:45</b> Eredivisie: Heerenveen tegen Go Ahead Eagles, om 21:00 PEC Zwolle tegen Excelsior", "en": "<b>18:45</b> Eredivisie: Heerenveen v Go Ahead Eagles, at 21:00 PEC Zwolle v Excelsior"},
-  {"nl": "<b>Zo 12:15</b> PSV tegen Telstar, 14:30 Groningen tegen Feyenoord, 20:00 Ajax tegen Cambuur", "en": "<b>Sun 12:15</b> PSV v Telstar, 14:30 Groningen v Feyenoord, 20:00 Ajax v Cambuur"},
-  {"nl": "<b>Zo 15:00</b> Arsenal tegen Bournemouth, om 20:00 Crystal Palace tegen Manchester United", "en": "<b>Sun 15:00</b> Arsenal v Bournemouth, at 20:00 Crystal Palace v Manchester United"},
-  {"nl": "<b>Zo 20:30</b> EK handbal: Oranje-vrouwen tegen Zweden", "en": "<b>Sun 20:30</b> EURO handball: Dutch women v Sweden"}
+  {
+   "nl": "<b>Vandaag</b> Nieuwe NS-dienstregeling met extra treinen en lijnnummers",
+   "en": "<b>Today</b> New NS rail timetable with extra trains and line numbers"
+  },
+  {
+   "nl": "<b>12:15</b> PSV tegen Telstar, 14:30 Groningen tegen Feyenoord, 20:00 Ajax tegen Cambuur",
+   "en": "<b>12:15</b> PSV v Telstar, 14:30 Groningen v Feyenoord, 20:00 Ajax v Cambuur"
+  },
+  {
+   "nl": "<b>14:35</b> Slotdag wereldbeker schaatsen Stavanger: 500 meter, massastart en ploegachtervolging",
+   "en": "<b>14:35</b> Final day of the Stavanger speed skating World Cup: 500m, mass start, team pursuit"
+  },
+  {
+   "nl": "<b>15:00</b> Arsenal tegen Bournemouth, om 20:00 Crystal Palace tegen Manchester United",
+   "en": "<b>15:00</b> Arsenal v Bournemouth, 20:00 Crystal Palace v Manchester United"
+  },
+  {
+   "nl": "<b>20:30</b> EK handbal: Oranje-vrouwen tegen Zweden",
+   "en": "<b>20:30</b> Women's Euro handball: Netherlands v Sweden"
+  },
+  {
+   "nl": "<b>Di 16 dec</b> Overleg in Parijs over luchtverdediging voor Oekraïne",
+   "en": "<b>Tue 16 Dec</b> Paris meeting on air defence for Ukraine"
+  },
+  {
+   "nl": "<b>Do 17 dec</b> ECB-rentebesluit, verhoging naar 2,75 procent verwacht",
+   "en": "<b>Thu 17 Dec</b> ECB rate decision, hike to 2.75 percent expected"
+  }
  ]
 }

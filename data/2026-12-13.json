@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-13",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Belgische regering-De Wever gevallen, nieuwe verkiezingen liggen voor de hand",
+      "en": "Belgian De Wever government falls, new elections likely"
+     },
+     "s": {
+      "nl": "Koning Filip aanvaardde het ontslag na mislukt begrotingsoverleg over minstens 10 miljard euro aan bezuinigingen. Het kabinet is nu demissionair.",
+      "en": "King Philippe accepted the resignation after budget talks on at least 10 billion euros in cuts failed. The cabinet is now caretaker only."
+     },
+     "i": {
+      "nl": "Onze grootste buur en handelspartner raakt in politieke onzekerheid, ook rond Europese begrotingsregels.",
+      "en": "Our neighbour and major trading partner enters political uncertainty, including over EU budget rules."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643492-belgisch-kabinet-gevallen-over-begroting-waarschijnlijk-nieuwe-verkiezingen"
+    },
+    {
+     "h": {
+      "nl": "Kremlin bevestigt gevechtspauzes rond Nieuwjaar en grootste gevangenenruil van de oorlog",
+      "en": "Kremlin confirms New Year truces and the war's largest prisoner swap"
+     },
+     "s": {
+      "nl": "Rusland en Oekraïne stoppen van 31 december tot 2 januari en van 6 tot 8 januari met vechten. Ook worden 3404 gevangenen geruild. Een kerstbestand is nog niet rond.",
+      "en": "Russia and Ukraine pause fighting from 31 December to 2 January and 6 to 8 January, and swap 3,404 prisoners. A Christmas truce is not yet agreed."
+     },
+     "i": {
+      "nl": "Een eerste stap, maar over het einde van de oorlog en Europese veiligheid is nog niets afgesproken.",
+      "en": "A first step, but nothing is agreed on ending the war or European security."
+     },
+     "src": "Business Standard / Reuters",
+     "url": "https://www.business-standard.com/amp/world-news/putin-agrees-to-new-year-christmas-ceasefire-in-ukraine-says-trump-126121300115_1.html"
+    },
+    {
+     "h": {
+      "nl": "Elf doden en ruim 1700 gewonden door explosies bij Servische springstoffabriek",
+      "en": "Eleven dead, over 1,700 injured in Serbian explosives factory blasts"
+     },
+     "s": {
+      "nl": "De fabriek bij Belgrado werd met de grond gelijk gemaakt, het dorp Baric is geëvacueerd. De oorzaak is onbekend, sabotage wordt niet uitgesloten.",
+      "en": "The plant near Belgrade was levelled and the village of Baric evacuated. The cause is unknown and sabotage is not ruled out."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643483-ravage-in-wijde-omtrek-na-explosie-servische-munitiefabriek-11-doden-en-1700-gewonden"
+    },
+    {
+     "h": {
+      "nl": "Vermoedelijk sabotage op nieuwe spoorlijn van Coevorden naar Bad Bentheim",
+      "en": "Suspected sabotage on new Coevorden to Bad Bentheim rail line"
+     },
+     "s": {
+      "nl": "Op de eerste reisdag reden de treinen flink vertraagd. De Duitse vervoerder ziet harde aanwijzingen voor opzet en heeft aangifte gedaan.",
+      "en": "On the first day of service trains ran badly late. The German operator sees strong signs of deliberate interference and has filed a police report."
+     },
+     "i": {
+      "nl": "Na het waterstoflek in de Rotterdamse haven groeit de zorg over sabotage aan Nederlandse infrastructuur.",
+      "en": "After the Rotterdam port hydrogen leak, concern about sabotage of Dutch infrastructure is growing."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643579-vermoedelijk-sabotage-op-nieuwe-treinverbinding-met-duitsland-flinke-vertraging"
+    },
+    {
+     "h": {
+      "nl": "Puigdemont na negen jaar ballingschap terug in Spanje",
+      "en": "Puigdemont returns to Spain after nine years in exile"
+     },
+     "s": {
+      "nl": "De Catalaanse separatistenleider kan terugkeren dankzij de amnestiewet. Hij wil opnieuw een rol spelen in de Catalaanse politiek.",
+      "en": "The Catalan separatist leader can return thanks to the amnesty law. He wants to play a role in Catalan politics again."
+     },
+     "i": {
+      "nl": "Puigdemont woonde al die jaren in België en was een bekend gezicht in het Europees Parlement.",
+      "en": "Puigdemont lived in Belgium all those years and was a familiar face in the European Parliament."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643478-separatistenleider-puigdemont-na-negen-jaar-ballingschap-terug-in-spanje"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Europese Centrale Bank verhoogt donderdag naar verwachting de rente",
+      "en": "European Central Bank expected to raise rates on Thursday"
+     },
+     "s": {
+      "nl": "Markten rekenen op een stap van 2,5 naar 2,75 procent. De inflatie in de eurozone staat op 3,7 procent, ruim boven het doel.",
+      "en": "Markets expect a move from 2.5 to 2.75 percent. Eurozone inflation is 3.7 percent, well above target."
+     },
+     "i": {
+      "nl": "Hogere rente betekent duurdere hypotheken en zakelijke leningen, maar iets meer spaarrente.",
+      "en": "Higher rates mean pricier mortgages and business loans, but slightly better savings rates."
+     },
+     "src": "ActionForex",
+     "url": "https://www.actionforex.com/contributors/fundamental-analysis/663735-ecb-preview-hiking-home-for-christmas/"
+    },
+    {
+     "h": {
+      "nl": "Nvidia gaat AI-systemen verhuren in plaats van verkopen aan regionale cloudbedrijven",
+      "en": "Nvidia to rent rather than sell AI systems to regional cloud providers"
+     },
+     "s": {
+      "nl": "Nvidia blijft eigenaar van de systemen en controleert waar ze staan, om smokkel naar China te stoppen. Het raakt naar schatting 5 tot 7 miljard dollar omzet per kwartaal.",
+      "en": "Nvidia keeps ownership and verifies locations to stop smuggling to China. Analysts estimate 5 to 7 billion dollars in quarterly revenue is affected."
+     },
+     "i": {
+      "nl": "Europese cloudpartijen die AI-rekenkracht aanbieden, kunnen minder grip krijgen op hun eigen hardware.",
+      "en": "European cloud firms offering AI compute may get less control over their own hardware."
+     },
+     "src": "NPR",
+     "url": "https://www.wunc.org/2026-12-10/jensen-huang-tells-lawmakers-nvidia-will-overhaul-chip-sales-outside-the-u-s"
+    },
+    {
+     "h": {
+      "nl": "Opnieuw tanker geraakt in de Straat van Hormuz",
+      "en": "Another tanker struck in the Strait of Hormuz"
+     },
+     "s": {
+      "nl": "Een olietanker werd bij Oman getroffen door een onbekend projectiel. De bemanning, onder wie negentien Indiërs, is ongedeerd.",
+      "en": "An oil tanker was hit by an unknown projectile off Oman. The crew, including nineteen Indians, is safe."
+     },
+     "i": {
+      "nl": "Onrust bij Hormuz houdt de olieprijs en daarmee de prijs aan de pomp onzeker.",
+      "en": "Unrest at Hormuz keeps oil and Dutch pump prices uncertain."
+     },
+     "src": "Al Arabiya / Reuters",
+     "url": "https://english.alarabiya.net/News/gulf/2026/12/12/tanker-struck-by-unknown-projectile-near-strait-of-hormuz-ukmto-says"
+    },
+    {
+     "h": {
+      "nl": "Rabobank: huizenprijzen stijgen volgend jaar nauwelijks",
+      "en": "Rabobank: house prices will barely rise next year"
+     },
+     "s": {
+      "nl": "De bank verwacht anderhalf procent prijsstijging in 2027 door de opgelopen rente. De verkoop van nieuwbouwwoningen herstelt pas in 2028.",
+      "en": "The bank expects 1.5 percent price growth in 2027 due to higher rates. New-build sales only recover in 2028."
+     },
+     "i": {
+      "nl": "Kopers krijgen iets meer lucht, maar de woningbouw dreigt verder te vertragen.",
+      "en": "Buyers get some breathing room, but housebuilding risks slowing further."
+     },
+     "src": "Rabobank",
+     "url": "https://www.rabobank.nl/kennis/d011562092-kwartaalbericht-woningmarkt-opgelopen-rentes-drukken-vraag-naar-koopwoningen"
+    },
+    {
+     "h": {
+      "nl": "Euro verliest acht weken op rij terrein op de dollar",
+      "en": "Euro falls against the dollar for eight straight weeks"
+     },
+     "s": {
+      "nl": "De euro staat rond 1,08 dollar, het laagste punt sinds maart vorig jaar. Beleggers rekenen op verdere renteverhogingen in de VS.",
+      "en": "The euro is around 1.08 dollars, its lowest since March last year. Investors expect further US rate hikes."
+     },
+     "i": {
+      "nl": "Goed voor exporteurs, maar Amerikaanse software, cloud en vakanties worden duurder.",
+      "en": "Good for exporters, but US software, cloud services and holidays get pricier."
+     },
+     "src": "Reuters",
+     "url": "https://www.devdiscourse.com/article/international/4020281-forex-dollar-heads-for-eighth-weekly-gain-versus-euro-on-rate-outlook"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Anthropic stelt training van zijn volgende topmodel uit tot januari",
+      "en": "Anthropic delays training of its next frontier model to January"
+     },
+     "s": {
+      "nl": "Het bedrijf wil eerst de beveiliging van modelgewichten en de afstemming verbeteren. Het risico op geautomatiseerd AI-onderzoek noemt het nu onzeker.",
+      "en": "The company first wants better model weight security and alignment. It now rates the risk of automated AI research as uncertain."
+     },
+     "i": {
+      "nl": "Een teken dat ook grote leveranciers remmen op veiligheid, relevant bij het kiezen van AI-partners.",
+      "en": "A sign that major vendors also brake for safety, relevant when choosing AI partners."
+     },
+     "src": "Anthropic",
+     "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+     "h": {
+      "nl": "Claude Duet open zonder wachtlijst, maar nog niet in Europa",
+      "en": "Claude Duet opens without waitlist, but not yet in Europe"
+     },
+     "s": {
+      "nl": "De proactieve werkagent die mail en agenda bijhoudt, is beschikbaar in ruim 150 landen voor betalende abonnees. De Europese Economische Ruimte volgt later.",
+      "en": "The proactive work agent that tracks email and calendar is available in over 150 countries for paying subscribers. The European Economic Area follows later."
+     },
+     "i": {
+      "nl": "Nederlandse gebruikers moeten nog wachten, mkb-klanten kunnen zich wel alvast voorbereiden.",
+      "en": "Dutch users still have to wait, but small businesses can prepare already."
+     },
+     "src": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries"
+    },
+    {
+     "h": {
+      "nl": "Google brengt nieuwe Gemini-modellen voor spraak naar tekst",
+      "en": "Google launches new Gemini speech-to-text models"
+     },
+     "s": {
+      "nl": "Gemini Transcribe 1 verwerkt opnames tot acht uur in 93 talen, een live versie is gemaakt voor telefoongesprekken en spraakagents.",
+      "en": "Gemini Transcribe 1 handles recordings up to eight hours in 93 languages, and a live version targets phone calls and voice agents."
+     },
+     "i": {
+      "nl": "Interessant voor klantenservice en notulen bij Nederlandse bedrijven.",
+      "en": "Interesting for customer service and meeting notes at Dutch companies."
+     },
+     "src": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+     "h": {
+      "nl": "Microsoft stuurt derde noodupdate voor Windows 11 in vier dagen",
+      "en": "Microsoft ships third emergency Windows 11 update in four days"
+     },
+     "s": {
+      "nl": "De update herstelt bellen via Bluetooth, dat de decemberupdate had gebroken. Een fout in Taakbeheer blijft voorlopig open.",
+      "en": "The update fixes Bluetooth calling broken by the December update. A Task Manager bug remains for now."
+     },
+     "i": {
+      "nl": "IT-beheerders bij Nederlandse bedrijven doen er goed aan de updates actief te controleren.",
+      "en": "IT admins at Dutch firms should actively check these updates."
+     },
+     "src": "Windows Latest",
+     "url": "https://windowslatest.com/2026/12/12/windows-11-kb5143899-is-the-third-forced-update-in-four-days-after-decembers-patch-tuesday-broke-bluetooth-calls-and-task-manager-and-microsoft-is-still-cleaning-up-the-mess"
+    },
+    {
+     "h": {
+      "nl": "Nvidia: door AI geschreven code slaagt voor tests maar is soms onveilig",
+      "en": "Nvidia: AI-written code passes tests but is sometimes unsafe"
+     },
+     "s": {
+      "nl": "Van bijna 2900 door AI geschreven programmaonderdelen die alle tests doorstonden, bevatte 5,9 procent geheugenfouten.",
+      "en": "Of nearly 2,900 AI-written code components that passed all tests, 5.9 percent had memory-safety flaws."
+     },
+     "i": {
+      "nl": "Wie AI laat programmeren, moet extra controles inbouwen, ook bij kleine bedrijven.",
+      "en": "Anyone using AI to write code needs extra checks, small firms included."
+     },
+     "src": "Help Net Security",
+     "url": "https://helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Manchester City en Chelsea spelen 3-3, City nadert Arsenal tot drie punten",
+      "en": "Manchester City and Chelsea draw 3-3, City closes to three points of Arsenal"
+     },
+     "s": {
+      "nl": "Na twee lange VAR-checks besliste een eigen doelpunt van Colwill het spektakel. City won slechts één van de laatste acht competitieduels.",
+      "en": "After two long VAR checks, a Colwill own goal settled the thriller. City have won just one of their last eight league games."
+     },
+     "i": {
+      "nl": "Arsenal kan vandaag tegen Bournemouth weer uitlopen naar zes punten.",
+      "en": "Arsenal can extend the lead back to six points against Bournemouth today."
+     },
+     "src": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50762482/man-city-chelsea-premier-league"
+    },
+    {
+     "h": {
+      "nl": "Liverpool zonder Van Dijk niet langs Leeds, Newcastle wint ruim",
+      "en": "Liverpool without Van Dijk held by Leeds, Newcastle win big"
+     },
+     "s": {
+      "nl": "Liverpool speelde 0-0 en ontsnapte laat aan een nederlaag. Newcastle stond na negen minuten al met 3-0 voor tegen Ipswich.",
+      "en": "Liverpool drew 0-0 and escaped a late defeat. Newcastle led Ipswich 3-0 after nine minutes."
+     },
+     "i": {
+      "nl": "Virgil van Dijk ontbrak in de basis bij de Reds.",
+      "en": "Virgil van Dijk was missing for the Reds."
+     },
+     "src": "AP",
+     "url": "https://medicinehatnews.com/sports/national-sports/2026/12/12/liverpool-stumbles-again-in-premier-league-as-newcastle-brentford-strike-early-in-wins/"
+    },
+    {
+     "h": {
+      "nl": "Heerenveen wint tiende keer op rij en is voorlopig tweede",
+      "en": "Heerenveen win tenth straight game and move up to second for now"
+     },
+     "s": {
+      "nl": "Heerenveen versloeg Go Ahead Eagles met 3-0 en evenaarde het clubrecord van achttien competitiezeges in een kalenderjaar. FC Utrecht won met 1-0 van Fortuna.",
+      "en": "Heerenveen beat Go Ahead Eagles 3-0, equalling the club record of eighteen league wins in a calendar year. FC Utrecht beat Fortuna 1-0."
+     },
+     "i": {
+      "nl": "PSV, Ajax en Feyenoord spelen vandaag en kunnen de stand weer rechtzetten.",
+      "en": "PSV, Ajax and Feyenoord play today and can restore the order."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/liveblog/2643493-heerenveen-evenaart-clubrecord-zometeen-pec-excelsior"
+    },
+    {
+     "h": {
+      "nl": "Beau Greaves verslaat James Wade op het WK darts, Zonneveld en Nijman door",
+      "en": "Beau Greaves beats James Wade at Worlds, Zonneveld and Nijman advance"
+     },
+     "s": {
+      "nl": "Greaves won met 3-0 en is pas de tweede vrouw met een zege op het WK. Jeffrey de Zwaan en Maik Kuivenhoven zijn uitgeschakeld.",
+      "en": "Greaves won 3-0 and is only the second woman to win a match at the Worlds. Jeffrey de Zwaan and Maik Kuivenhoven are out."
+     },
+     "i": {
+      "nl": "Nijman won het Nederlandse onderonsje van Jamai van den Herik met 3-2.",
+      "en": "Nijman won the all-Dutch clash with Jamai van den Herik 3-2."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/liveblog/2643482-greaves-verrast-wade-zonneveld-probleemloos-naar-tweede-ronde"
+    },
+    {
+     "h": {
+      "nl": "Kjeld Nuis pakt zijn negenennegentigste wereldbekermedaille in Stavanger",
+      "en": "Kjeld Nuis wins his 99th World Cup medal in Stavanger"
+     },
+     "s": {
+      "nl": "Nuis werd derde op de 1000 meter achter de Chinees Ning en Jordan Stolz. Joep Wennemars werd ziek vierde, Bosker zesde op de 5 kilometer.",
+      "en": "Nuis took bronze in the 1000 metres behind China's Ning and Jordan Stolz. An ill Joep Wennemars was fourth, Bosker sixth in the 5000."
+     },
+     "i": {
+      "nl": "Vandaag volgt de slotdag met onder meer de massastart en ploegachtervolging.",
+      "en": "The final day follows today, including the mass start and team pursuit."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643496-nuis-pakt-99ste-wereldbekermedaille-bietensap-nekt-bosker-op-vijf-kilometer"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Nieuwe BioShock en een remake van het origineel verschijnen in 2028",
+      "en": "New BioShock and a remake of the original arrive in 2028"
+     },
+     "s": {
+      "nl": "BioShock Memento Mori speelt zich af in een ijzige wereld. De remake van het eerste deel komt eerder uit, met behoud van de art-decostijl.",
+      "en": "BioShock Memento Mori is set in an icy world. The remake of the first game comes out earlier and keeps its art deco style."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Game Informer",
+     "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/heres-every-announcement-from-the-game-awards-2026-from-bioshock"
+    },
+    {
+     "h": {
+      "nl": "Fortnite krijgt volgend jaar een samenwerking met Final Fantasy VII",
+      "en": "Fortnite gets a Final Fantasy VII collaboration next year"
+     },
+     "s": {
+      "nl": "Verwacht worden skins van Cloud en Sephiroth, het Buster Sword en rijdbare Chocobo's. Final Fantasy VII Revelation zelf verschijnt op 8 april.",
+      "en": "Expect Cloud and Sephiroth skins, the Buster Sword and rideable Chocobos. Final Fantasy VII Revelation itself launches on 8 April."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "GamesRadar",
+     "url": "https://www.gamesradar.com/news/live/game-awards-2026-live-coverage-everything-announced/"
+    },
+    {
+     "h": {
+      "nl": "Tomb Raider-makers werken aan Lord of the Rings-game over Legolas",
+      "en": "Tomb Raider studio making a Lord of the Rings game about Legolas"
+     },
+     "s": {
+      "nl": "Crystal Dynamics toonde een eerste teaser zonder datum. Tomb Raider: Legacy of Atlantis verschijnt op 12 februari.",
+      "en": "Crystal Dynamics showed a first teaser without a date. Tomb Raider: Legacy of Atlantis launches on 12 February."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "GameSpot",
+     "url": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"
+    },
+    {
+     "h": {
+      "nl": "Recordbedrag van 2,7 miljoen euro voor houtsnede De Grote Golf van Hokusai",
+      "en": "Record 2.7 million euros for Hokusai's Great Wave print"
+     },
+     "s": {
+      "nl": "Het Franse veilinghuis had maximaal 600.000 euro verwacht. De koper is onbekend.",
+      "en": "The French auction house expected at most 600,000 euros. The buyer is unknown."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643457-recordbedrag-voor-klassieke-japanse-houtsnede-grote-golf"
+    },
+    {
+     "h": {
+      "nl": "Nieuwe Harry Potter-serie start op eerste kerstdag",
+      "en": "New Harry Potter series premieres on Christmas Day"
+     },
+     "s": {
+      "nl": "De serie van HBO bewerkt per seizoen één boek. Eerste beelden kregen online gemengde reacties.",
+      "en": "The HBO series adapts one book per season. First footage drew mixed reactions online."
+     },
+     "i": {
+      "nl": "In Nederland is de serie te zien via HBO Max.",
+      "en": "In the Netherlands the series streams on HBO Max."
+     },
+     "src": "Metacritic",
+     "url": "https://www.metacritic.com/pictures/december-2026-tv-preview-harry-potter-frisco-king/"
+    }
+   ]
+  }
+ ]
+}
