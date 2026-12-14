@@ -1,34 +1,14 @@
 {
  "dateIso": "2026-12-14",
- "updated": "07:30",
+ "updated": "12:23",
  "items": [
-  {
-   "nl": "<b>Vandaag</b> ECB toont nieuwe eurobiljetten, Halsema houdt de Thorbeckelezing",
-   "en": "<b>Today</b> ECB unveils new euro banknotes, Halsema gives the Thorbecke lecture"
-  },
-  {
-   "nl": "<b>12:00</b> Hockey Pro League: Oranje-vrouwen tegen België, mannen om 14:30",
-   "en": "<b>12:00</b> Hockey Pro League: Dutch women v Belgium, men at 14:30"
-  },
-  {
-   "nl": "<b>Di 15 dec</b> G20 in Miami: Trump en Xi over handelsbestand, EK handbal Oranje tegen Polen om 15:30",
-   "en": "<b>Tue 15 Dec</b> G20 in Miami: Trump and Xi on trade truce, Euro handball Netherlands v Poland at 15:30"
-  },
-  {
-   "nl": "<b>Wo 16 dec</b> Overleg in Parijs over luchtverdediging Oekraïne, handbalsters tegen Duitsland om 18:00",
-   "en": "<b>Wed 16 Dec</b> Paris talks on Ukraine air defence, handball women v Germany at 18:00"
-  },
-  {
-   "nl": "<b>Do 17 dec</b> Rentebesluiten ECB en Bank of England, Lutnick verhoord door Congres",
-   "en": "<b>Thu 17 Dec</b> ECB and Bank of England rate decisions, Lutnick testifies to Congress"
-  },
-  {
-   "nl": "<b>Do 17 dec</b> Stemmen voor Team of the Year in EA FC 27 gaat open",
-   "en": "<b>Thu 17 Dec</b> EA FC 27 Team of the Year voting opens"
-  },
-  {
-   "nl": "<b>Weekend</b> Premier League: Crystal Palace tegen koploper Arsenal",
-   "en": "<b>Weekend</b> Premier League: Crystal Palace v leaders Arsenal"
-  }
+  {"nl": "<b>Net binnen</b> Sif ruim 20 procent hoger, banken stellen aflossingen uit tot medio 2027", "en": "<b>Just in</b> Sif jumps over 20 percent as banks delay repayments to mid-2027"},
+  {"nl": "<b>Net binnen</b> Puma zakt 13 procent door afboeking op Amerikaanse licentiepartner", "en": "<b>Just in</b> Puma drops 13 percent on write-off tied to US licensing partner"},
+  {"nl": "<b>17:30</b> Lagarde onthult ontwerp nieuwe eurobiljetten, vandaag ook Thorbeckelezing Halsema", "en": "<b>17:30</b> Lagarde unveils new euro banknote design, Halsema gives Thorbecke lecture today"},
+  {"nl": "<b>14:30</b> Hockey Pro League: Oranje-mannen tegen België", "en": "<b>14:30</b> Hockey Pro League: Dutch men v Belgium"},
+  {"nl": "<b>Di 15 dec</b> G20 in Miami: Trump en Xi over handelsbestand, EK handbal Oranje tegen Polen om 15:30", "en": "<b>Tue 15 Dec</b> G20 in Miami: Trump and Xi on trade truce, Euro handball Netherlands v Poland at 15:30"},
+  {"nl": "<b>Wo 16 dec</b> Overleg in Parijs over luchtverdediging Oekraïne, handbalsters tegen Duitsland om 18:00", "en": "<b>Wed 16 Dec</b> Paris talks on Ukraine air defence, handball women v Germany at 18:00"},
+  {"nl": "<b>Do 17 dec</b> Rentebesluiten ECB en Bank of England, Lutnick verhoord, stemmen Team of the Year EA FC 27 open", "en": "<b>Thu 17 Dec</b> ECB and Bank of England rate decisions, Lutnick testifies, EA FC 27 Team of the Year voting opens"},
+  {"nl": "<b>Weekend</b> Premier League: Crystal Palace tegen koploper Arsenal", "en": "<b>Weekend</b> Premier League: Crystal Palace v leaders Arsenal"}
  ]
 }
