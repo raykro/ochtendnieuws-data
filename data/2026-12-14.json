@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-14",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Tientallen doden bij aardbeving in het noorden van China",
+      "en": "Dozens killed in earthquake in northern China"
+     },
+     "s": {
+      "nl": "Een beving van 5,8 trof vannacht de stad Baiyin in de provincie Gansu. Staatsmedia melden zeker 39 doden, latere tellingen spreken van 61. Mensen liggen nog onder puin.",
+      "en": "A 5.8 quake struck Baiyin in Gansu province overnight. State media report at least 39 dead, later counts say 61. People are still trapped under rubble."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643745-39-doden-bij-aardbeving-in-noordwesten-van-china"
+    },
+    {
+     "h": {
+      "nl": "Xi in Amerika voor G20-top in Miami, dinsdag overleg met Trump",
+      "en": "Xi in the US for Miami G20, talks with Trump on Tuesday"
+     },
+     "s": {
+      "nl": "Trump zegt het handelsbestand met China te verlengen, dat op 10 januari afloopt. Beijing heeft dat nog niet bevestigd. Poetin sluit online aan.",
+      "en": "Trump says he will extend the trade truce with China, which expires on 10 January. Beijing has not confirmed. Putin will join online."
+     },
+     "i": {
+      "nl": "Premier Jetten is ook in Miami. Exportcontroles op chips raken ASML direct.",
+      "en": "PM Jetten also attends. Chip export controls hit ASML directly."
+     },
+     "src": "Particle",
+     "url": "https://particle.news/story/trump-says-us-will-extend-trade-truce-as-xi-heads-to-miami-g20"
+    },
+    {
+     "h": {
+      "nl": "Trump zet Zelensky onder druk om Poetin in Moskou te ontmoeten",
+      "en": "Trump presses Zelensky to meet Putin in Moscow"
+     },
+     "s": {
+      "nl": "Volgens de Financial Times verliep een telefoongesprek vrijdag gespannen. Woensdag praten Europese landen in Parijs over luchtverdediging voor Oekraïne.",
+      "en": "According to the Financial Times, a call on Friday was tense. On Wednesday European countries meet in Paris on air defence for Ukraine."
+     },
+     "i": {
+      "nl": "Nederland levert mee aan de Europese luchtverdediging voor Oekraïne.",
+      "en": "The Netherlands contributes to European air defence for Ukraine."
+     },
+     "src": "Foreign Exchanges",
+     "url": "https://www.foreignexchanges.news/p/world-roundup-december-12-13-2026"
+    },
+    {
+     "h": {
+      "nl": "Saoedi-Arabië en de Houthi's in Jemen verhevigen hun aanvallen",
+      "en": "Saudi Arabia and Yemen's Houthis step up attacks"
+     },
+     "s": {
+      "nl": "Bij een Saoedische luchtaanval op een gevangenis in Saada vielen volgens Houthi-media zeker 55 doden. De Houthi's vuurden daarna op doelen in Saoedi-Arabië.",
+      "en": "A Saudi strike on a prison in Saada killed at least 55, Houthi media say. The Houthis then fired at targets in Saudi Arabia."
+     },
+     "i": {
+      "nl": "Onrust rond de Rode Zee raakt ook de scheepvaart van en naar Rotterdam.",
+      "en": "Red Sea unrest also affects shipping to and from Rotterdam."
+     },
+     "src": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
+    },
+    {
+     "h": {
+      "nl": "Halsema spreekt vandaag in Den Haag over de vrijheid van meningsuiting",
+      "en": "Halsema speaks in The Hague today on free speech"
+     },
+     "s": {
+      "nl": "De Amsterdamse burgemeester houdt de jaarlijkse Thorbeckelezing. Ook wordt de Thorbeckeprijs voor welsprekendheid uitgereikt aan een politicus.",
+      "en": "Amsterdam's mayor gives the annual Thorbecke lecture. The Thorbecke prize for eloquence also goes to a politician."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643747-wekdienst-14-12-bekendmaking-nieuwe-eurobiljetten-halsema-houdt-thorbeckelezing"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Superweek voor centrale banken: Europa, Japan en Engeland verhogen naar verwachting",
+      "en": "Central bank super week: Europe, Japan and England expected to hike"
+     },
+     "s": {
+      "nl": "Analisten rekenen op een kwart procentpunt erbij bij de ECB, de Bank of Japan en waarschijnlijk de Bank of England. JPMorgan verwacht tot maart nog meer verhogingen.",
+      "en": "Analysts expect a quarter-point hike from the ECB, the Bank of Japan and probably the Bank of England. JPMorgan sees more hikes through March."
+     },
+     "i": {
+      "nl": "Een hogere ECB-rente maakt hypotheken en zakelijke leningen duurder.",
+      "en": "A higher ECB rate makes mortgages and business loans dearer."
+     },
+     "src": "Reuters",
+     "url": "https://www.brecorder.com/news/40453503/asia-stocks-bounce-eyes-on-central-banks-and-nvidia"
+    },
+    {
+     "h": {
+      "nl": "Nvidia bijna de helft minder waard dan in oktober, Congres kijkt naar Lutnick",
+      "en": "Nvidia worth almost half less than in October, Congress eyes Lutnick"
+     },
+     "s": {
+      "nl": "De chipmaker verloor zo'n 2800 miljard dollar aan beurswaarde. Minister Lutnick getuigt donderdag in het Congres. Het familiebedrijf van Lutnick verkocht eerder veel Nvidia-aandelen.",
+      "en": "The chipmaker lost about 2.8 trillion dollars in value. Secretary Lutnick testifies on Thursday. His family firm earlier sold much of its Nvidia stake."
+     },
+     "i": {
+      "nl": "Ook ASML en ASMI bewegen mee met het sentiment rond AI-chips.",
+      "en": "ASML and ASMI move with AI chip sentiment too."
+     },
+     "src": "Moneywise",
+     "url": "https://moneywise.com/news/top-stories/cantor-fitzgerald-nvidia-stake-lutnick-congress-records"
+    },
+    {
+     "h": {
+      "nl": "Iran claimt mijntreffers op vijf tankers bij Hormuz, Amerika ontkent",
+      "en": "Iran claims five tankers hit mines at Hormuz, US denies"
+     },
+     "s": {
+      "nl": "Het Amerikaanse leger zegt dat geen enkel schip is geraakt. Brent-olie staat rond 85 dollar, na een daling van 7,5 procent vorige week.",
+      "en": "US Central Command says no ships were hit. Brent is around 85 dollars after falling 7.5 percent last week."
+     },
+     "i": {
+      "nl": "De olieprijs werkt binnen enkele weken door in de prijs aan de pomp.",
+      "en": "Oil prices feed through to Dutch pump prices within weeks."
+     },
+     "src": "Reuters",
+     "url": "https://ca.investing.com/news/stock-market-news/asia-stocks-bounce-eyes-on-central-banks-and-nvidia-5011310"
+    },
+    {
+     "h": {
+      "nl": "ECB toont vandaag het ontwerp van de nieuwe eurobiljetten",
+      "en": "ECB unveils design of new euro banknotes today"
+     },
+     "s": {
+      "nl": "De biljetten zijn gekozen uit voorstellen van tien ontwerpers, na inbreng van het publiek. Een van die ontwerpers is Nederlands.",
+      "en": "The notes were picked from ten designers' proposals after public input. One of the designers is Dutch."
+     },
+     "i": {
+      "nl": "Een Nederlandse ontwerper staat bij de laatste tien.",
+      "en": "A Dutch designer is among the final ten."
+     },
+     "src": "ECB",
+     "url": "https://ecb.europa.eu/euro/banknotes/future_banknotes/redesign/html/index.en.html"
+    },
+    {
+     "h": {
+      "nl": "Aziatische beurzen herstellen, Wall Street wacht op Micron en Oracle",
+      "en": "Asian markets rebound, Wall Street awaits Micron and Oracle"
+     },
+     "s": {
+      "nl": "De Nikkei steeg 2 procent na een herstel op Wall Street. Deze week volgen cijfers van Micron en Oracle, die laten zien of de AI-uitgaven doorzetten.",
+      "en": "The Nikkei rose 2 percent after a Wall Street rebound. Micron and Oracle report this week, a test of AI spending."
+     },
+     "i": {
+      "nl": "De euro blijft zwak, rond 1,08 dollar. Dat maakt Amerikaanse software en hardware duurder.",
+      "en": "The euro stays weak near 1.08 dollars, making US software and hardware dearer."
+     },
+     "src": "TradingKey",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262346788-week-ahead-us-nov-ppi-micron-oracle-earnings-triple-witching-tradingkey"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Copilot Studio-agents verliezen op 23 december hun blokkeerregels",
+      "en": "Copilot Studio agents lose blocking rules on 23 December"
+     },
+     "s": {
+      "nl": "Microsoft stopt met de oude onboarding voor realtime bescherming. Wie geen nieuwe regels instelt, houdt agents die alleen nog loggen en niets meer tegenhouden.",
+      "en": "Microsoft retires the old onboarding for real-time protection. Without new rules, agents only log and block nothing."
+     },
+     "i": {
+      "nl": "Actiepunt voor MKB-klanten met Copilot-agents: regel dit voor de kerst.",
+      "en": "Action item for SMB clients with Copilot agents: fix this before Christmas."
+     },
+     "src": "Computerworld",
+     "url": "https://computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html"
+    },
+    {
+     "h": {
+      "nl": "Copilot-gebruikers moeten voor 31 december inloggen om chats te bewaren",
+      "en": "Copilot users must sign in by 31 December to keep chats"
+     },
+     "s": {
+      "nl": "Microsoft voegt de consumentenversie samen met Microsoft 365 Copilot. Wie met een persoonlijk account niet op tijd inlogt, kan oude gesprekken kwijtraken.",
+      "en": "Microsoft is merging consumer Copilot with Microsoft 365 Copilot. Personal-account users who miss the deadline may lose old chats."
+     },
+     "i": {
+      "nl": "Werk- en schoolaccounts merken vooral een nieuw uiterlijk.",
+      "en": "Work and school accounts mainly see a new look."
+     },
+     "src": "Wisevoter",
+     "url": "https://wisevoter.com/world/2026/12/12/microsoft-copilot-sign-in-deadline-2026"
+    },
+    {
+     "h": {
+      "nl": "AI-aanvallen raken werkloosheidssystemen in zeventien Amerikaanse staten",
+      "en": "AI attacks hit unemployment systems in 17 US states"
+     },
+     "s": {
+      "nl": "Zeven staten haalden hun portaal offline. Trump gaf federale diensten opdracht actief te zoeken naar zwakke plekken in hun systemen.",
+      "en": "Seven states took portals offline. Trump ordered federal agencies to hunt for weaknesses in their systems."
+     },
+     "i": {
+      "nl": "Overheden zoals het UWV zijn een voor de hand liggend doelwit voor zulke aanvallen.",
+      "en": "Agencies such as the Dutch UWV are obvious targets for such attacks."
+     },
+     "src": "AP via SecurityWeek",
+     "url": "https://securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says"
+    },
+    {
+     "h": {
+      "nl": "Cryptografen vragen Anthropic en OpenAI hun beperkingen te versoepelen",
+      "en": "Cryptographers ask Anthropic and OpenAI to ease restrictions"
+     },
+     "s": {
+      "nl": "Ruim honderd onderzoekers noemen het verbod op AI-hulp bij onderzoek naar het kraken van versleuteling schadelijk voor openbaar onderzoek. Ze willen gecontroleerde toegang.",
+      "en": "Over a hundred researchers say the ban on AI help for cryptanalysis harms public research. They want controlled access."
+     },
+     "i": {
+      "nl": "Ook Nederlandse groepen, zoals het CWI in Amsterdam, doen veel cryptografie-onderzoek.",
+      "en": "Dutch groups such as CWI in Amsterdam do much cryptography research."
+     },
+     "src": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/anthropic-claude-cryptography-restrictions"
+    },
+    {
+     "h": {
+      "nl": "Australische premier: AI-bedrijven moeten cyberaanvallen helpen stoppen",
+      "en": "Australian PM: AI firms must help stop cyberattacks"
+     },
+     "s": {
+      "nl": "Albanese noemt AI een grote factor achter de golf aan cyberaanvallen. Bedrijven moeten deel van de oplossing zijn, niet een versneller.",
+      "en": "Albanese calls AI a major factor behind the surge in cyberattacks. Firms must be part of the solution, not an accelerant."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Unite.AI",
+     "url": "https://www.unite.ai/albanese-calls-ai-a-major-factor-in-global-cyberattack-surge/"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Crystal Palace wint van Manchester United, dat onderaan blijft staan",
+      "en": "Crystal Palace beat Manchester United, who stay bottom"
+     },
+     "s": {
+      "nl": "Mateta scoorde twee keer, Mbeumo deed nog iets terug: 2-1. Beide clubs staan met evenveel punten onderaan, alleen het doelsaldo scheidt ze.",
+      "en": "Mateta scored twice, Mbeumo pulled one back: 2-1. Both clubs are level on points at the bottom, split only by goal difference."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/football/crystal-palace-vs-manchester-united/report/559587"
+    },
+    {
+     "h": {
+      "nl": "Arsenal zes punten voor, Brighton klimt naar de derde plaats",
+      "en": "Arsenal six points clear, Brighton climb to third"
+     },
+     "s": {
+      "nl": "Na de 4-1 tegen Bournemouth loopt Arsenal uit. Brighton won met 2-1 van Everton, Aston Villa won met 6-0 bij Coventry.",
+      "en": "After a 4-1 win over Bournemouth Arsenal pull away. Brighton beat Everton 2-1, Aston Villa won 6-0 at Coventry."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "The42",
+     "url": "https://www.the42.ie/brighton-everton-premier-league-wrap-7257251-Dec2026/"
+    },
+    {
+     "h": {
+      "nl": "Ajax wint moeizaam van Cambuur, PSV blijft koploper",
+      "en": "Ajax edge Cambuur, PSV stay top"
+     },
+     "s": {
+      "nl": "Invaller Edvardsen besliste het met 2-1. PSV won met 4-1 van Telstar, AZ verloor thuis van NEC. Bosz bevestigt gesprekken met Kevin De Bruyne.",
+      "en": "Substitute Edvardsen sealed a 2-1 win. PSV beat Telstar 4-1, AZ lost at home to NEC. Bosz confirms talks with Kevin De Bruyne."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Voetbal International",
+     "url": "https://www.vi.nl/video/samenvatting-ajax-ploetert-maar-pakt-nipte-zege-tegen-cambuur"
+    },
+    {
+     "h": {
+      "nl": "Handbalsters verslaan Zweden en houden zicht op halve finale EK",
+      "en": "Dutch handball women beat Sweden, semi-final still in sight"
+     },
+     "s": {
+      "nl": "Oranje won met 30-24. Dinsdag volgt Polen en woensdag Duitsland.",
+      "en": "The Netherlands won 30-24. Poland follow on Tuesday and Germany on Wednesday."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643730-handbalsters-verslaan-zweden-op-ek-en-blijven-in-race-om-plek-bij-laatste-vier"
+    },
+    {
+     "h": {
+      "nl": "Gian van Veen soepel door op het WK darts, Vicky Pruim uitgeschakeld",
+      "en": "Gian van Veen cruises through at the darts worlds, Vicky Pruim out"
+     },
+     "s": {
+      "nl": "Van Veen won met 3-0 van Krueger. Cor Dekker stunte tegen Chris Dobey, Pruim verloor kansloos van Wenig.",
+      "en": "Van Veen beat Krueger 3-0. Cor Dekker upset Chris Dobey, Pruim lost heavily to Wenig."
+     },
+     "i": {
+      "nl": "Van Gerwen, Noppert en Van Barneveld moeten later nog beginnen.",
+      "en": "Van Gerwen, Noppert and Van Barneveld start later."
+     },
+     "src": "Dartsnieuws",
+     "url": "https://dartsnieuws.com/pdc/wk-darts-2027-loting-speelschema-deelnemersveld-geschiedenis-format-en-voorspellingen"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Zero A.D. verslaat The Hunger Games in de Amerikaanse bioscoop",
+      "en": "Zero A.D. edges out The Hunger Games at US box office"
+     },
+     "s": {
+      "nl": "De film over de geboorte van Christus opende met 14 miljoen dollar. The Hunger Games staat in week vier op bijna 290 miljoen.",
+      "en": "The nativity film opened with 14 million dollars. The Hunger Games is near 290 million in week four."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Boxoffice Pro",
+     "url": "https://www.boxofficepro.com/weekend-box-office-zero-a-d-the-birth-of-christ-edges-out-hunger-games-for-top-spot/"
+    },
+    {
+     "h": {
+      "nl": "EA FC 27 start feestevenement, stemmen voor Team of the Year vanaf donderdag",
+      "en": "EA FC 27 starts festive event, Team of the Year voting from Thursday"
+     },
+     "s": {
+      "nl": "In Festive Showdowns worden kaarten beter als hun club wint tussen 17 en 22 december. Er komt ook een dagelijks knock-outtoernooi.",
+      "en": "In Festive Showdowns cards upgrade when their club wins between 17 and 22 December. A daily knockout tournament is added."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "EA",
+     "url": "https://www.ea.com/ja/games/ea-sports-fc/fc-27/news/fc-27-festive-showdowns-series"
+    },
+    {
+     "h": {
+      "nl": "Datalek bij EVE Online, gebruikersnamen van spelers op straat",
+      "en": "EVE Online data breach exposes player usernames"
+     },
+     "s": {
+      "nl": "Een buitenstaander had toegang tot een interne inlogdienst. Wachtwoorden en betaalgegevens zijn niet geraakt, bij oudere accounts wel namen en geboortedata.",
+      "en": "An outsider accessed an internal login service. Passwords and payment data were safe, but older accounts lost names and birth dates."
+     },
+     "i": {
+      "nl": "Ook Nederlandse spelers moeten alert zijn op phishing.",
+      "en": "Dutch players should watch for phishing too."
+     },
+     "src": "Massively OP",
+     "url": "https://massivelyop.com/2026/12/11/eve-online-and-eve-vanguard-alerts-players-to-a-security-breach-that-exposed-character-and-account-details/"
+    },
+    {
+     "h": {
+      "nl": "Resident Evil Requiem krijgt in maart een uitbreiding met Chris Redfield",
+      "en": "Resident Evil Requiem gets Chris Redfield expansion in March"
+     },
+     "s": {
+      "nl": "Echoes of Spencer verschijnt op 19 maart voor pc, PlayStation, Xbox en Switch 2, samen met een jubileumeditie.",
+      "en": "Echoes of Spencer launches 19 March on PC, PlayStation, Xbox and Switch 2, alongside an anniversary edition."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/resident-evil-requiem-dlc-echoes-of-spencer-announced"
+    },
+    {
+     "h": {
+      "nl": "Netflix-week: animatiefilm Ray Gunn met Sam Rockwell en Scarlett Johansson",
+      "en": "Netflix week: animated film Ray Gunn with Sam Rockwell and Scarlett Johansson"
+     },
+     "s": {
+      "nl": "Vrijdag verschijnt de film over een detective in een retrofuturistische stad. Donderdag start ook de serie Unaccustomed Earth met Freida Pinto.",
+      "en": "The film about a detective in a retro-futuristic city lands Friday. Thursday brings the series Unaccustomed Earth with Freida Pinto."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "TVLine",
+     "url": "https://www.tvline.com/2344188/what-to-watch-week-of-december-13-2026-tv-shows-movies-streaming/"
+    }
+   ]
+  }
+ ]
+}

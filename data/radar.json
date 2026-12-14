@@ -1,13 +1,34 @@
 {
- "dateIso": "2026-12-13",
- "updated": "17:44",
+ "dateIso": "2026-12-14",
+ "updated": "07:30",
  "items": [
-  {"nl": "<b>Net binnen</b> Groningen verslaat Feyenoord in spektakelstuk met 6-5", "en": "<b>Just in</b> Groningen beat Feyenoord 6-5 in a thriller"},
-  {"nl": "<b>Net binnen</b> Arsenal wint met 4-1 van Bournemouth, Ødegaard scoort twee keer", "en": "<b>Just in</b> Arsenal beat Bournemouth 4-1, Ødegaard scores twice"},
-  {"nl": "<b>Net binnen</b> Groenewoud wint massastart in Stavanger, Conijn pakt brons", "en": "<b>Just in</b> Groenewoud wins Stavanger mass start, Conijn takes bronze"},
-  {"nl": "<b>20:00</b> Crystal Palace tegen Manchester United, en Ajax tegen Cambuur", "en": "<b>20:00</b> Crystal Palace v Manchester United, and Ajax v Cambuur"},
-  {"nl": "<b>20:30</b> EK handbal: Oranje-vrouwen tegen Zweden", "en": "<b>20:30</b> Women's Euro handball: Netherlands v Sweden"},
-  {"nl": "<b>Di 16 dec</b> Overleg in Parijs over luchtverdediging voor Oekraïne", "en": "<b>Tue 16 Dec</b> Paris meeting on air defence for Ukraine"},
-  {"nl": "<b>Do 17 dec</b> ECB-rentebesluit, verhoging naar 2,75 procent verwacht", "en": "<b>Thu 17 Dec</b> ECB rate decision, hike to 2.75 percent expected"}
+  {
+   "nl": "<b>Vandaag</b> ECB toont nieuwe eurobiljetten, Halsema houdt de Thorbeckelezing",
+   "en": "<b>Today</b> ECB unveils new euro banknotes, Halsema gives the Thorbecke lecture"
+  },
+  {
+   "nl": "<b>12:00</b> Hockey Pro League: Oranje-vrouwen tegen België, mannen om 14:30",
+   "en": "<b>12:00</b> Hockey Pro League: Dutch women v Belgium, men at 14:30"
+  },
+  {
+   "nl": "<b>Di 15 dec</b> G20 in Miami: Trump en Xi over handelsbestand, EK handbal Oranje tegen Polen om 15:30",
+   "en": "<b>Tue 15 Dec</b> G20 in Miami: Trump and Xi on trade truce, Euro handball Netherlands v Poland at 15:30"
+  },
+  {
+   "nl": "<b>Wo 16 dec</b> Overleg in Parijs over luchtverdediging Oekraïne, handbalsters tegen Duitsland om 18:00",
+   "en": "<b>Wed 16 Dec</b> Paris talks on Ukraine air defence, handball women v Germany at 18:00"
+  },
+  {
+   "nl": "<b>Do 17 dec</b> Rentebesluiten ECB en Bank of England, Lutnick verhoord door Congres",
+   "en": "<b>Thu 17 Dec</b> ECB and Bank of England rate decisions, Lutnick testifies to Congress"
+  },
+  {
+   "nl": "<b>Do 17 dec</b> Stemmen voor Team of the Year in EA FC 27 gaat open",
+   "en": "<b>Thu 17 Dec</b> EA FC 27 Team of the Year voting opens"
+  },
+  {
+   "nl": "<b>Weekend</b> Premier League: Crystal Palace tegen koploper Arsenal",
+   "en": "<b>Weekend</b> Premier League: Crystal Palace v leaders Arsenal"
+  }
  ]
 }
