@@ -1,14 +1,26 @@
 {
  "dateIso": "2026-12-15",
- "updated": "07:30",
+ "updated": "12:18",
  "items": [
+  {
+   "nl": "<b>Net binnen</b> Nvidia stopt leveringen van toegestane AI-chips aan Chinese bedrijven",
+   "en": "<b>Just in</b> Nvidia halts deliveries of export-approved AI chips to Chinese firms"
+  },
+  {
+   "nl": "<b>Net binnen</b> G20: Merz spreekt Lavrov hard aan over oorlog in Oekraïne",
+   "en": "<b>Just in</b> G20: Merz confronts Lavrov over the war in Ukraine"
+  },
+  {
+   "nl": "<b>Net binnen</b> ESA-ministers in Rome beslissen over eigen Europese ruimtevaart",
+   "en": "<b>Just in</b> ESA ministers in Rome decide on Europe's own access to space"
+  },
   {
    "nl": "<b>15:30</b> EK handbal: Oranje tegen Polen in de hoofdronde",
    "en": "<b>15:30</b> Euro handball: Netherlands v Poland, main round"
   },
   {
-   "nl": "<b>Vandaag</b> Slotdag G20 in Miami, vanavond diner Trump en Xi over verlenging handelsbestand",
-   "en": "<b>Today</b> Final day of G20 in Miami, Trump and Xi dinner on extending trade truce tonight"
+   "nl": "<b>Vandaag</b> Eerste Kamer stemt over Belastingplan, vanavond diner Trump en Xi na G20",
+   "en": "<b>Today</b> Senate votes on Dutch tax plan, Trump and Xi dine after G20 tonight"
   },
   {
    "nl": "<b>Wo 16 dec</b> Handbalsters tegen Duitsland om 18:00, Avengers: Doomsday deze week in de bioscoop",
@@ -21,10 +33,6 @@
   {
    "nl": "<b>Vr 18 dec</b> Ray Gunn op Netflix, Amerikaanse première Avengers: Doomsday en Dune: Part Three",
    "en": "<b>Fri 18 Dec</b> Ray Gunn on Netflix, US openings of Avengers: Doomsday and Dune: Part Three"
-  },
-  {
-   "nl": "<b>Weekend</b> Premier League: Crystal Palace tegen koploper Arsenal",
-   "en": "<b>Weekend</b> Premier League: Crystal Palace v leaders Arsenal"
   }
  ]
 }
