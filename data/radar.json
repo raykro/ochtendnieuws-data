@@ -1,38 +1,13 @@
 {
  "dateIso": "2026-12-15",
- "updated": "12:18",
+ "updated": "17:45",
  "items": [
-  {
-   "nl": "<b>Net binnen</b> Nvidia stopt leveringen van toegestane AI-chips aan Chinese bedrijven",
-   "en": "<b>Just in</b> Nvidia halts deliveries of export-approved AI chips to Chinese firms"
-  },
-  {
-   "nl": "<b>Net binnen</b> G20: Merz spreekt Lavrov hard aan over oorlog in Oekraïne",
-   "en": "<b>Just in</b> G20: Merz confronts Lavrov over the war in Ukraine"
-  },
-  {
-   "nl": "<b>Net binnen</b> ESA-ministers in Rome beslissen over eigen Europese ruimtevaart",
-   "en": "<b>Just in</b> ESA ministers in Rome decide on Europe's own access to space"
-  },
-  {
-   "nl": "<b>15:30</b> EK handbal: Oranje tegen Polen in de hoofdronde",
-   "en": "<b>15:30</b> Euro handball: Netherlands v Poland, main round"
-  },
-  {
-   "nl": "<b>Vandaag</b> Eerste Kamer stemt over Belastingplan, vanavond diner Trump en Xi na G20",
-   "en": "<b>Today</b> Senate votes on Dutch tax plan, Trump and Xi dine after G20 tonight"
-  },
-  {
-   "nl": "<b>Wo 16 dec</b> Handbalsters tegen Duitsland om 18:00, Avengers: Doomsday deze week in de bioscoop",
-   "en": "<b>Wed 16 Dec</b> Handball women v Germany at 18:00, Avengers: Doomsday in cinemas this week"
-  },
-  {
-   "nl": "<b>Do 17 dec</b> Rentebesluiten ECB en Bank of England, Lutnick verhoord, Fortnite Winterfest verwacht",
-   "en": "<b>Thu 17 Dec</b> ECB and Bank of England rate decisions, Lutnick testifies, Fortnite Winterfest expected"
-  },
-  {
-   "nl": "<b>Vr 18 dec</b> Ray Gunn op Netflix, Amerikaanse première Avengers: Doomsday en Dune: Part Three",
-   "en": "<b>Fri 18 Dec</b> Ray Gunn on Netflix, US openings of Avengers: Doomsday and Dune: Part Three"
-  }
+  {"nl": "<b>Net binnen</b> Eerste Kamer stemt in met Belastingplan 2027, ook VVD stemt voor", "en": "<b>Just in</b> Dutch Senate passes 2027 tax plan, VVD also votes in favour"},
+  {"nl": "<b>Net binnen</b> Hackers treffen Woolworths, Australische schappen blijven deels leeg", "en": "<b>Just in</b> Hackers hit Woolworths, leaving some Australian shelves empty"},
+  {"nl": "<b>Net binnen</b> Aardbeving in China: minstens 62 doden, kou hindert reddingswerk", "en": "<b>Just in</b> China earthquake kills at least 62, cold hampers rescue work"},
+  {"nl": "<b>Vanavond</b> Trump en Xi dineren na slot G20, handelsbestand loopt 10 januari af", "en": "<b>Tonight</b> Trump and Xi dine as G20 ends, trade truce expires 10 January"},
+  {"nl": "<b>Wo 16 dec</b> League Cup-kwartfinale Liverpool tegen Bournemouth op Anfield, Avengers: Doomsday deze week in de bioscoop", "en": "<b>Wed 16 Dec</b> League Cup quarter-final Liverpool v Bournemouth at Anfield, Avengers: Doomsday in cinemas this week"},
+  {"nl": "<b>Do 17 dec</b> Rentebesluiten ECB en Bank of England, Fleetwood tegen Everton in de League Cup", "en": "<b>Thu 17 Dec</b> ECB and Bank of England rate decisions, Fleetwood v Everton in the League Cup"},
+  {"nl": "<b>Vr 18 dec</b> Ray Gunn op Netflix, Amerikaanse première Avengers: Doomsday en Dune: Part Three", "en": "<b>Fri 18 Dec</b> Ray Gunn on Netflix, US openings of Avengers: Doomsday and Dune: Part Three"}
  ]
 }
