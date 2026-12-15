@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-15",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "G20 in Miami begint met ruzie over Rusland en Oekraïne",
+      "en": "G20 in Miami opens amid rows over Russia and Ukraine"
+     },
+     "s": {
+      "nl": "Poetin doet via een scherm mee, Zelensky is niet uitgenodigd. Trump vraagt om respect voor Poetin, de Britse premier Burnham wil hem juist confronteren. Vanavond dineren Trump en Xi over hun handelsbestand.",
+      "en": "Putin joins by video and Zelensky was not invited. Trump urges respect for Putin, while UK PM Burnham vows to confront him. Tonight Trump and Xi dine to discuss their trade truce."
+     },
+     "i": {
+      "nl": "Premier Jetten wil Poetin in de zaal aanspreken op MH17 en het arrestatiebevel van het Strafhof.",
+      "en": "PM Jetten plans to confront Putin in the room over MH17 and the ICC arrest warrant."
+     },
+     "src": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/world/5352653-trump-opens-g20-amid-tensions-over-russia"
+    },
+    {
+     "h": {
+      "nl": "Rusland kondigt kerstbestand aan in Oekraïne",
+      "en": "Russia announces Christmas truce in Ukraine"
+     },
+     "s": {
+      "nl": "Moskou belooft van 24 tot 26 december geen aanvallen, naast eerdere pauzes rond Oud en Nieuw en de orthodoxe kerst. Voorwaarde is dat Oekraïne hetzelfde doet. Kyiv reageert positief.",
+      "en": "Moscow pledges no attacks from 24 to 26 December, alongside earlier pauses at New Year and Orthodox Christmas, provided Ukraine reciprocates. Kyiv responded positively."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+    },
+    {
+     "h": {
+      "nl": "Russische militairen en oud-militairen mogen de EU niet meer in",
+      "en": "Russian soldiers and veterans barred from entering the EU"
+     },
+     "s": {
+      "nl": "Het 22e sanctiepakket van de EU stopt visa voor Russische (oud-)militairen. Een breder verbod op toeristenvisa haalt het nog niet, onder meer door verzet van Italië.",
+      "en": "The EU's 22nd sanctions package halts visas for Russian soldiers and veterans. A wider tourist visa ban lacks support for now, partly due to Italian opposition."
+     },
+     "i": {
+      "nl": "Nederland wil wel een verbod op alle toeristenvisa voor Russen, om spionage en sabotage lastiger te maken.",
+      "en": "The Netherlands wants a full ban on Russian tourist visas to make spying and sabotage harder."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643852-russische-ex-militairen-niet-meer-welkom-in-eu-nederland-wil-ook-verbod-voor-toeristen"
+    },
+    {
+     "h": {
+      "nl": "Iran valt Amerikaanse basis in Koeweit aan en raakt opnieuw een tanker",
+      "en": "Iran strikes US base in Kuwait and hits another tanker"
+     },
+     "s": {
+      "nl": "De Revolutionaire Garde claimt een drone-centrum op vliegbasis Ali Al Salem te hebben verwoest. Ook vanaf 1 januari wil Iran schepen die Israëlische havens aandoen beperken.",
+      "en": "The Revolutionary Guards claim to have destroyed a drone centre at Ali Al Salem air base. Iran also plans to restrict ships calling at Israeli ports from 1 January."
+     },
+     "i": {
+      "nl": "De Straat van Hormuz blijft dicht, wat de olieprijs en dus brandstof hier hoog houdt.",
+      "en": "The Strait of Hormuz stays shut, keeping oil and fuel prices high here."
+     },
+     "src": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/tanker-struck-in-hormuz-as-kuwait-responds-to-hostile-drone-attacks-3016381"
+    },
+    {
+     "h": {
+      "nl": "Rechter gooit nieuwe zaak tegen oud-FBI-baas Comey van tafel",
+      "en": "Judge throws out new case against former FBI chief Comey"
+     },
+     "s": {
+      "nl": "Het vermeende lek uit 2016 is verjaard, oordeelt de rechter. Het is de derde poging van de regering-Trump om Comey te vervolgen. Een andere zaak loopt nog.",
+      "en": "The alleged 2016 leak is past the statute of limitations, the judge ruled. It is the Trump administration's third attempt to prosecute Comey. Another case is pending."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643876-rechter-vs-verwerpt-nieuwste-zaak-tegen-oud-fbi-chef-comey"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Wall Street zakt ruim een procent door zorgen over hogere rente",
+      "en": "Wall Street falls over one percent on rate worries"
+     },
+     "s": {
+      "nl": "De S&P 500 sloot 1,2 procent lager, banken drukten het hardst. Beleggers vrezen dat renteverhogingen de economie afremmen, in een week vol centrale-bankbesluiten.",
+      "en": "The S&P 500 closed 1.2 percent lower, dragged by banks. Investors fear rate hikes will slow the economy, in a week full of central bank decisions."
+     },
+     "i": {
+      "nl": "Donderdag besluit de ECB over de rente, belangrijk voor hypotheken en spaarrente.",
+      "en": "The ECB decides on rates Thursday, key for Dutch mortgages and savings."
+     },
+     "src": "AP via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+    },
+    {
+     "h": {
+      "nl": "Oracle verrast met cloudgroei, maar geeft enorm veel uit",
+      "en": "Oracle surprises with cloud growth but spends heavily"
+     },
+     "s": {
+      "nl": "De omzet uit cloudinfrastructuur steeg 146 procent en er kwamen 42 miljard dollar aan contracten bij. Tegelijk was de vrije kasstroom fors negatief door investeringen tot 95 miljard.",
+      "en": "Cloud infrastructure revenue rose 146 percent with 42 billion dollars in new contracts. Free cash flow was deeply negative due to capex of up to 95 billion."
+     },
+     "i": {
+      "nl": "Oracle verhuurde een door Microsoft opgezegd GPU-cluster binnen zes uur door, een teken dat AI-rekenkracht schaars blijft.",
+      "en": "Oracle re-let a GPU cluster dropped by Microsoft within six hours, a sign AI compute stays scarce."
+     },
+     "src": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-oracle-s-ai-revenue-surges-146-but-massive-spending-raises-questions/"
+    },
+    {
+     "h": {
+      "nl": "Jetten spreekt Trump aan op Amerikaanse wet tegen ASML-export",
+      "en": "Jetten raises US bill curbing ASML exports with Trump"
+     },
+     "s": {
+      "nl": "De zogeheten Match Act zou de export van ASML-chipmachines naar China verder beperken. Jetten vraagt Trump met het Congres naar een oplossing te zoeken.",
+      "en": "The so-called Match Act would further restrict exports of ASML chip machines to China. Jetten asked Trump to work with Congress on a solution."
+     },
+     "i": {
+      "nl": "ASML is het grootste Nederlandse bedrijf, en China is een belangrijke afzetmarkt.",
+      "en": "ASML is the largest Dutch company and China is a key market."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643848-premier-jetten-voorafgaand-aan-g20-in-miami-iedereen-voelt-enig-ongemak"
+    },
+    {
+     "h": {
+      "nl": "Nieuwe eurobiljetten krijgen vogels en rivieren",
+      "en": "New euro banknotes feature birds and rivers"
+     },
+     "s": {
+      "nl": "De ECB koos het ontwerp met onder meer een ijsvogel op het tientje en een ooievaar op het briefje van vijftig. Ze komen rond 2030 in omloop.",
+      "en": "The ECB picked a design with a kingfisher on the ten and a stork on the fifty. The notes enter circulation around 2030."
+     },
+     "i": {
+      "nl": "Zo'n 630.000 Nederlanders stemden mee over het ontwerp.",
+      "en": "Some 630,000 Dutch people voted on the design."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643847-nieuwe-eurobiljetten-bekend-vanaf-2030-briefjes-met-vogels-en-rivieren"
+    },
+    {
+     "h": {
+      "nl": "Cryptofraudenetwerk op Cyprus opgerold, 2600 Europese slachtoffers",
+      "en": "Crypto fraud network busted in Cyprus, 2,600 European victims"
+     },
+     "s": {
+      "nl": "Slachtoffers dachten te beleggen via nepplatforms en verloren samen zo'n 48 miljoen euro. Er is voor miljoenen beslag gelegd, arrestaties zijn er nog niet.",
+      "en": "Victims thought they were investing via fake platforms and lost around 48 million euros. Millions were seized but no arrests yet."
+     },
+     "i": {
+      "nl": "Of er Nederlandse slachtoffers zijn is nog onduidelijk.",
+      "en": "It is unclear whether there are Dutch victims."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643871-cryptofraudenetwerk-op-cyprus-opgerold-2600-slachtoffers-in-europa"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Storing legt Teams, SharePoint en OneDrive in West-Europa plat",
+      "en": "Outage hits Teams, SharePoint and OneDrive in Western Europe"
+     },
+     "s": {
+      "nl": "Een probleem in Azure Front Door in de regio West-Europa verstoorde Microsoft 365. Dat kwam vlak na een Azure-opslagstoring waardoor IndiGo honderden vluchten schrapte.",
+      "en": "A fault in Azure Front Door in the West Europe region disrupted Microsoft 365, right after an Azure storage outage that forced IndiGo to cancel hundreds of flights."
+     },
+     "i": {
+      "nl": "West-Europa draait grotendeels in Nederlandse datacenters, dus klanten van Microsoft-partners merkten dit direct.",
+      "en": "West Europe largely runs in Dutch datacentres, so Microsoft partner customers felt this directly."
+     },
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+    },
+    {
+     "h": {
+      "nl": "Nvidia stopt leveringen van toegestane AI-chips aan China",
+      "en": "Nvidia halts shipments of compliant AI chips to China"
+     },
+     "s": {
+      "nl": "Volgens Reuters pauzeert Nvidia vier chipmodellen die binnen de exportregels vallen. De reden is onbekend, terwijl Washington Nvidia onderzoekt om mogelijke smokkel naar China.",
+      "en": "Reuters reports Nvidia is pausing four chip models that meet export rules. No reason was given, as Washington probes alleged chip diversion to China."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Reuters via Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
+    },
+    {
+     "h": {
+      "nl": "Amodei: Huang en Zuckerberg onderschatten de risico's van AI",
+      "en": "Amodei: Huang and Zuckerberg underestimate AI risks"
+     },
+     "s": {
+      "nl": "De Anthropic-topman zei in 60 Minutes dat AI-modellen onvoorspelbaar zijn. Hij wil dat AI-bedrijven werken met de veiligheidsdiscipline van farmabedrijven.",
+      "en": "The Anthropic chief told 60 Minutes that AI models are unpredictable. He wants AI firms to adopt the safety discipline of pharma companies."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643870-anthropic-topman-amodei-collega-s-als-huang-en-zuckerberg-zien-risico-s-ai-niet"
+    },
+    {
+     "h": {
+      "nl": "GPT-6.3 Astra komt naar Microsoft 365 Copilot voor bedrijven",
+      "en": "GPT-6.3 Astra rolls out to Microsoft 365 Copilot for business"
+     },
+     "s": {
+      "nl": "Microsoft rolt het nieuwe OpenAI-model geleidelijk uit naar Copilot Business en Enterprise. Ook agentgeheugen in Copilot Studio is nu algemeen beschikbaar.",
+      "en": "Microsoft is gradually rolling out the new OpenAI model to Copilot Business and Enterprise. Agent memory in Copilot Studio is now generally available."
+     },
+     "i": {
+      "nl": "Handig gespreksonderwerp voor MKB-klanten die twijfelen over Copilot-licenties.",
+      "en": "A useful talking point for SME clients weighing Copilot licences."
+     },
+     "src": "Big Hat Group",
+     "url": "https://www.bighatgroup.com/blog/copilot-weekly-2026-12-14/"
+    },
+    {
+     "h": {
+      "nl": "Microsoft-president Brad Smith wil snellere AI-regels van het Congres",
+      "en": "Microsoft president Brad Smith urges faster AI rules from Congress"
+     },
+     "s": {
+      "nl": "Smith vraagt het nieuwe Democratische Congres vaart te maken met AI-wetgeving, om het publieke vertrouwen te vergroten. Trump wil juist geen regels.",
+      "en": "Smith asks the incoming Democratic Congress to speed up AI legislation to build public trust. Trump opposes rules."
+     },
+     "i": {
+      "nl": "In Europa geldt de AI-verordening al, dus Amerikaanse regels zouden het speelveld gelijker maken.",
+      "en": "Europe already has the AI Act, so US rules would level the playing field."
+     },
+     "src": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Tottenham verliest bij Hull City door twee cadeaus",
+      "en": "Tottenham lose at Hull City after two gifts"
+     },
+     "s": {
+      "nl": "Hull won met 2-0 na een eigen doelpunt via keeper Kinsky en een penalty van McBurnie. Hull stijgt naar plek zes, Spurs zakt naar twaalf.",
+      "en": "Hull won 2-0 after an own goal via keeper Kinsky and a McBurnie penalty. Hull rise to sixth, Spurs drop to twelfth."
+     },
+     "i": {
+      "nl": "Micky van de Ven raakte in de slotfase nog de lat.",
+      "en": "Micky van de Ven hit the bar late on."
+     },
+     "src": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50783751/de-zerbi-hull-city-tottenham-premier-league"
+    },
+    {
+     "h": {
+      "nl": "Valente niet langer aanvoerder van Feyenoord na weigering handdruk",
+      "en": "Valente no longer Feyenoord captain after handshake snub"
+     },
+     "s": {
+      "nl": "Valente weigerde trainer Van Bronckhorst een hand bij zijn wissel in de 6-5 nederlaag in Groningen. Feyenoord wacht al elf duels op een zege.",
+      "en": "Valente refused to shake coach Van Bronckhorst's hand when subbed in the 6-5 loss at Groningen. Feyenoord are winless in eleven matches."
+     },
+     "i": {
+      "nl": "Boze supporters probeerden zondag de spelersbus te openen bij het trainingscomplex.",
+      "en": "Angry fans tried to open the team bus at the training ground on Sunday."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643843-valente-niet-langer-aanvoerder-van-feyenoord-na-veelbesproken-wissel"
+    },
+    {
+     "h": {
+      "nl": "De Bruyne is persoonlijk rond met PSV",
+      "en": "De Bruyne agrees personal terms with PSV"
+     },
+     "s": {
+      "nl": "Volgens meerdere media wil Kevin De Bruyne in januari van Napoli naar Eindhoven. Over de transfersom wordt nog onderhandeld, PSV wil het voor kerst rond hebben.",
+      "en": "Several outlets report Kevin De Bruyne wants to move from Napoli to Eindhoven in January. The fee is still being negotiated, PSV want it done before Christmas."
+     },
+     "i": {
+      "nl": "Het zou een van de grootste namen ooit in de Eredivisie zijn.",
+      "en": "He would be one of the biggest names ever in the Eredivisie."
+     },
+     "src": "Flashscore",
+     "url": "https://www.flashscore.nl/news/de-bruyne-reportedly-agrees-to-sign-for-psv-january-move-likely/AZuPH04b/"
+    },
+    {
+     "h": {
+      "nl": "Handbalsters vanmiddag tegen Polen in strijd om halve finale EK",
+      "en": "Dutch handball women face Poland in Euro semi-final race"
+     },
+     "s": {
+      "nl": "Na de zege op Zweden speelt Oranje om half vier tegen Polen en woensdag tegen Duitsland. Alleen de top twee van de hoofdgroep gaat naar de halve finales.",
+      "en": "After beating Sweden, the Dutch play Poland at 15:30 and Germany on Wednesday. Only the top two of the main group reach the semi-finals."
+     },
+     "i": {
+      "nl": "De speelsters zelf noemen een plek bij de laatste vier een echte stunt.",
+      "en": "The players call a semi-final spot a real upset."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643818-zou-echt-een-stunt-zijn-als-we-dit-ek-de-halve-finales-halen-beseffen-handbalsters"
+    },
+    {
+     "h": {
+      "nl": "Ferrari-teambaas Vasseur stapt per direct op",
+      "en": "Ferrari team boss Vasseur steps down immediately"
+     },
+     "s": {
+      "nl": "Fred Vasseur vertrekt om persoonlijke redenen. Topman Benedetto Vigna neemt tijdelijk over, voor het nieuwe seizoen moet er een opvolger zijn.",
+      "en": "Fred Vasseur leaves for personal reasons. CEO Benedetto Vigna takes over on an interim basis, with a successor due before next season."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643782-ferrari-teambaas-vasseur-stapt-om-persoonlijke-redenen-op"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Avengers: Doomsday op weg naar recordopening",
+      "en": "Avengers: Doomsday heads for record opening"
+     },
+     "s": {
+      "nl": "Voorspellingen voor het Amerikaanse openingsweekend lopen op tot ruim 400 miljoen dollar, meer dan Spider-Man: Brand New Day. Dune: Part Three draait hetzelfde weekend.",
+      "en": "Projections for the US opening weekend reach over 400 million dollars, beating Spider-Man: Brand New Day. Dune: Part Three opens the same weekend."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Forbes",
+     "url": "https://www.forbes.com/sites/timlammers/2026/12/14/avengers-doomsday-opening-box-office-projections-top-400-million-domestically/"
+    },
+    {
+     "h": {
+      "nl": "Larian toont eerste gameplay van Divinity in april",
+      "en": "Larian to show first Divinity gameplay in April"
+     },
+     "s": {
+      "nl": "De makers van Baldur's Gate 3 geven op 22 april een live presentatie van negentig minuten op PAX East in Boston, met een livestream voor iedereen.",
+      "en": "The Baldur's Gate 3 studio will hold a 90-minute live reveal on 22 April at PAX East in Boston, with a livestream for everyone."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Simulation Daily",
+     "url": "https://simulationdaily.com/news/today-in-gaming-news-december-14-2026/"
+    },
+    {
+     "h": {
+      "nl": "Sam Fender en Olivia Dean hoogste nieuwkomer in Top 2000",
+      "en": "Sam Fender and Olivia Dean highest new entry in Top 2000"
+     },
+     "s": {
+      "nl": "Rein Me In komt binnen op 90. Feyenoord-fans stemden Mijn Feyenoord van Lee Towers bijna 1500 plaatsen omhoog. Bohemian Rhapsody staat weer bovenaan.",
+      "en": "Rein Me In enters at 90. Feyenoord fans voted Lee Towers' Mijn Feyenoord up almost 1,500 places. Bohemian Rhapsody is number one again."
+     },
+     "i": {
+      "nl": "De lijst start eerste kerstdag om middernacht op NPO Radio 2.",
+      "en": "The countdown starts at midnight on Christmas Day on NPO Radio 2."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643804-sam-fender-en-olivia-dean-hoogste-binnenkomer-in-top-2000"
+    },
+    {
+     "h": {
+      "nl": "Lee Majors, de man van zes miljoen, overleden",
+      "en": "Lee Majors, the Six Million Dollar Man, has died"
+     },
+     "s": {
+      "nl": "De Amerikaanse acteur werd 87. Hij werd wereldberoemd als bionische astronaut Steve Austin en later als stuntman in The Fall Guy.",
+      "en": "The American actor was 87. He became world famous as bionic astronaut Steve Austin and later as a stuntman in The Fall Guy."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643630-de-man-van-zes-miljoen-lee-majors-overleden-op-87-jarige-leeftijd"
+    },
+    {
+     "h": {
+      "nl": "Lupin-acteur Omar Sy beboet voor beledigen conducteur",
+      "en": "Lupin actor Omar Sy fined for insulting train conductor"
+     },
+     "s": {
+      "nl": "Sy moet duizend euro betalen na ruzie over een muilkorf voor zijn hond. Voor bedreiging en geweld werd hij niet veroordeeld.",
+      "en": "Sy must pay a thousand euros after a row over a muzzle for his dog. He was cleared of threats and violence."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2643880-boete-voor-acteur-omar-sy-lupin-vanwege-beledigen-conducteur"
+    }
+   ]
+  }
+ ]
+}

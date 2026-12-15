@@ -1,14 +1,30 @@
 {
- "dateIso": "2026-12-14",
- "updated": "17:49",
+ "dateIso": "2026-12-15",
+ "updated": "07:30",
  "items": [
-  {"nl": "<b>Net binnen</b> Dode bij steekpartij op mbo-school in Dordrecht, verdachte opgepakt", "en": "<b>Just in</b> One dead in stabbing at Dordrecht vocational school, suspect arrested"},
-  {"nl": "<b>Net binnen</b> Iran valt Koeweit opnieuw aan, ook tanker geraakt in Straat van Hormuz", "en": "<b>Just in</b> Iran strikes Kuwait again, tanker also hit in Strait of Hormuz"},
-  {"nl": "<b>Net binnen</b> Premier Burnham: Rusland vrijwel zeker achter cyberaanval op Britse energiesector", "en": "<b>Just in</b> PM Burnham: Russia almost certainly behind cyberattack on UK energy sector"},
-  {"nl": "<b>21:00</b> Premier League: Hull City tegen Tottenham Hotspur", "en": "<b>21:00</b> Premier League: Hull City v Tottenham Hotspur"},
-  {"nl": "<b>Di 15 dec</b> G20 in Miami: Trump en Xi over handelsbestand, EK handbal Oranje tegen Polen om 15:30", "en": "<b>Tue 15 Dec</b> G20 in Miami: Trump and Xi on trade truce, Euro handball Netherlands v Poland at 15:30"},
-  {"nl": "<b>Wo 16 dec</b> Overleg in Parijs over luchtverdediging Oekraïne, handbalsters tegen Duitsland om 18:00", "en": "<b>Wed 16 Dec</b> Paris talks on Ukraine air defence, handball women v Germany at 18:00"},
-  {"nl": "<b>Do 17 dec</b> Rentebesluiten ECB en Bank of England, Lutnick verhoord, stemmen Team of the Year EA FC 27 open", "en": "<b>Thu 17 Dec</b> ECB and Bank of England rate decisions, Lutnick testifies, EA FC 27 Team of the Year voting opens"},
-  {"nl": "<b>Weekend</b> Premier League: Crystal Palace tegen koploper Arsenal", "en": "<b>Weekend</b> Premier League: Crystal Palace v leaders Arsenal"}
+  {
+   "nl": "<b>15:30</b> EK handbal: Oranje tegen Polen in de hoofdronde",
+   "en": "<b>15:30</b> Euro handball: Netherlands v Poland, main round"
+  },
+  {
+   "nl": "<b>Vandaag</b> Slotdag G20 in Miami, vanavond diner Trump en Xi over verlenging handelsbestand",
+   "en": "<b>Today</b> Final day of G20 in Miami, Trump and Xi dinner on extending trade truce tonight"
+  },
+  {
+   "nl": "<b>Wo 16 dec</b> Handbalsters tegen Duitsland om 18:00, Avengers: Doomsday deze week in de bioscoop",
+   "en": "<b>Wed 16 Dec</b> Handball women v Germany at 18:00, Avengers: Doomsday in cinemas this week"
+  },
+  {
+   "nl": "<b>Do 17 dec</b> Rentebesluiten ECB en Bank of England, Lutnick verhoord, Fortnite Winterfest verwacht",
+   "en": "<b>Thu 17 Dec</b> ECB and Bank of England rate decisions, Lutnick testifies, Fortnite Winterfest expected"
+  },
+  {
+   "nl": "<b>Vr 18 dec</b> Ray Gunn op Netflix, Amerikaanse première Avengers: Doomsday en Dune: Part Three",
+   "en": "<b>Fri 18 Dec</b> Ray Gunn on Netflix, US openings of Avengers: Doomsday and Dune: Part Three"
+  },
+  {
+   "nl": "<b>Weekend</b> Premier League: Crystal Palace tegen koploper Arsenal",
+   "en": "<b>Weekend</b> Premier League: Crystal Palace v leaders Arsenal"
+  }
  ]
 }
