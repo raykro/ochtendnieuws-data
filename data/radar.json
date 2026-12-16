@@ -1,34 +1,14 @@
 {
  "dateIso": "2026-12-16",
- "updated": "07:39",
+ "updated": "12:18",
  "items": [
-  {
-   "nl": "<b>Vandaag</b> Minister Van den Brink maakt het verdeelbesluit van de spreidingswet bekend, hof Rotterdam doet uitspraak over de Erasmusschutter",
-   "en": "<b>Today</b> Minister Van den Brink announces the asylum dispersal decision, Rotterdam appeals court rules on the Erasmus shooter"
-  },
-  {
-   "nl": "<b>18:00</b> Handbalsters tegen Duitsland om een plek in de halve finale van het EK",
-   "en": "<b>18:00</b> Dutch handball women face Germany for a Euro semi-final spot"
-  },
-  {
-   "nl": "<b>20:00</b> League Cup: Liverpool tegen Bournemouth en Crystal Palace tegen Sunderland, Feyenoord in de beker tegen GVVV",
-   "en": "<b>20:00</b> League Cup: Liverpool v Bournemouth and Crystal Palace v Sunderland, Feyenoord v GVVV in the Dutch cup"
-  },
-  {
-   "nl": "<b>20:25</b> Sportgala op NPO 3",
-   "en": "<b>20:25</b> Dutch sports awards gala on NPO 3"
-  },
-  {
-   "nl": "<b>Do 17 dec</b> Rentebesluiten ECB en Bank of England, Fleetwood tegen Everton in de League Cup",
-   "en": "<b>Thu 17 Dec</b> ECB and Bank of England rate decisions, Fleetwood v Everton in the League Cup"
-  },
-  {
-   "nl": "<b>Vr 18 dec</b> Avengers: Doomsday en Dune: Part Three in de Amerikaanse bioscopen, Ray Gunn op Netflix",
-   "en": "<b>Fri 18 Dec</b> Avengers: Doomsday and Dune: Part Three open in US cinemas, Ray Gunn on Netflix"
-  },
-  {
-   "nl": "<b>Za 19 dec</b> Premier League: Liverpool tegen Tottenham, zondag Arsenal tegen Manchester United",
-   "en": "<b>Sat 19 Dec</b> Premier League: Liverpool v Tottenham, Arsenal v Manchester United on Sunday"
-  }
+  {"nl": "<b>Net binnen</b> Omroep Ongehoord Nederland definitief uit het publieke bestel gezet", "en": "<b>Just in</b> Broadcaster Ongehoord Nederland permanently removed from Dutch public broadcasting"},
+  {"nl": "<b>Net binnen</b> GGD-systeem voor soa-testen op veel plekken offline na mogelijke hack", "en": "<b>Just in</b> GGD system for STI tests offline at many locations after possible hack"},
+  {"nl": "<b>Net binnen</b> Aanvragen van basisscholen voor armoedesteun aan gezinnen verdubbeld", "en": "<b>Just in</b> Primary school requests for family poverty support have doubled"},
+  {"nl": "<b>13:30</b> Hof Rotterdam doet uitspraak over de Erasmusschutter, vandaag ook het verdeelbesluit van de spreidingswet", "en": "<b>13:30</b> Rotterdam appeals court rules on the Erasmus shooter, asylum dispersal decision also due today"},
+  {"nl": "<b>18:00</b> Handbalsters tegen Duitsland om een plek in de halve finale van het EK", "en": "<b>18:00</b> Dutch handball women face Germany for a Euro semi-final spot"},
+  {"nl": "<b>20:00</b> League Cup: Liverpool tegen Bournemouth en Crystal Palace tegen Sunderland, Feyenoord tegen GVVV, om 20:25 het Sportgala", "en": "<b>20:00</b> League Cup: Liverpool v Bournemouth and Crystal Palace v Sunderland, Feyenoord v GVVV, Dutch sports gala at 20:25"},
+  {"nl": "<b>Do 17 dec</b> Rentebesluiten ECB en Bank of England, Fleetwood tegen Everton in de League Cup", "en": "<b>Thu 17 Dec</b> ECB and Bank of England rate decisions, Fleetwood v Everton in the League Cup"},
+  {"nl": "<b>Za 19 dec</b> Premier League: Liverpool tegen Tottenham, zondag Arsenal tegen Manchester United", "en": "<b>Sat 19 Dec</b> Premier League: Liverpool v Tottenham, Arsenal v Manchester United on Sunday"}
  ]
 }
