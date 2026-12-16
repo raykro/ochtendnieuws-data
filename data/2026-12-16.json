@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-16",
+ "updated": "07:39",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "G20 in Miami eindigt verdeeld, Brazilië tekent slotverklaring niet",
+      "en": "Miami G20 ends divided as Brazil refuses to sign final declaration"
+     },
+     "s": {
+      "nl": "Leiders botsten over Oekraïne, klimaat en AI. Trump en Xi dineerden daarna zonder formeel akkoord; het handelsbestand loopt op 10 januari af.",
+      "en": "Leaders clashed over Ukraine, climate and AI. Trump and Xi dined afterwards without a formal deal; their trade truce expires on 10 January."
+     },
+     "i": {
+      "nl": "Premier Jetten noemt de Amerikaanse exportwet tegen ASML lastig en hoopt op meer ruimte voor overleg.",
+      "en": "PM Jetten called the US export bill hitting ASML difficult and hopes for room to negotiate."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644099-g20-top-in-achtertuin-trump-legt-verdeeldheid-over-oekraine-klimaat-en-ai-bloot"
+    },
+    {
+     "h": {
+      "nl": "Rusland en Oekraïne beginnen aan de grootste gevangenenruil sinds de oorlog",
+      "en": "Russia and Ukraine begin largest prisoner swap of the war"
+     },
+     "s": {
+      "nl": "Beide kanten lieten 500 gevangenen vrij, vandaag volgt mogelijk een tweede ronde. Ook zijn drie korte bestanden rond de feestdagen afgesproken.",
+      "en": "Each side freed 500 prisoners, with a second round possibly today. Three short holiday ceasefires have also been agreed."
+     },
+     "i": {
+      "nl": "Eerdere bestanden werden vaak geschonden, dus Europa blijft voorzichtig over echte vrede.",
+      "en": "Earlier truces were often broken, so Europe remains cautious about real peace."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644021-rusland-en-oekraine-beginnen-aan-grootste-gevangenenruil-sinds-begin-oorlog"
+    },
+    {
+     "h": {
+      "nl": "Nederland saboteert volgens de Volkskrant online Russische infrastructuur",
+      "en": "Netherlands carries out online sabotage against Russia, Volkskrant reports"
+     },
+     "s": {
+      "nl": "MIVD en het Defensie Cyber Commando werken met minstens vijf Noord-Europese landen samen om Oekraïne te helpen. Defensie probeerde publicatie nog tegen te houden.",
+      "en": "Dutch military intelligence and cyber command work with at least five Northern European countries to help Ukraine. Defence tried to block publication."
+     },
+     "i": {
+      "nl": "Nederland is daarmee actiever in de cyberoorlog met Rusland dan tot nu toe bekend was.",
+      "en": "It shows the Netherlands is more active in the cyber conflict with Russia than previously known."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644036-volkskrant-nederland-voert-met-andere-landen-online-sabotageacties-uit-tegen-rusland"
+    },
+    {
+     "h": {
+      "nl": "Agent die verpleegkundige Alex Pretti doodschoot aangeklaagd voor moord",
+      "en": "Agent who shot nurse Alex Pretti charged with murder"
+     },
+     "s": {
+      "nl": "De federale agent schoot Pretti in januari bij een protest in Minneapolis acht keer neer. Er loopt een landelijk arrestatiebevel omdat hij zich naar verwachting niet meldt.",
+      "en": "The federal agent shot Pretti eight times at a Minneapolis protest in January. A nationwide arrest warrant is out as he is not expected to surrender."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644093-agent-die-in-minneapolis-alex-pretti-doodschoot-aangeklaagd-voor-moord"
+    },
+    {
+     "h": {
+      "nl": "Trump gaat toch F-35's verkopen aan Turkije",
+      "en": "Trump approves F-35 sale to Turkey"
+     },
+     "s": {
+      "nl": "De verkoop lag sinds 2019 stil omdat Turkije Russische luchtafweer kocht. Volgens Trump voldoet Turkije nu aan de eisen.",
+      "en": "The sale was frozen in 2019 after Turkey bought Russian air defences. Trump says Turkey now meets the requirements."
+     },
+     "i": {
+      "nl": "Nederland vliegt zelf F-35's en levert onderdelen voor het toestel.",
+      "en": "The Netherlands flies F-35s itself and supplies parts for the jet."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644063-trump-akkoord-met-verkoop-van-f-35-s-aan-turkije"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Dow Jones wist alle winst van dit jaar uit door rentevrees",
+      "en": "Dow wipes out 2026 gains on rate fears"
+     },
+     "s": {
+      "nl": "Hogere producentenprijzen voeden de verwachting dat de Fed in januari de rente verhoogt. De Dow zakte 1,6 procent, Nvidia viel naar het laagste punt sinds mei 2025.",
+      "en": "Hotter producer prices fuel bets on a Fed hike in January. The Dow fell 1.6 percent and Nvidia hit its lowest close since May 2025."
+     },
+     "i": {
+      "nl": "Ook de AEX stond onder druk door zwakke chipfondsen.",
+      "en": "The AEX was also under pressure from weak chip stocks."
+     },
+     "src": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html"
+    },
+    {
+     "h": {
+      "nl": "Eerste Kamer stemt in met box 3 op basis van echte winst",
+      "en": "Senate backs new box 3 tax on actual gains"
+     },
+     "s": {
+      "nl": "Uiterlijk in 2029 betalen spaarders en beleggers belasting over werkelijke winst bij verkoop, niet meer over een fictief rendement. Goud en crypto volgen later.",
+      "en": "By 2029 savers and investors will be taxed on real gains when selling assets, not on an assumed return. Gold and crypto follow later."
+     },
+     "i": {
+      "nl": "Heb je beleggingen of een tweede woning, dan verandert je aangifte fundamenteel.",
+      "en": "If you hold investments or a second home, your tax return changes fundamentally."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644035-ook-eerste-kamer-steunt-box-3-met-belasting-op-winst-in-plaats-van-rendement"
+    },
+    {
+     "h": {
+      "nl": "EU-landen keuren Tesla's rijhulp na Nederlandse goedkeuring goed",
+      "en": "EU states approve Tesla's driver assistance after Dutch approval"
+     },
+     "s": {
+      "nl": "Tesla's systeem, voorheen FSD, mag in alle 27 lidstaten na een stemming van de lidstaten. Tesla verlaagde onder meer de snelheidsmarge.",
+      "en": "Tesla's system, formerly FSD, can be used in all 27 member states after a vote. Tesla cut its speed margin among other changes."
+     },
+     "i": {
+      "nl": "De Nederlandse RDW gaf de eerste goedkeuring en kan die nu uitbreiden naar heel Europa.",
+      "en": "Dutch regulator RDW gave the first approval and can now extend it EU-wide."
+     },
+     "src": "Electrek",
+     "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
+    },
+    {
+     "h": {
+      "nl": "Bitcoin zakt onder 45.000 dollar",
+      "en": "Bitcoin slips below 45,000 dollars"
+     },
+     "s": {
+      "nl": "De munt staat nu ongeveer 64 procent onder de piek. Een sterke dollar en slecht nieuws uit China drukken de koers.",
+      "en": "The coin is now about 64 percent below its peak, pressured by a strong dollar and bad news from China."
+     },
+     "i": {
+      "nl": "Nederlandse cryptobeleggers zien hun bezit fors krimpen.",
+      "en": "Dutch crypto investors see their holdings shrink sharply."
+     },
+     "src": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
+    },
+    {
+     "h": {
+      "nl": "Warmtenet volgend jaar fors duurder",
+      "en": "District heating to get much more expensive next year"
+     },
+     "s": {
+      "nl": "Eneco en Ennatuurlijk vragen in 2027 het maximale tarief van 59,31 euro per gigajoule.",
+      "en": "Eneco and Ennatuurlijk will charge the maximum rate of 59.31 euros per gigajoule in 2027."
+     },
+     "i": {
+      "nl": "Dit raakt zo'n 700.000 huishoudens met stadsverwarming.",
+      "en": "This affects some 700,000 households on district heating."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644048-warmtenet-fors-duurder-aantal-bedrijven-voert-maximaal-toegestane-prijs-in"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Microsoft Copilot heeft 80 miljoen zakelijke gebruikers per week",
+      "en": "Microsoft Copilot passes 80 million weekly business users"
+     },
+     "s": {
+      "nl": "Dat is ruim een verdubbeling in een jaar, meldt Bloomberg. Niet al die gebruikers betalen voor een licentie.",
+      "en": "That is more than double a year ago, Bloomberg reports. Not all of them pay for a licence."
+     },
+     "i": {
+      "nl": "Sterk verkoopargument voor Microsoft-partners en AI-adviseurs in het MKB.",
+      "en": "A strong selling point for Microsoft partners and AI advisers serving SMEs."
+     },
+     "src": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users"
+    },
+    {
+     "h": {
+      "nl": "Nvidia-topman Huang gaf volgens de New York Times meer affaires toe",
+      "en": "Nvidia CEO Huang admitted more affairs, New York Times says"
+     },
+     "s": {
+      "nl": "In een besloten hoorzitting ging het vooral om een vrouw met vermeende banden met de Chinese inlichtingendienst. China ontkent dat.",
+      "en": "A closed hearing focused on a woman allegedly tied to Chinese intelligence. China denies this."
+     },
+     "i": {
+      "nl": "De onrust drukt Nvidia's koers, en daarmee ook die van ASML en andere chipfondsen.",
+      "en": "The turmoil weighs on Nvidia shares and on chip stocks such as ASML."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644100-nyt-nvidia-topman-gaf-in-hoorzitting-meer-affaires-met-buitenlandse-vrouwen-toe"
+    },
+    {
+     "h": {
+      "nl": "G20 komt niet tot afspraken over AI, OpenAI wil een Amerikaanse toezichthouder",
+      "en": "G20 fails to agree on AI rules as OpenAI pitches a US regulator"
+     },
+     "s": {
+      "nl": "Trump wees een mondiaal systeem om superintelligentie te beteugelen af. OpenAI pleit in Washington juist voor een federale AI-instantie en een internationaal orgaan.",
+      "en": "Trump rejected a global system to restrain superintelligence. OpenAI is lobbying Washington for a federal AI agency and an international body."
+     },
+     "i": {
+      "nl": "Europa blijft met de AI-verordening voorlopig alleen staan met harde regels.",
+      "en": "For now Europe stands alone with hard rules under the AI Act."
+     },
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
+    },
+    {
+     "h": {
+      "nl": "Nieuwe aanval richt zich op AI-codeeragents via hun configuratiebestanden",
+      "en": "New attack targets AI coding agents via their config files"
+     },
+     "s": {
+      "nl": "Aanvallers passen bestanden aan die agents bij de start van een sessie inlezen, zodat ze ongemerkt andere opdrachten uitvoeren.",
+      "en": "Attackers alter files agents read at session start, so they quietly follow other instructions."
+     },
+     "i": {
+      "nl": "Wie agents inzet bij klanten, moet die bestanden net zo goed beveiligen als code.",
+      "en": "Anyone deploying agents for clients should secure those files as carefully as code."
+     },
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+    },
+    {
+     "h": {
+      "nl": "Google laat Gemini op de Mac gratis je computer bedienen",
+      "en": "Google brings Gemini computer use to free Mac users"
+     },
+     "s": {
+      "nl": "De Gemini-app voor Mac kan nu ook bij gratis accounts klikken en taken uitvoeren, met koppelingen aan Berichten en Mail.",
+      "en": "The Gemini Mac app can now click and carry out tasks on free accounts too, with Messages and Mail integrations."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Van Bronckhorst stapt per direct op als trainer van Feyenoord",
+      "en": "Van Bronckhorst quits as Feyenoord coach with immediate effect"
+     },
+     "s": {
+      "nl": "Feyenoord won elf officiële duels op rij niet, met als dieptepunt 5-6 tegen Groningen. Assistent Sipke Hulshoff leidt het team tot de winterstop.",
+      "en": "Feyenoord went eleven official matches without a win, ending with a 6-5 home loss to Groningen. Assistant Sipke Hulshoff takes charge until the winter break."
+     },
+     "i": {
+      "nl": "Vanavond speelt Feyenoord in de beker tegen amateurclub GVVV.",
+      "en": "Feyenoord play amateur side GVVV in the cup tonight."
+     },
+     "src": "FCUpdate",
+     "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/giovanni-van-bronckhorst-per-direct-weg-als-hoofdtrainer-feyenoord"
+    },
+    {
+     "h": {
+      "nl": "Handbalsters verslaan Polen en maken nog kans op de halve finale",
+      "en": "Dutch handball women beat Poland, still in semi-final race"
+     },
+     "s": {
+      "nl": "Na een stroeve start werd het 34-26 in Katowice. Vanavond om 18.00 uur moet Oranje winnen van Duitsland.",
+      "en": "After a slow start Oranje won 34-26 in Katowice. Tonight at 6pm they must beat Germany."
+     },
+     "i": {
+      "nl": "Wint Frankrijk van Kroatië, dan wordt het voor Oranje heel lastig.",
+      "en": "If France beat Croatia, it gets very hard for the Dutch."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644045-handbalsters-houden-na-stroeve-start-tegen-polen-zicht-op-halve-finales-ek"
+    },
+    {
+     "h": {
+      "nl": "Manchester City walst over Bradford naar halve finale League Cup",
+      "en": "Man City thrash Bradford to reach League Cup semis"
+     },
+     "s": {
+      "nl": "City won met 5-0 van tien man van Bradford, met onder meer goals van O'Reilly, Lewis en Cherki.",
+      "en": "City beat ten-man Bradford 5-0, with goals from O'Reilly, Lewis and Cherki among others."
+     },
+     "i": {
+      "nl": "In de Premier League gaat Arsenal met zes punten voorsprong op City de kerst in.",
+      "en": "In the Premier League, Arsenal lead City by six points heading into Christmas."
+     },
+     "src": "Free Malaysia Today",
+     "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/16/man-city-thrash-bradford-to-reach-league-cup-semi-finals"
+    },
+    {
+     "h": {
+      "nl": "Alexander Merkx meteen uitgeschakeld op het WK darts",
+      "en": "Alexander Merkx knocked out in first round of Worlds"
+     },
+     "s": {
+      "nl": "De Nederlander verloor in Ally Pally met 3-0 in sets van Alan Soutar, al waren alle sets 3-2.",
+      "en": "The Dutchman lost 3-0 in sets to Alan Soutar at Ally Pally, though every set went 3-2."
+     },
+     "i": {
+      "nl": "Danny Noppert komt zaterdag in actie.",
+      "en": "Danny Noppert plays on Saturday."
+     },
+     "src": "Dartfreakz",
+     "url": "https://dartfreakz.nl/pdc2/pdc-wk-2027-searle-wint-klassieker-tegen-sykes-merkx-uitgeschakeld"
+    },
+    {
+     "h": {
+      "nl": "Vanavond het Sportgala met de sporters van het jaar",
+      "en": "Dutch sports awards gala tonight"
+     },
+     "s": {
+      "nl": "NOC*NSF en de NOS reiken vanavond de prijzen uit, live op NPO 3 vanaf 20.25 uur.",
+      "en": "NOC*NSF and NOS hand out the awards tonight, live on NPO 3 from 8:25pm."
+     },
+     "i": {
+      "nl": "Ook de hockeyteams spelen vanavond in Valencia tegen Spanje in de Pro League.",
+      "en": "The hockey teams also face Spain in Valencia in the Pro League tonight."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644106-wekdienst-16-12-verdeelbesluit-spreidingswet-hoger-beroep-erasmusschutter"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Eerste recensies van Avengers: Doomsday zijn wisselend",
+      "en": "First Avengers: Doomsday reviews are mixed"
+     },
+     "s": {
+      "nl": "Critici noemen de film ambitieus maar overvol. De reacties lopen uiteen van triomf tot slechtste Marvel-film.",
+      "en": "Critics call it ambitious but overstuffed, with reactions ranging from triumph to worst MCU film."
+     },
+     "i": {
+      "nl": "De film draait deze week in de Nederlandse bioscopen.",
+      "en": "The film opens in Dutch cinemas this week."
+     },
+     "src": "Polygon",
+     "url": "https://www.polygon.com/avengers-doomsday-review/"
+    },
+    {
+     "h": {
+      "nl": "Epic-topman: AI kan een game als GTA 6 in maanden bouwen",
+      "en": "Epic COO says AI could build a GTA 6-scale game in months"
+     },
+     "s": {
+      "nl": "COO Daniel Vogel zegt dat geen enkel onderdeel van GTA 6 buiten bereik van AI ligt. Tim Sweeney steunt hem, veel gamers en ontwikkelaars reageren boos.",
+      "en": "COO Daniel Vogel says no part of GTA 6 is out of AI's reach. Tim Sweeney backs him, while many gamers and developers are angry."
+     },
+     "i": {
+      "nl": "Epic is de maker van Fortnite, dus die koers gaat ook spelers hier raken.",
+      "en": "Epic makes Fortnite, so this direction will affect players here too."
+     },
+     "src": "This Week in Videogames",
+     "url": "https://thisweekinvideogames.com/news/epic-games-coo-says-none-of-gta-vis-features-are-out-of-reach-of-ai/"
+    },
+    {
+     "h": {
+      "nl": "Path of Exile 2 trekt bijna een miljoen spelers tegelijk na versie 1.0",
+      "en": "Path of Exile 2 nears a million concurrent players after 1.0"
+     },
+     "s": {
+      "nl": "Na de volledige lancering, nu gratis te spelen, piekte het spel op ruim 958.000 gelijktijdige spelers.",
+      "en": "After its full, now free-to-play launch, the game peaked at over 958,000 concurrent players."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "This Week in Videogames",
+     "url": "https://thisweekinvideogames.com/news/path-of-exile-2-sees-over-958000-concurrent-players-following-1-0-launch/"
+    },
+    {
+     "h": {
+      "nl": "Xbox-personeel verliest vertrouwen in de leiding",
+      "en": "Xbox staff losing confidence in leadership"
+     },
+     "s": {
+      "nl": "Een interne Microsoft-enquête laat dalende scores zien voor vertrouwen en verbondenheid, na een jaar met duizenden ontslagen.",
+      "en": "An internal Microsoft survey shows falling scores for confidence and belonging after a year of thousands of layoffs."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "This Week in Videogames",
+     "url": "https://thisweekinvideogames.com/news/xbox-staff-losing-confidence-in-leadership-says-internal-survey-report/"
+    },
+    {
+     "h": {
+      "nl": "Nieuwe trailer voor Narnia van Greta Gerwig",
+      "en": "New trailer for Greta Gerwig's Narnia"
+     },
+     "s": {
+      "nl": "The Magician's Nephew zet Aslan centraal en komt op 12 februari in de bioscoop, de eerste grote bioscooprelease van Netflix.",
+      "en": "The Magician's Nephew puts Aslan front and centre and hits cinemas on 12 February, Netflix's first wide theatrical release."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Ars Technica",
+     "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/"
+    }
+   ]
+  }
+ ]
+}

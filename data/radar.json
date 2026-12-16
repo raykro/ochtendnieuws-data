@@ -1,13 +1,34 @@
 {
- "dateIso": "2026-12-15",
- "updated": "17:45",
+ "dateIso": "2026-12-16",
+ "updated": "07:39",
  "items": [
-  {"nl": "<b>Net binnen</b> Eerste Kamer stemt in met Belastingplan 2027, ook VVD stemt voor", "en": "<b>Just in</b> Dutch Senate passes 2027 tax plan, VVD also votes in favour"},
-  {"nl": "<b>Net binnen</b> Hackers treffen Woolworths, Australische schappen blijven deels leeg", "en": "<b>Just in</b> Hackers hit Woolworths, leaving some Australian shelves empty"},
-  {"nl": "<b>Net binnen</b> Aardbeving in China: minstens 62 doden, kou hindert reddingswerk", "en": "<b>Just in</b> China earthquake kills at least 62, cold hampers rescue work"},
-  {"nl": "<b>Vanavond</b> Trump en Xi dineren na slot G20, handelsbestand loopt 10 januari af", "en": "<b>Tonight</b> Trump and Xi dine as G20 ends, trade truce expires 10 January"},
-  {"nl": "<b>Wo 16 dec</b> League Cup-kwartfinale Liverpool tegen Bournemouth op Anfield, Avengers: Doomsday deze week in de bioscoop", "en": "<b>Wed 16 Dec</b> League Cup quarter-final Liverpool v Bournemouth at Anfield, Avengers: Doomsday in cinemas this week"},
-  {"nl": "<b>Do 17 dec</b> Rentebesluiten ECB en Bank of England, Fleetwood tegen Everton in de League Cup", "en": "<b>Thu 17 Dec</b> ECB and Bank of England rate decisions, Fleetwood v Everton in the League Cup"},
-  {"nl": "<b>Vr 18 dec</b> Ray Gunn op Netflix, Amerikaanse première Avengers: Doomsday en Dune: Part Three", "en": "<b>Fri 18 Dec</b> Ray Gunn on Netflix, US openings of Avengers: Doomsday and Dune: Part Three"}
+  {
+   "nl": "<b>Vandaag</b> Minister Van den Brink maakt het verdeelbesluit van de spreidingswet bekend, hof Rotterdam doet uitspraak over de Erasmusschutter",
+   "en": "<b>Today</b> Minister Van den Brink announces the asylum dispersal decision, Rotterdam appeals court rules on the Erasmus shooter"
+  },
+  {
+   "nl": "<b>18:00</b> Handbalsters tegen Duitsland om een plek in de halve finale van het EK",
+   "en": "<b>18:00</b> Dutch handball women face Germany for a Euro semi-final spot"
+  },
+  {
+   "nl": "<b>20:00</b> League Cup: Liverpool tegen Bournemouth en Crystal Palace tegen Sunderland, Feyenoord in de beker tegen GVVV",
+   "en": "<b>20:00</b> League Cup: Liverpool v Bournemouth and Crystal Palace v Sunderland, Feyenoord v GVVV in the Dutch cup"
+  },
+  {
+   "nl": "<b>20:25</b> Sportgala op NPO 3",
+   "en": "<b>20:25</b> Dutch sports awards gala on NPO 3"
+  },
+  {
+   "nl": "<b>Do 17 dec</b> Rentebesluiten ECB en Bank of England, Fleetwood tegen Everton in de League Cup",
+   "en": "<b>Thu 17 Dec</b> ECB and Bank of England rate decisions, Fleetwood v Everton in the League Cup"
+  },
+  {
+   "nl": "<b>Vr 18 dec</b> Avengers: Doomsday en Dune: Part Three in de Amerikaanse bioscopen, Ray Gunn op Netflix",
+   "en": "<b>Fri 18 Dec</b> Avengers: Doomsday and Dune: Part Three open in US cinemas, Ray Gunn on Netflix"
+  },
+  {
+   "nl": "<b>Za 19 dec</b> Premier League: Liverpool tegen Tottenham, zondag Arsenal tegen Manchester United",
+   "en": "<b>Sat 19 Dec</b> Premier League: Liverpool v Tottenham, Arsenal v Manchester United on Sunday"
+  }
  ]
 }
