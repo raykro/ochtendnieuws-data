@@ -1,14 +1,34 @@
 {
- "dateIso": "2026-12-16",
- "updated": "17:44",
+ "dateIso": "2026-12-17",
+ "updated": "07:34",
  "items": [
-  {"nl": "<b>13:33</b> Joodse familie uit Amstelveen verlaat Nederland na dreigingswaarschuwing NCTV", "en": "<b>13:33</b> Jewish family from Amstelveen leaves the Netherlands after NCTV threat warning"},
-  {"nl": "<b>13:25</b> Micky Adriaansens wint nipt VVD-lijsttrekkerschap voor de Eerste Kamer", "en": "<b>13:25</b> Micky Adriaansens narrowly wins VVD Senate lead candidacy"},
-  {"nl": "<b>13:00</b> Verdeling asielopvangplekken per gemeente bekend", "en": "<b>13:00</b> Asylum reception places per municipality announced"},
-  {"nl": "<b>12:59</b> ACM: supermarkten maken geen overwinst, al stegen prijzen snel", "en": "<b>12:59</b> Dutch regulator ACM finds no excess supermarket profits despite fast price rises"},
-  {"nl": "<b>18:00</b> Handbalsters tegen Duitsland om een plek in de halve finale van het EK", "en": "<b>18:00</b> Dutch handball women face Germany for a Euro semi-final spot"},
-  {"nl": "<b>20:00</b> League Cup: Liverpool tegen Bournemouth en Crystal Palace tegen Sunderland, Feyenoord tegen GVVV, om 20:25 het Sportgala", "en": "<b>20:00</b> League Cup: Liverpool v Bournemouth and Crystal Palace v Sunderland, Feyenoord v GVVV, Dutch sports gala at 20:25"},
-  {"nl": "<b>Do 17 dec</b> Rentebesluiten ECB en Bank of England, Fleetwood tegen Everton in de League Cup", "en": "<b>Thu 17 Dec</b> ECB and Bank of England rate decisions, Fleetwood v Everton in the League Cup"},
-  {"nl": "<b>Za 19 dec</b> Premier League: Liverpool tegen Tottenham, zondag Arsenal tegen Manchester United", "en": "<b>Sat 19 Dec</b> Premier League: Liverpool v Tottenham, Arsenal v Manchester United on Sunday"}
+  {
+   "nl": "<b>13:00</b> Bank of England rentebesluit, verhoging naar 4,25 procent verwacht",
+   "en": "<b>13:00</b> Bank of England rate decision, hike to 4.25 percent expected"
+  },
+  {
+   "nl": "<b>14:15</b> ECB-rentebesluit, om 14:45 persconferentie van Lagarde",
+   "en": "<b>14:15</b> ECB rate decision, Lagarde press conference at 14:45"
+  },
+  {
+   "nl": "<b>Vandaag</b> Fortnite Winterfest begint, Doctor Doom in Reload",
+   "en": "<b>Today</b> Fortnite Winterfest begins, Doctor Doom in Reload"
+  },
+  {
+   "nl": "<b>Vanavond</b> League Cup: Fleetwood tegen Everton, daarna loting halve finales",
+   "en": "<b>Tonight</b> League Cup: Fleetwood v Everton, then the semi-final draw"
+  },
+  {
+   "nl": "<b>Vr 18 dec</b> Avengers: Doomsday en Dune: Part Three in de Amerikaanse bioscopen",
+   "en": "<b>Fri 18 Dec</b> Avengers: Doomsday and Dune: Part Three open in US cinemas"
+  },
+  {
+   "nl": "<b>Za 19 dec</b> Premier League: Liverpool tegen Tottenham",
+   "en": "<b>Sat 19 Dec</b> Premier League: Liverpool v Tottenham"
+  },
+  {
+   "nl": "<b>Zo 20 dec</b> Arsenal tegen Manchester United, Sunderland tegen Crystal Palace",
+   "en": "<b>Sun 20 Dec</b> Arsenal v Manchester United, Sunderland v Crystal Palace"
+  }
  ]
 }

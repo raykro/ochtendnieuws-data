@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-17",
+ "updated": "07:34",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Trump legt veto op tweede wet over de Epstein-dossiers",
+      "en": "Trump vetoes second Epstein files bill"
+     },
+     "s": {
+      "nl": "Vlak voor de wet automatisch van kracht zou worden, blokkeerde Trump hem. De wet zou slachtoffers en Congresleden laten procederen als Justitie dossiers achterhoudt.",
+      "en": "Just before it would have become law automatically, Trump blocked it. The bill would let survivors and lawmakers sue if Justice withholds files."
+     },
+     "i": {
+      "nl": "Het Congres moet nu kiezen of het het veto probeert te doorbreken.",
+      "en": "Congress must now decide whether to try to override the veto."
+     },
+     "src": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+    },
+    {
+     "h": {
+      "nl": "Rusland dreigt Nederland, Yesilgöz: wij zijn geen makke lammetjes",
+      "en": "Russia warns the Netherlands, Yesilgöz: we are no pushovers"
+     },
+     "s": {
+      "nl": "De Russische ambassade waarschuwt voor gevaarlijke gevolgen van Nederlandse sabotage en inlichtingenhulp aan Oekraïne. Minister Yesilgöz laat zich niet intimideren.",
+      "en": "The Russian embassy warns of dangerous consequences of Dutch sabotage and intelligence help to Ukraine. Minister Yesilgöz refuses to be intimidated."
+     },
+     "i": {
+      "nl": "Moskou houdt zich naar eigen zeggen alle maatregelen voor tegen Nederland.",
+      "en": "Moscow says it reserves the right to take any measures against the Netherlands."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644232-yesilgoz-over-russische-verwijten-wij-zijn-geen-makke-lammetjes"
+    },
+    {
+     "h": {
+      "nl": "Israëlische granaat doodt vier VN-blauwhelmen aan Syrische grens",
+      "en": "Israeli shell kills four UN peacekeepers on Syrian border"
+     },
+     "s": {
+      "nl": "Bij de Hermon raakte een granaat een VN-post: vier Nepalese blauwhelmen dood, twaalf gewonden. Israël spreekt van een vergissing en start een onderzoek.",
+      "en": "A shell hit a UN post near Mount Hermon, killing four Nepalese peacekeepers and wounding twelve. Israel calls it unintentional and is investigating."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644192-israelische-aanval-treft-vn-post-in-zuiden-van-syrie-vier-doden"
+    },
+    {
+     "h": {
+      "nl": "Helft van de Nederlanders vindt dat we al in een hybride oorlog zitten",
+      "en": "Half of the Dutch feel the country is already in a hybrid war"
+     },
+     "s": {
+      "nl": "Uit HCSS-onderzoek onder 5000 mensen blijkt dat 49 procent sabotage, hacks en nepnieuws als oorlog ervaart. De angst blijft gematigd, gemiddeld een 5,5.",
+      "en": "An HCSS survey of 5,000 people finds 49 percent see sabotage, hacks and fake news as war. Fear stays moderate, averaging 5.5 out of 10."
+     },
+     "i": {
+      "nl": "Ruim de helft wijst Rusland aan als vijand, een op de tien de VS.",
+      "en": "Just over half name Russia as the enemy, one in ten the US."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644274-helft-nederlanders-ervaart-hybride-oorlog-maar-angstgevoel-is-gematigd"
+    },
+    {
+     "h": {
+      "nl": "Amerikaans Hooggerechtshof buigt zich over Trumps smaadzaak met Carroll",
+      "en": "US Supreme Court takes up Trump's defamation case with Carroll"
+     },
+     "s": {
+      "nl": "Trump vecht een schadevergoeding van ruim 77 miljoen euro aan columniste E. Jean Carroll aan. Justitie stelt dat de overheid gedaagde had moeten zijn.",
+      "en": "Trump is challenging damages of over 77 million euros to columnist E. Jean Carroll. Justice argues the government should have been the defendant."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644240-hooggerechtshof-neemt-beroep-trump-in-smaadzaak-columniste-in-behandeling"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "ECB verhoogt vandaag naar verwachting opnieuw de rente",
+      "en": "ECB expected to raise rates again today"
+     },
+     "s": {
+      "nl": "Alle economen in een Reuters-peiling rekenen op een stap naar 2,75 procent, de derde verhoging dit jaar. Om 13 uur beslist ook de Bank of England.",
+      "en": "All economists in a Reuters poll expect a move to 2.75 percent, the third hike this year. The Bank of England decides at 1 pm."
+     },
+     "i": {
+      "nl": "Spaarrente kan iets stijgen, maar hypotheken en zakelijke leningen worden duurder.",
+      "en": "Savings rates may edge up, but mortgages and business loans get pricier."
+     },
+     "src": "Morningstar",
+     "url": "https://global.morningstar.com/en-eu/economy/ecb-rate-decision-what-expect-dec-17"
+    },
+    {
+     "h": {
+      "nl": "Apple sluit deal van 8,5 miljard dollar met Micron voor Amerikaanse chips",
+      "en": "Apple signs 8.5 billion dollar deal with Micron for US-made chips"
+     },
+     "s": {
+      "nl": "Micron gaat vanaf 2028 in Virginia geheugenchips maken voor Apples eigen 5G-modems. Het aandeel Micron sprong bijna 8 procent omhoog.",
+      "en": "From 2028 Micron will make memory chips in Virginia for Apple's own 5G modems. Micron shares jumped almost 8 percent."
+     },
+     "i": {
+      "nl": "Meer vraag naar geavanceerde chips is gunstig voor ASML.",
+      "en": "More demand for advanced chips is good news for ASML."
+     },
+     "src": "Reuters",
+     "url": "https://au.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-4838631"
+    },
+    {
+     "h": {
+      "nl": "Wall Street veert op dankzij chipmakers, S&P 500 ruim een procent hoger",
+      "en": "Wall Street rebounds on chipmakers, S&P 500 up over one percent"
+     },
+     "s": {
+      "nl": "Na zware verliezen eerder deze week won de Nasdaq anderhalve procent, AMD ruim 9 procent. De tienjaarsrente liep wel op naar bijna 4,9 procent.",
+      "en": "After heavy losses earlier this week the Nasdaq gained 1.5 percent and AMD over 9 percent. The ten-year yield rose to nearly 4.9 percent."
+     },
+     "i": {
+      "nl": "Het Damrak kan vanochtend meeliften op het herstel.",
+      "en": "Amsterdam may ride the rebound this morning."
+     },
+     "src": "Eurasia Business News",
+     "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    },
+    {
+     "h": {
+      "nl": "Plan voor bijna gratis kinderopvang gaat naar de Tweede Kamer",
+      "en": "Plan for almost free childcare goes to parliament"
+     },
+     "s": {
+      "nl": "Vanaf 2029 vergoedt het Rijk 95,6 procent van de opvangkosten, ongeacht inkomen. De kinderopvangtoeslag verdwijnt, de kosten zijn 9 miljard per jaar.",
+      "en": "From 2029 the state covers 95.6 percent of childcare costs regardless of income. The allowance disappears, at 9 billion euros a year."
+     },
+     "i": {
+      "nl": "Werkende ouders krijgen het geld niet meer zelf, het gaat direct naar de opvang.",
+      "en": "Parents no longer receive the money; it goes straight to providers."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644112-na-jaren-discussie-gaat-plan-voor-bijna-gratis-kinderopvang-naar-de-tweede-kamer"
+    },
+    {
+     "h": {
+      "nl": "Nederland krijgt 720 miljoen euro uit Europees klimaatfonds",
+      "en": "Netherlands gets 720 million euros from EU climate fund"
+     },
+     "s": {
+      "nl": "Het geld gaat naar isolatie via het Warmtefonds, een sloopregeling voor fossiele auto's en fixteams voor kleine ondernemers.",
+      "en": "The money goes to insulation via the Heat Fund, a scrappage scheme for fossil cars and fix teams for small businesses."
+     },
+     "i": {
+      "nl": "Het moet de pijn verzachten van de CO2-heffing die vanaf 2028 ook huishoudens raakt.",
+      "en": "It should soften the CO2 levy that also hits households from 2028."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644171-nederland-krijgt-720-miljoen-euro-uit-europees-klimaatfonds-voor-energiebesparing"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Kabinet zet Belastingtelefoon met tegenzin in een Amerikaanse cloud",
+      "en": "Cabinet reluctantly moves tax helpline to a US cloud"
+     },
+     "s": {
+      "nl": "Vanaf 2028 draait de Belastingtelefoon bij een Amerikaanse clouddienst. Staatssecretaris Eerenberg ziet geen alternatief en wil de data dubbel versleutelen.",
+      "en": "From 2028 the tax helpline runs on a US cloud service. State secretary Eerenberg sees no alternative and plans double encryption."
+     },
+     "i": {
+      "nl": "Het debat over digitale soevereiniteit raakt ook klanten van Microsoft-partners.",
+      "en": "The digital sovereignty debate also affects customers of Microsoft partners."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644267-kabinet-brengt-belastingtelefoon-met-tegenzin-onder-bij-clouddienst-vs"
+    },
+    {
+     "h": {
+      "nl": "OpenAI claimt bewijs van wiskundig vermoeden van Beal",
+      "en": "OpenAI claims proof of Beal's conjecture"
+     },
+     "s": {
+      "nl": "Een intern model zou het probleem uit 1993 hebben opgelost, met een miljoenprijs. Een deel is machinaal gecontroleerd, wiskundigen moeten het nog toetsen.",
+      "en": "An internal model reportedly solved the 1993 problem carrying a million dollar prize. Part is machine-checked; mathematicians still need to review it."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Unite.AI",
+     "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/"
+    },
+    {
+     "h": {
+      "nl": "Anthropic: AI verhoogt productiviteit, maar nog niet de lonen",
+      "en": "Anthropic: AI lifts productivity, but not yet wages"
+     },
+     "s": {
+      "nl": "Volgens de Economic Index voegt AI jaarlijks 0,3 tot 1 procentpunt toe aan de Amerikaanse productiviteitsgroei. In lonen is dat nog niet terug te zien.",
+      "en": "Its Economic Index says AI adds 0.3 to 1 point a year to US productivity growth. That has not yet shown up in pay."
+     },
+     "i": {
+      "nl": "Sterk argument voor MKB-klanten die twijfelen over AI-investeringen.",
+      "en": "A strong argument for SME clients hesitant about AI investment."
+     },
+     "src": "Anthropic",
+     "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+    },
+    {
+     "h": {
+      "nl": "Gegevens van 148.000 klanten van VodafoneZiggo gestolen",
+      "en": "Data of 148,000 VodafoneZiggo customers stolen"
+     },
+     "s": {
+      "nl": "Via een hack bij vouchers-partner Frontwave lekten namen, mailadressen en soms telefoonnummers. Wachtwoorden en bankgegevens zijn volgens het bedrijf veilig.",
+      "en": "A hack at voucher partner Frontwave leaked names, emails and some phone numbers. Passwords and bank details are safe, the company says."
+     },
+     "i": {
+      "nl": "Klanten van Vodafone, Ziggo en hollandsnieuwe: pas op voor phishing.",
+      "en": "Vodafone, Ziggo and hollandsnieuwe customers: beware of phishing."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644175-gegevens-van-148-000-klanten-vodafoneziggo-op-straat-na-cyberaanval"
+    },
+    {
+     "h": {
+      "nl": "Anthropic, OpenAI en Meta ontmaskeren Russische wervingsoperatie",
+      "en": "Anthropic, OpenAI and Meta expose Russian recruiting operation"
+     },
+     "s": {
+      "nl": "Een Moskous bedrijf gebruikte AI om werkzoekers uit Afrika en Latijns-Amerika te lokken met beloftes over werk buiten de frontlinie. Accounts zijn geblokkeerd.",
+      "en": "A Moscow firm used AI to lure job seekers from Africa and Latin America with promises of non-combat work. Accounts have been banned."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Semafor",
+     "url": "https://www.semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Quinten Timber schiet Crystal Palace naar halve finale League Cup",
+      "en": "Quinten Timber fires Crystal Palace into League Cup semi-finals"
+     },
+     "s": {
+      "nl": "Met zijn eerste goal voor de club besliste Timber het duel met Sunderland, 1-0. Palace staat voor het eerst in vijftien jaar in een halve finale.",
+      "en": "With his first goal for the club Timber decided the game against Sunderland, 1-0. Palace reach their first semi-final in fifteen years."
+     },
+     "i": {
+      "nl": "Vanavond na Fleetwood tegen Everton volgt de loting.",
+      "en": "The draw follows Fleetwood v Everton tonight."
+     },
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048"
+    },
+    {
+     "h": {
+      "nl": "Jong Liverpool wint met 4-2 van Bournemouth en gaat ook door",
+      "en": "Young Liverpool beat Bournemouth 4-2 to advance too"
+     },
+     "s": {
+      "nl": "Zonder Isak, Wirtz en Szoboszlai scoorden McConnell, Nyoni en twee keer Muñoz. Liverpool en Manchester City staan al in de halve finales.",
+      "en": "Without Isak, Wirtz and Szoboszlai, McConnell, Nyoni and Muñoz twice scored. Liverpool and Manchester City are in the semis."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ESPN",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401932187"
+    },
+    {
+     "h": {
+      "nl": "Feyenoord wint eindelijk weer en treft Ajax in de beker",
+      "en": "Feyenoord finally win again and face Ajax in the cup"
+     },
+     "s": {
+      "nl": "Onder interim-trainer Sipke Hulshoff won Feyenoord met 3-0 bij GVVV. Daarmee kwam een einde aan elf duels zonder zege.",
+      "en": "Under interim coach Sipke Hulshoff, Feyenoord won 3-0 at GVVV, ending an eleven-game winless run."
+     },
+     "i": {
+      "nl": "In de achtste finales wacht de Klassieker in Amsterdam.",
+      "en": "A Klassieker in Amsterdam awaits in the last sixteen."
+     },
+     "src": "Voetbalzone",
+     "url": "https://www.voetbalzone.nl/nieuws/einde-beroerde-reeks-feyenoord-bekert-door-na-zege-op-gvvv-en-treft-ajax/blteae138831ac54cc7"
+    },
+    {
+     "h": {
+      "nl": "Shorttrackers Van 't Wout en Velzeboer sporters van het jaar",
+      "en": "Short trackers Van 't Wout and Velzeboer named athletes of the year"
+     },
+     "s": {
+      "nl": "Op het Sportgala won de shorttrackploeg ook als beste team en coach Kerstholt als coach. Chelsea-verdediger Veerle Buurman is het grootste talent.",
+      "en": "At the sports gala the short track relay also won team of the year and Kerstholt coach of the year. Chelsea defender Veerle Buurman is top talent."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/liveblog/2644227-van-t-wout-en-velzeboer-sportman-en-vrouw-van-het-jaar-shorttrackers-beste-sportploeg"
+    },
+    {
+     "h": {
+      "nl": "Handbalsters missen halve finale EK na nederlaag tegen Duitsland",
+      "en": "Dutch handball women miss Euro semi-finals after loss to Germany"
+     },
+     "s": {
+      "nl": "Oranje stond bij rust nog voor, maar verloor met 29-31. Bo van Wetering scoorde negen keer.",
+      "en": "The Dutch led at half-time but lost 29-31. Bo van Wetering scored nine goals."
+     },
+     "i": {
+      "nl": "Nederland speelt nog tegen Denemarken om de vijfde plaats.",
+      "en": "The Netherlands still play Denmark for fifth place."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644231-handbalsters-verliezen-felbevochten-duel-van-duitsland-en-lopen-halve-finales-ek-mis"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "EA fuseert met Saoedisch Savvy Games tot Savvy Entertainment",
+      "en": "EA merges with Saudi Savvy Games into Savvy Entertainment"
+     },
+     "s": {
+      "nl": "De maker van EA FC gaat samen met de eigenaar van Scopely en Niantic. EA-topman Andrew Wilson leidt het geheel, toezichthouders moeten nog instemmen.",
+      "en": "The EA FC maker joins the owner of Scopely and Niantic. EA chief Andrew Wilson will lead the group, pending regulatory approval."
+     },
+     "i": {
+      "nl": "EA zegt als eigen merk door te gaan, dus EA FC blijft voorlopig gewoon EA FC.",
+      "en": "EA says it will continue as its own brand, so EA FC stays EA FC for now."
+     },
+     "src": "Game Informer",
+     "url": "https://gameinformer.com/2026/12/16/electronic-arts-will-merge-with-saudi-owned-savvy-games-group-to-form-savvy"
+    },
+    {
+     "h": {
+      "nl": "Avengers: Doomsday en Dune: Part Three strijden om de bioscoopkas",
+      "en": "Avengers: Doomsday and Dune: Part Three battle at the box office"
+     },
+     "s": {
+      "nl": "Doomsday kan in de VS een openingsrecord van 300 tot 400 miljoen dollar halen. Dune mikt op zo'n 100 miljoen.",
+      "en": "Doomsday could set a US opening record of 300 to 400 million dollars. Dune aims for around 100 million."
+     },
+     "i": {
+      "nl": "Beide films draaien deze week ook in Nederland.",
+      "en": "Both films are also out in the Netherlands this week."
+     },
+     "src": "Forbes",
+     "url": "https://www.forbes.com/sites/timlammers/2026/12/14/avengers-doomsday-opening-box-office-projections-top-400-million-domestically/"
+    },
+    {
+     "h": {
+      "nl": "Fortnite start vandaag Winterfest en Doctor Doom neemt Reload over",
+      "en": "Fortnite starts Winterfest today as Doctor Doom takes over Reload"
+     },
+     "s": {
+      "nl": "In Reload verschijnt een nieuwe Marvel-map, Doomsday Island. Over cadeaus en skins voor Winterfest heeft Epic nog niets bevestigd.",
+      "en": "Reload gets a new Marvel map, Doomsday Island. Epic has not yet confirmed Winterfest gifts or skins."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Talkesport",
+     "url": "https://www.talkesport.com/news/fortnite/fortnite-winterfest-2026-start-date-doomsday-reload/"
+    },
+    {
+     "h": {
+      "nl": "Marathon krijgt in maart een gratis starterseditie",
+      "en": "Marathon gets a free starter edition in March"
+     },
+     "s": {
+      "nl": "Bungie maakt de shooter met de grote Evolved-update gratis te proberen. Spelers kunnen later overstappen naar de volledige game.",
+      "en": "Bungie will let players try the shooter for free with the big Evolved update, with an upgrade to the full game later."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Shacknews",
+     "url": "https://www.shacknews.com/article/151710/marathon-free-starter-edition-march-2027"
+    },
+    {
+     "h": {
+      "nl": "Langere versie van Del Toro's Frankenstein op 1 januari op Netflix",
+      "en": "Longer cut of Del Toro's Frankenstein on Netflix on January 1"
+     },
+     "s": {
+      "nl": "De director's cut duurt 158 minuten en bevat ruim acht minuten extra beeld, met commentaar van Del Toro.",
+      "en": "The director's cut runs 158 minutes with over eight minutes of extra footage and Del Toro's commentary."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/frankenstein-the-reborn-cut-netflix-release-date/"
+    }
+   ]
+  }
+ ]
+}
