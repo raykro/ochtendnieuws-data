@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-18",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Cubaanse leiders zouden de VS om hulp vragen om het land te verlaten",
+      "en": "Cuban leaders reportedly ask the US for help to leave the country"
+     },
+     "s": {
+      "nl": "Volgens Amerikaanse bronnen bood Washington leden van de top ballingschap in Turkije aan. Cuba mobiliseert juist reservisten, terwijl een Amerikaanse blokkade tot tekorten aan brandstof en medicijnen leidt.",
+      "en": "US sources say Washington offered senior officials exile in Turkey. Cuba is instead mobilising reservists while a US blockade causes fuel and medicine shortages."
+     },
+     "i": {
+      "nl": "Een escalatie raakt ook Curaçao en Aruba, die vlak bij de regio liggen.",
+      "en": "An escalation would also affect nearby Curaçao and Aruba."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644438-bronnen-in-vs-zeggen-dat-leiders-cuba-weg-willen-cuba-hamert-juist-op-defensie"
+    },
+    {
+     "h": {
+      "nl": "Congres veegt Trumps veto over de Epstein-dossiers van tafel",
+      "en": "Congress overrides Trump's veto on the Epstein files"
+     },
+     "s": {
+      "nl": "Het Huis stemde met 415 tegen 5, de Senaat met 98 tegen 1. Justitie moet meer stukken vrijgeven en slachtoffers kunnen naar de rechter als dat niet gebeurt.",
+      "en": "The House voted 415 to 5, the Senate 98 to 1. Justice must release more files, and victims can sue if it does not."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644399-politieke-nederlaag-voor-trump-congres-maakt-veto-over-epstein-files-ongedaan"
+    },
+    {
+     "h": {
+      "nl": "Tweede Kamer neemt na zestien uur debat eerste stikstofwet aan",
+      "en": "Dutch lower house passes first nitrogen law after a 16-hour debate"
+     },
+     "s": {
+      "nl": "De wet vervangt de huidige grenzen voor stikstofneerslag door uitstootdoelen voor landbouw, industrie en verkeer, te halen in 2035. BBB en JA21 stemden tegen.",
+      "en": "The law replaces deposition limits with emission targets for farming, industry and traffic by 2035. BBB and JA21 voted against."
+     },
+     "i": {
+      "nl": "Dit moet de vastgelopen vergunningverlening voor woningbouw en infrastructuur weer op gang helpen.",
+      "en": "This should help unblock permits for housing and infrastructure."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644424-eerste-stikstofwet-aangenomen-door-tweede-kamer-na-debat-van-ruim-16-uur"
+    },
+    {
+     "h": {
+      "nl": "Franse hoogste rechter wijst bezwaar van Marine Le Pen af",
+      "en": "France's top court rejects Marine Le Pen's challenge"
+     },
+     "s": {
+      "nl": "Haar beroep in de fraudezaak dient op 4 maart, een uitspraak volgt ongeveer een maand later. Dat is vlak voor de presidentsverkiezing van 18 april.",
+      "en": "Her appeal in the fraud case will be heard on 4 March, with a ruling about a month later, just before the 18 April presidential election."
+     },
+     "i": {
+      "nl": "De uitslag bepaalt mede de koers van Nederlands grootste buurland in de EU.",
+      "en": "The outcome shapes the course of a key EU neighbour."
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge"
+    },
+    {
+     "h": {
+      "nl": "Filipijnse Senaat zet vicepresident Sara Duterte af",
+      "en": "Philippine Senate removes Vice President Sara Duterte"
+     },
+     "s": {
+      "nl": "De Senaat stemde voor haar afzetting. Ze is de dochter van oud-president Rodrigo Duterte.",
+      "en": "The Senate voted to remove her. She is the daughter of former president Rodrigo Duterte."
+     },
+     "i": {
+      "nl": "Haar vader wordt in Den Haag vervolgd door het Internationaal Strafhof.",
+      "en": "Her father is being prosecuted by the International Criminal Court in The Hague."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644315-filipijnse-vicepresident-sara-duterte-afgezet-door-senaat"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Micron boekt recordkwartaal, toch zakt het aandeel nabeurs",
+      "en": "Micron posts record quarter, yet shares slide after hours"
+     },
+     "s": {
+      "nl": "De geheugenmaker haalde 63,6 miljard dollar omzet bij 87 procent brutomarge en mikt nu op 68 miljard. Beleggers vonden de vooruitblik op schaarste te mild, het aandeel zakte ruim 6 procent.",
+      "en": "The memory maker reported 63.6 billion dollars in revenue at an 87 percent margin and guides to 68 billion. Shares fell over 6 percent on a softer shortage outlook."
+     },
+     "i": {
+      "nl": "Goed nieuws voor ASML en ASM, die machines leveren aan geheugenmakers.",
+      "en": "Positive for ASML and ASM, which supply memory makers."
+     },
+     "src": "Micron",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+    },
+    {
+     "h": {
+      "nl": "Ziekenhuizen en Zilveren Kruis zonder contract, ook Alrijne in Leiderdorp onder druk",
+      "en": "Hospitals and Zilveren Kruis lack a contract, Alrijne in Leiderdorp also affected"
+     },
+     "s": {
+      "nl": "Amsterdam UMC en Radboudumc hebben nog geen afspraken voor 2027, waardoor patiënten mogelijk zelf moeten bijbetalen. Alrijne stopte eerder al met nieuwe verwijzingen door een budgetconflict.",
+      "en": "Amsterdam UMC and Radboudumc have no 2027 deal, so patients may have to pay part themselves. Alrijne earlier halted new referrals over a budget dispute."
+     },
+     "i": {
+      "nl": "Check voor 1 januari of jouw ziekenhuis is gecontracteerd door je verzekeraar.",
+      "en": "Check before 1 January whether your hospital is contracted by your insurer."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644417-ziekenhuizen-en-zilveren-kruis-komen-er-niet-uit-zorg-mogelijk-niet-meer-vergoed"
+    },
+    {
+     "h": {
+      "nl": "Wall Street springt omhoog op chips, Fed-bestuurder ziet meer renteverhogingen",
+      "en": "Wall Street jumps on chips as a Fed official sees more hikes"
+     },
+     "s": {
+      "nl": "De S&P 500 stond donderdag bijna 3 procent hoger, Nvidia tot 10 procent. Tegelijk verwacht Cleveland-Fed-president Hammack in 2027 nog enkele renteverhogingen.",
+      "en": "The S&P 500 rose nearly 3 percent Thursday, Nvidia up to 10 percent. Cleveland Fed president Hammack expects a few more hikes in 2027."
+     },
+     "i": {
+      "nl": "Een sterke dollar en hogere rente maken Amerikaans geld lenen duurder voor Nederlandse bedrijven.",
+      "en": "A strong dollar and higher rates raise borrowing costs for Dutch firms."
+     },
+     "src": "TheStreet",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+    },
+    {
+     "h": {
+      "nl": "Gemeentelijke woonlasten stijgen volgend jaar gemiddeld 5,5 procent",
+      "en": "Municipal housing charges rise 5.5 percent on average next year"
+     },
+     "s": {
+      "nl": "Huishoudens betalen fors meer aan onder meer ozb, afvalstoffenheffing en rioolheffing.",
+      "en": "Households will pay notably more in property tax, waste and sewage charges."
+     },
+     "i": {
+      "nl": "Kijk in januari je aanslag na, de verschillen per gemeente zijn groot.",
+      "en": "Check your bill in January, differences per municipality are large."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644323-gemeentelijke-woonlasten-fors-omhoog-gemiddelde-stijging-van-5-5-procent"
+    },
+    {
+     "h": {
+      "nl": "Inkomen van Nederlandse boeren en tuinders fors gedaald",
+      "en": "Income of Dutch farmers and growers falls sharply"
+     },
+     "s": {
+      "nl": "Het inkomen daalde dit jaar flink, met grote verschillen per sector.",
+      "en": "Incomes fell sharply this year, with big differences per sector."
+     },
+     "i": {
+      "nl": "Dat zet extra druk op boeren nu de nieuwe stikstofwet doelen voor 2035 vastlegt.",
+      "en": "Adds pressure as the new nitrogen law sets 2035 targets."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644400-inkomen-nederlandse-boeren-en-tuinders-fors-gedaald-verschillen-per-sector-groot"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "EU geeft TikTok recordboete van 1,9 miljard euro voor verslavend ontwerp",
+      "en": "EU fines TikTok a record 1.9 billion euros over addictive design"
+     },
+     "s": {
+      "nl": "TikTok moet oneindig scrollen en autoplay uitzetten en minderjarigen 's nachts weren. Het bedrijf gaat in beroep.",
+      "en": "TikTok must drop infinite scroll and autoplay and block minors at night. The company will appeal."
+     },
+     "i": {
+      "nl": "Ook Nederlandse jongeren krijgen straks een minder verslavende app.",
+      "en": "Dutch teens will also get a less addictive app."
+     },
+     "src": "PBS",
+     "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling"
+    },
+    {
+     "h": {
+      "nl": "Minister Lutnick fel ondervraagd over gelekte Nvidia-chips naar China",
+      "en": "Commerce Secretary Lutnick grilled over Nvidia chips leaking to China"
+     },
+     "s": {
+      "nl": "Senatoren van beide partijen vragen waarom smokkelonderzoek zo traag ging. Lutnick ontkent alles en zegt dat zakenvrouw Alice Huang binnenkort wordt aangeklaagd.",
+      "en": "Senators from both parties asked why smuggling probes stalled. Lutnick denies wrongdoing and says businesswoman Alice Huang will soon be indicted."
+     },
+     "i": {
+      "nl": "Strengere exportregels kunnen ook ASML-leveringen aan China raken.",
+      "en": "Tighter export rules could also hit ASML shipments to China."
+     },
+     "src": "PBS",
+     "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china"
+    },
+    {
+     "h": {
+      "nl": "Anthropic praat over 17 miljard dollar aan leningen voor Nvidia-chips",
+      "en": "Anthropic in talks on 17 billion dollars of debt for Nvidia chips"
+     },
+     "s": {
+      "nl": "Goldman Sachs, Apollo en Blackstone zitten aan tafel, de deal valt waarschijnlijk begin volgend jaar.",
+      "en": "Goldman Sachs, Apollo and Blackstone are in talks, with a deal likely early next year."
+     },
+     "i": {
+      "nl": "Meer rekenkracht betekent ruimere capaciteit voor Claude, ook voor MKB-klanten.",
+      "en": "More compute means more Claude capacity, also for small businesses."
+     },
+     "src": "Reuters",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/goldman-apollo-in-talks-for-anthropic039s-17-billion-chip-financing-bloomberg-news-reports"
+    },
+    {
+     "h": {
+      "nl": "Aantal datalekken schiet omhoog door AI, ruim 500 in een week",
+      "en": "Data breaches surge due to AI, over 500 in one week"
+     },
+     "s": {
+      "nl": "Het aantal gemelde datalekken in Nederland stijgt sterk, en AI speelt daarbij een grote rol.",
+      "en": "Reported data breaches in the Netherlands are rising sharply, with AI playing a major role."
+     },
+     "i": {
+      "nl": "Goed AI-beleid en training worden een harde eis voor het MKB.",
+      "en": "Sound AI policy and training become a must for small firms."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644306-aantal-datalekken-schiet-omhoog-door-ai-ruim-500-in-een-week"
+    },
+    {
+     "h": {
+      "nl": "Google betaalt 1 miljard dollar boete om Gemini bij kinderen",
+      "en": "Google pays 1 billion dollar fine over Gemini and children"
+     },
+     "s": {
+      "nl": "De FTC stelde dat Gemini standaard aanstond voor kinderen onder de 13. Scholen en ouders kunnen AI in Search en Gemini straks uitzetten.",
+      "en": "The FTC said Gemini was on by default for under-13s. Schools and parents will be able to turn AI off in Search and Gemini."
+     },
+     "i": {
+      "nl": "Ook Nederlandse scholen letten scherper op AI-functies in hun software.",
+      "en": "Dutch schools are also watching AI features more closely."
+     },
+     "src": "PC Gamer",
+     "url": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Twente stoot direct door naar achtste finales Conference League",
+      "en": "Twente go straight into Conference League last 16"
+     },
+     "s": {
+      "nl": "Kurowski kopte de winnende 1-0 tegen Kairat binnen. Door de nederlaag van Ajax schoof Twente de top acht in.",
+      "en": "Kurowski headed the 1-0 winner against Kairat. Ajax's defeat lifted Twente into the top eight."
+     },
+     "i": {
+      "nl": "Twente slaat de play-offs in februari over.",
+      "en": "Twente skip the February play-offs."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/17/fc-twente-beat-kairat-reach-conference-league-last-16-dramatic-final-night"
+    },
+    {
+     "h": {
+      "nl": "Ajax geeft voorsprong weg en verliest laat van Getafe",
+      "en": "Ajax throw away lead and lose late to Getafe"
+     },
+     "s": {
+      "nl": "Bouwman scoorde, maar Getafe won in de slotfase met 2-1. Ajax mist de top acht.",
+      "en": "Bouwman scored, but Getafe won 2-1 late on. Ajax miss the top eight."
+     },
+     "i": {
+      "nl": "Ajax moet in februari via de tussenronde.",
+      "en": "Ajax face a play-off round in February."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/17/ajax-miss-uefa-conference-league-top-eight-late-home-defeat-getafe"
+    },
+    {
+     "h": {
+      "nl": "Everton walst over Fleetwood en treft City in halve finale League Cup",
+      "en": "Everton thrash Fleetwood and draw City in League Cup semis"
+     },
+     "s": {
+      "nl": "Everton won met 4-0, Barry scoorde twee keer. In de andere halve finale speelt Liverpool tegen Crystal Palace van Quinten Timber.",
+      "en": "Everton won 4-0 with two from Barry. Liverpool face Quinten Timber's Crystal Palace in the other semi."
+     },
+     "i": {
+      "nl": "Timber kan met Palace naar Wembley.",
+      "en": "Timber could reach Wembley with Palace."
+     },
+     "src": "Malay Mail",
+     "url": "https://www.malaymail.com/news/sports/2026/12/18/everton-dare-to-dream-again-after-four-goal-rout-ends-fleetwoods-league-cup-fairytale/247619"
+    },
+    {
+     "h": {
+      "nl": "Van Dijk twijfelgeval voor topper tegen Tottenham",
+      "en": "Van Dijk a doubt for Tottenham clash"
+     },
+     "s": {
+      "nl": "De aanvoerder mist al drie duels met een knieblessure. Liverpool staat vierde en ontvangt zaterdag het Tottenham van De Zerbi.",
+      "en": "The captain has missed three games with a knee problem. Fourth-placed Liverpool host De Zerbi's Tottenham on Saturday."
+     },
+     "i": {
+      "nl": "Slecht nieuws voor Oranje als de blessure lang duurt.",
+      "en": "Bad news for the Dutch team if it lingers."
+     },
+     "src": "The False 9",
+     "url": "https://thefalse9.com/2026/12/liverpool-vs-tottenham-lineups-team-news-van-dijk-tonali-19-december.html"
+    },
+    {
+     "h": {
+      "nl": "Wattimena wint soepel op het WK darts",
+      "en": "Wattimena eases through at World Darts Championship"
+     },
+     "s": {
+      "nl": "Jermaine Wattimena versloeg Jesús Salate met 3-0 en treft in de tweede ronde Ricky Evans.",
+      "en": "Jermaine Wattimena beat Jesús Salate 3-0 and meets Ricky Evans in round two."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Dartsnieuws",
+     "url": "https://dartsnieuws.com/pdc/live-wk-darts-wattimena-treft-argentijn-price-wil-statement-maken-en-evans-brengt-kerstsfeer-naar-ally-pally"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Avengers: Doomsday breekt record met 72 miljoen dollar aan voorpremières",
+      "en": "Avengers: Doomsday breaks record with 72 million dollars in previews"
+     },
+     "s": {
+      "nl": "Dat is de beste previewavond ooit in de VS. Wereldwijd haalde de film op dag één al 101 miljoen dollar buiten Amerika.",
+      "en": "It is the best US preview night ever. Internationally it took 101 million dollars on day one."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Yahoo / Deadline",
+     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/avengers-doomsday-conquers-time-preview-044824576.html"
+    },
+    {
+     "h": {
+      "nl": "Dune: Part Three start sterk ondanks wisselende recensies",
+      "en": "Dune: Part Three opens strong despite mixed reviews"
+     },
+     "s": {
+      "nl": "De slotfilm van Villeneuve haalde 19 miljoen dollar aan voorpremières, vergelijkbaar met Top Gun: Maverick. Critici zijn verdeeld.",
+      "en": "Villeneuve's finale took 19 million dollars in previews, similar to Top Gun: Maverick. Critics are divided."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/dune-part-three-opens-to-the-lowest-rotten-tomatoes-score-of-the-trilogy-but-eyes-a-record-box-office-debut-despite-avengers-doomsday-clash"
+    },
+    {
+     "h": {
+      "nl": "Steam Winter Sale loopt tot 4 januari, met nieuwe Hall of Fame-prijs",
+      "en": "Steam Winter Sale runs until 4 January with new Hall of Fame award"
+     },
+     "s": {
+      "nl": "Spelers kiezen daarnaast de beste game van het afgelopen decennium uit eerdere winnaars.",
+      "en": "Players also vote for the best game of the past decade among previous winners."
+     },
+     "i": {
+      "nl": "De uitverkoop eindigt op 4 januari om 19:00 Nederlandse tijd.",
+      "en": "The sale ends 4 January at 19:00 Dutch time."
+     },
+     "src": "The Loadout",
+     "url": "https://theloadout.com/steam-winter-sale-2026-dates-hall-of-fame"
+    },
+    {
+     "h": {
+      "nl": "Squadron 42 krijgt eindelijk releasedatum: 30 juni 2027",
+      "en": "Squadron 42 finally gets a release date: 30 June 2027"
+     },
+     "s": {
+      "nl": "De singleplayercampagne van Star Citizen komt vijftien jaar na de aankondiging uit, ook op Steam.",
+      "en": "Star Citizen's single-player campaign arrives fifteen years after its announcement, also on Steam."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Massively OP",
+     "url": "https://massivelyop.com/2026/12/16/squadron-42-officially-ties-down-a-release-date-of-june-30-2027-heres-the-new-trailer/"
+    },
+    {
+     "h": {
+      "nl": "GameMaker ontslaat personeel en gaat verder met kleinere ploeg",
+      "en": "GameMaker lays off staff and moves on with a smaller team"
+     },
+     "s": {
+      "nl": "Het bedrijf achter de populaire game-engine past zijn verdienmodel aan voor een gezondere toekomst.",
+      "en": "The company behind the popular game engine is changing its business model for a sustainable future."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Shacknews",
+     "url": "https://www.shacknews.com/article/151703/gamemaker-announces-layoffs-and-restructuring"
+    }
+   ]
+  }
+ ]
+}
