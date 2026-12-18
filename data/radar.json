@@ -1,30 +1,14 @@
 {
  "dateIso": "2026-12-18",
- "updated": "07:30",
+ "updated": "12:20",
  "items": [
-  {
-   "nl": "<b>Vandaag</b> WK darts gaat verder in Londen, Wattimena wacht Ricky Evans",
-   "en": "<b>Today</b> World Darts continues in London, Wattimena awaits Ricky Evans"
-  },
-  {
-   "nl": "<b>Za 16:00</b> Manchester City tegen Hull City",
-   "en": "<b>Sat 16:00</b> Manchester City v Hull City"
-  },
-  {
-   "nl": "<b>Za 18:30</b> Liverpool tegen Tottenham, Van Dijk twijfelachtig",
-   "en": "<b>Sat 18:30</b> Liverpool v Tottenham, Van Dijk a doubt"
-  },
-  {
-   "nl": "<b>Zo 17:30</b> Koploper Arsenal tegen Manchester United",
-   "en": "<b>Sun 17:30</b> Leaders Arsenal v Manchester United"
-  },
-  {
-   "nl": "<b>Ma 21:00</b> Chelsea tegen Aston Villa",
-   "en": "<b>Mon 21:00</b> Chelsea v Aston Villa"
-  },
-  {
-   "nl": "<b>4 januari</b> Einde Steam Winter Sale",
-   "en": "<b>4 January</b> Steam Winter Sale ends"
-  }
+  {"nl": "<b>Net binnen</b> Kamer steunt inkomensafhankelijke eigen bijdrage voor hulp aan huis", "en": "<b>Just in</b> Dutch MPs back income-based fee for home help"},
+  {"nl": "<b>Net binnen</b> Moskee Enschede stelt bouwceremonie uit om aangekondigde demonstraties", "en": "<b>Just in</b> Enschede mosque postpones building ceremony over planned protests"},
+  {"nl": "<b>Net binnen</b> Miljoenen Nigerianen zonder stroom door landelijke storing", "en": "<b>Just in</b> Millions in Nigeria without power after nationwide outage"},
+  {"nl": "<b>Vandaag</b> WK darts gaat verder in Londen, Wattimena wacht Ricky Evans", "en": "<b>Today</b> World Darts continues in London, Wattimena awaits Ricky Evans"},
+  {"nl": "<b>Za 16:00</b> Manchester City tegen Hull City", "en": "<b>Sat 16:00</b> Manchester City v Hull City"},
+  {"nl": "<b>Za 18:30</b> Liverpool tegen Tottenham, Van Dijk twijfelachtig", "en": "<b>Sat 18:30</b> Liverpool v Tottenham, Van Dijk a doubt"},
+  {"nl": "<b>Zo 17:30</b> Koploper Arsenal tegen Manchester United", "en": "<b>Sun 17:30</b> Leaders Arsenal v Manchester United"},
+  {"nl": "<b>Ma 21:00</b> Chelsea tegen Aston Villa", "en": "<b>Mon 21:00</b> Chelsea v Aston Villa"}
  ]
 }
