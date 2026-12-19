@@ -1,14 +1,34 @@
 {
- "dateIso": "2026-12-18",
- "updated": "17:44",
+ "dateIso": "2026-12-19",
+ "updated": "07:30",
  "items": [
-  {"nl": "<b>Net binnen</b> NCTV: meer geweld onder extreemrechts, dreigingsniveau blijft 4", "en": "<b>Just in</b> Dutch terror agency sees rising far-right violence, threat level stays 4"},
-  {"nl": "<b>Net binnen</b> Jetten betreurt verhuizing hoofdkantoor Boskalis naar Luxemburg", "en": "<b>Just in</b> PM Jetten regrets Boskalis moving its head office to Luxembourg"},
-  {"nl": "<b>Net binnen</b> Duitse Bundesrat wil onderzoek naar verbod op AfD", "en": "<b>Just in</b> German Bundesrat backs probe into banning the AfD"},
-  {"nl": "<b>Net binnen</b> Zeker 14 doden bij scheepsramp met migranten bij Lampedusa", "en": "<b>Just in</b> At least 14 dead as migrant boat sinks off Lampedusa"},
-  {"nl": "<b>Vanavond 20:00</b> Rob Trip presenteert voor het laatst het NOS Journaal", "en": "<b>Tonight 20:00</b> Rob Trip hosts his final NOS evening news"},
-  {"nl": "<b>Za 16:00</b> Manchester City tegen Hull City", "en": "<b>Sat 16:00</b> Manchester City v Hull City"},
-  {"nl": "<b>Za 18:30</b> Liverpool tegen Tottenham, Van Dijk twijfelachtig", "en": "<b>Sat 18:30</b> Liverpool v Tottenham, Van Dijk a doubt"},
-  {"nl": "<b>Zo 17:30</b> Koploper Arsenal tegen Manchester United", "en": "<b>Sun 17:30</b> Leaders Arsenal v Manchester United"}
+  {
+   "nl": "<b>Vandaag 16:30</b> Eredivisie: Excelsior tegen AZ, om 21:00 Utrecht tegen Heerenveen",
+   "en": "<b>Today 16:30</b> Eredivisie: Excelsior v AZ, Utrecht v Heerenveen at 21:00"
+  },
+  {
+   "nl": "<b>Vandaag 16:00</b> Manchester City tegen Hull City",
+   "en": "<b>Today 16:00</b> Manchester City v Hull City"
+  },
+  {
+   "nl": "<b>Vandaag 18:30</b> Liverpool tegen Tottenham, Van Dijk twijfelachtig",
+   "en": "<b>Today 18:30</b> Liverpool v Tottenham, Van Dijk a doubt"
+  },
+  {
+   "nl": "<b>Zo 17:30</b> Koploper Arsenal tegen Manchester United",
+   "en": "<b>Sun 17:30</b> Leaders Arsenal v Manchester United"
+  },
+  {
+   "nl": "<b>Ma 21:00</b> Chelsea tegen Aston Villa",
+   "en": "<b>Mon 21:00</b> Chelsea v Aston Villa"
+  },
+  {
+   "nl": "<b>Ma</b> Anthropic treedt toe tot de Nasdaq-100",
+   "en": "<b>Mon</b> Anthropic joins the Nasdaq-100"
+  },
+  {
+   "nl": "<b>Do 24 dec</b> Beoogde start kerstbestand in Oekraïne",
+   "en": "<b>Thu 24 Dec</b> Planned start of Ukraine holiday truce"
+  }
  ]
 }

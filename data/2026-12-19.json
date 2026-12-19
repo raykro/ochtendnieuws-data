@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-19",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Zelensky wil na de feestdagen nieuwe vredesgesprekken in Abu Dhabi",
+      "en": "Zelensky wants new peace talks in Abu Dhabi after the holidays"
+     },
+     "s": {
+      "nl": "Oekraïne steunt een kerstbestand en stelt een nieuwe ronde met Rusland en de VS voor in de Emiraten. Volgens Zelensky stelt Poetin een ontmoeting steeds uit.",
+      "en": "Ukraine backs a holiday truce and proposes a new round with Russia and the US in the UAE. Zelensky says Putin keeps postponing a meeting."
+     },
+     "i": {
+      "nl": "Nederland blijft een van de grootste militaire steunpilaren van Oekraïne.",
+      "en": "The Netherlands remains one of Ukraine's main military backers."
+     },
+     "src": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93411"
+    },
+    {
+     "h": {
+      "nl": "Nederland wil onderhoud van Oekraïense F-16's deels overnemen van België",
+      "en": "Netherlands wants to take over part of Ukrainian F-16 maintenance from Belgium"
+     },
+     "s": {
+      "nl": "Bij het Belgische Sabena staan ruim twintig toestellen in de wacht. Er vliegen minder dan tien F-16's in Oekraïne, Woensdrecht kan vanaf het voorjaar helpen.",
+      "en": "More than twenty jets are waiting at Belgium's Sabena. Fewer than ten F-16s are flying in Ukraine; Woensdrecht could help from spring."
+     },
+     "i": {
+      "nl": "Minister Yesilgöz bekijkt dit samen met Nederlandse bedrijven.",
+      "en": "Defence minister Yesilgöz is exploring this with Dutch companies."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644581-nederland-wil-deel-onderhoud-oekraiense-f-16-s-overnemen-vanwege-achterstand-in-belgie"
+    },
+    {
+     "h": {
+      "nl": "Luigi Mangione krijgt ruim 35 jaar cel voor moord op verzekeringsbaas",
+      "en": "Luigi Mangione gets over 35 years for killing insurance executive"
+     },
+     "s": {
+      "nl": "De federale rechter in New York legde 35 jaar en 5 maanden op, de aanklager eiste levenslang. In februari volgt nog een proces van de staat New York.",
+      "en": "A federal judge in New York imposed 35 years and 5 months; prosecutors sought life. A New York state trial follows in February."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644574-luigi-mangione-28-veroordeeld-tot-ruim-35-jaar-voor-doden-verzekeringsbaas"
+    },
+    {
+     "h": {
+      "nl": "Franse regering drukt begroting door zonder parlementaire meerderheid",
+      "en": "French government pushes budget through without a majority"
+     },
+     "s": {
+      "nl": "Premier Lecornu overleefde veertien moties van wantrouwen en gebruikte zeven keer artikel 49.3. Frankrijk wil 58 miljard euro besparen.",
+      "en": "PM Lecornu survived fourteen no-confidence votes and used Article 49.3 seven times. France aims to save 58 billion euros."
+     },
+     "i": {
+      "nl": "Een stabieler Frankrijk is goed nieuws voor de euro en de Nederlandse export.",
+      "en": "A more stable France is good news for the euro and Dutch exports."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644588-franse-regering-krijgt-begroting-rond-zonder-parlementaire-meerderheid"
+    },
+    {
+     "h": {
+      "nl": "Minstens 21 doden bij aardverschuiving in Peru door extreme El Niño",
+      "en": "At least 21 dead in Peru landslide amid extreme El Niño"
+     },
+     "s": {
+      "nl": "Zware regen veroorzaakte de ramp in de Andes, vijftien mensen worden vermist. De VN verwacht dat El Niño tot en met maart aanhoudt.",
+      "en": "Heavy rain triggered the disaster in the Andes; fifteen people are missing. The UN expects El Niño to last through March."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644559-21-doden-bij-aardverschuiving-in-peru-tijdens-ongekend-zware-el-nino"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Wall Street sluit sterke week af, Apple stijgt op chipdeal met Micron",
+      "en": "Wall Street ends strong week, Apple rises on Micron chip deal"
+     },
+     "s": {
+      "nl": "De Nasdaq won vrijdag bijna 2 procent en ruim 5 procent op weekbasis. Apple sloot een geheugendeal van 8,5 miljard dollar, Micron zelf zakte 6 procent.",
+      "en": "The Nasdaq gained almost 2 percent Friday and over 5 percent for the week. Apple signed an 8.5 billion dollar memory deal; Micron fell 6 percent."
+     },
+     "i": {
+      "nl": "Goed nieuws voor ASML en ASMI, die leunen op de vraag naar geheugenchips.",
+      "en": "Good news for ASML and ASMI, which rely on memory chip demand."
+     },
+     "src": "Motley Fool",
+     "url": "https://fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement"
+    },
+    {
+     "h": {
+      "nl": "Baggeraar Boskalis vertrekt na 116 jaar uit Nederland",
+      "en": "Dredger Boskalis leaves the Netherlands after 116 years"
+     },
+     "s": {
+      "nl": "Het bedrijf verhuist zijn hoofdkantoor naar Luxemburg. Premier Jetten zegt dat de politiek te lang te weinig heeft gedaan.",
+      "en": "The company is moving its head office to Luxembourg. PM Jetten says politics did too little for too long."
+     },
+     "i": {
+      "nl": "Opnieuw een klap voor het Nederlandse vestigingsklimaat.",
+      "en": "Another blow to the Dutch business climate."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644474-baggeraar-boskalis-vertrekt-na-116-jaar-uit-nederland"
+    },
+    {
+     "h": {
+      "nl": "DNB: economie groeit harder dan verwacht ondanks energiecrisis",
+      "en": "Dutch central bank: economy grows faster than expected despite energy crisis"
+     },
+     "s": {
+      "nl": "De Nederlandsche Bank ziet hogere groei dan eerder verwacht. De hoge energieprijzen drukken minder op de economie dan gevreesd.",
+      "en": "The Dutch central bank raised its growth forecast. High energy prices weigh less on the economy than feared."
+     },
+     "i": {
+      "nl": "Meer groei betekent een krappe arbeidsmarkt, ook voor het MKB.",
+      "en": "More growth means a tight labour market, also for small businesses."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644485-economie-trekt-zich-weinig-aan-van-energiecrisis-hogere-groei-dan-verwacht"
+    },
+    {
+     "h": {
+      "nl": "Advies aan Hoge Raad: Shell hoeft uitstoot niet met vast percentage te verlagen",
+      "en": "Advice to Dutch Supreme Court: Shell need not cut emissions by fixed percentage"
+     },
+     "s": {
+      "nl": "De advocaat-generaal adviseert de Hoge Raad in de klimaatzaak van Milieudefensie. Een verplicht reductiepercentage is volgens het advies niet nodig.",
+      "en": "The advocate general advises the Supreme Court in the climate case brought by Milieudefensie. The advice sees no need for a mandatory reduction percentage."
+     },
+     "i": {
+      "nl": "De uitspraak volgt later en is bepalend voor klimaatzaken tegen bedrijven.",
+      "en": "The ruling follows later and will shape climate cases against companies."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644484-advies-aan-hoge-raad-shell-hoeft-uitstoot-niet-met-verplicht-percentage-terug-te-dringen"
+    },
+    {
+     "h": {
+      "nl": "Nike zakt verder weg, omzet in China daalt bijna een derde",
+      "en": "Nike slides further, China sales drop almost a third"
+     },
+     "s": {
+      "nl": "De omzet van Nike daalde 11 procent, in China zelfs 29 procent. Beleggers twijfelen aan het herstelplan.",
+      "en": "Nike revenue fell 11 percent, and 29 percent in China. Investors doubt the turnaround plan."
+     },
+     "i": {
+      "nl": "Nike heeft zijn Europese hoofdkantoor in Hilversum.",
+      "en": "Nike has its European headquarters in Hilversum."
+     },
+     "src": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-nike-falls-as-revenue-and-eps-continue-to-slide/"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Anthropic voor het eerst meer dan 2 biljoen dollar waard",
+      "en": "Anthropic tops 2 trillion dollars in market value for the first time"
+     },
+     "s": {
+      "nl": "Het aandeel steeg vrijdag bijna 13 procent naar een record. Maandag treedt Anthropic toe tot de Nasdaq-100.",
+      "en": "The stock rose almost 13 percent Friday to a record. On Monday Anthropic joins the Nasdaq-100."
+     },
+     "i": {
+      "nl": "AI-bedrijven worden steeds bepalender voor Nederlandse pensioenbeleggingen.",
+      "en": "AI firms increasingly drive Dutch pension fund returns."
+     },
+     "src": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/anthropic-market-cap-tops-2-trillion-as-stock-soars-to-record-high-221009618.html"
+    },
+    {
+     "h": {
+      "nl": "Groei van betaalde Copilot-licenties bij Microsoft valt sterk terug",
+      "en": "Growth in paid Microsoft Copilot seats slows sharply"
+     },
+     "s": {
+      "nl": "Microsoft had eind september zo'n 38 miljoen betaalde Copilot-plekken. Er kwamen er vijf miljoen bij, tegen dertien miljoen het kwartaal ervoor.",
+      "en": "Microsoft had about 38 million paid Copilot seats at end-September. It added five million, versus thirteen million the quarter before."
+     },
+     "i": {
+      "nl": "Voor Microsoft-partners: klanten willen eerst bewezen rendement zien.",
+      "en": "For Microsoft partners: customers want proven returns first."
+     },
+     "src": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-copilot-reportedly-38-million-155124042.html"
+    },
+    {
+     "h": {
+      "nl": "Buitenlandse hackers stelen onderzoeksgegevens van TU Delft",
+      "en": "Foreign hackers steal research data from TU Delft"
+     },
+     "s": {
+      "nl": "Volgens de universiteit zit een ander land achter de aanval. Daarbij zijn onderzoeksgegevens buitgemaakt.",
+      "en": "The university says another country is behind the attack. Research data was taken."
+     },
+     "i": {
+      "nl": "Kennisinstellingen zijn een groeiend doelwit van staatshackers.",
+      "en": "Knowledge institutions are a growing target for state hackers."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644451-hackers-van-ander-land-maakten-onderzoeksgegevens-tu-delft-buit"
+    },
+    {
+     "h": {
+      "nl": "Gegevens van 600.000 Belgen gestolen bij hack op belastingdienst",
+      "en": "Data of 600,000 Belgians stolen in tax authority hack"
+     },
+     "s": {
+      "nl": "Het gaat vooral om namen en postcodes, bij 27.000 mensen ook adressen en rekeningnummers. Oplichters kunnen die gebruiken voor gerichte fraude.",
+      "en": "Mostly names and postcodes, and for 27,000 people also addresses and account numbers. Scammers can use these for targeted fraud."
+     },
+     "i": {
+      "nl": "Ook in Nederland meldt de AP meer dan 500 datalekken per week.",
+      "en": "In the Netherlands the privacy watchdog also logs over 500 breaches a week."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644567-gegevens-van-600-000-belgen-gestolen-na-hack-bij-belgische-belastingdienst"
+    },
+    {
+     "h": {
+      "nl": "OpenAI's nieuwe model zou pincodes raden uit video's, test valt gemengd uit",
+      "en": "OpenAI's new model said to guess PINs from video, tests mixed"
+     },
+     "s": {
+      "nl": "Een klein experiment suggereerde dat GPT-6.3 Astra pincodes afleidt uit duimbewegingen. Tests van The Verge leverden wisselende resultaten op.",
+      "en": "A small experiment suggested GPT-6.3 Astra infers PINs from thumb movements. The Verge's own tests were mixed."
+     },
+     "i": {
+      "nl": "Een reden om in klantadviezen privacy bij camerabeelden mee te nemen.",
+      "en": "A reason to include video privacy in client AI advice."
+     },
+     "src": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Manchester United dreigt met kerst laatste te staan, zondag naar Arsenal",
+      "en": "Manchester United risk being bottom at Christmas, visit Arsenal Sunday"
+     },
+     "s": {
+      "nl": "United staat negentiende in de Premier League. Coach Pochettino twijfelt nog over De Ligt, Martínez en Cunha.",
+      "en": "United are nineteenth in the Premier League. Coach Pochettino is still assessing De Ligt, Martínez and Cunha."
+     },
+     "i": {
+      "nl": "Matthijs de Ligt is mogelijk terug voor de topper.",
+      "en": "Matthijs de Ligt may return for the big game."
+     },
+     "src": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/articles/every-word-mauricio-pochettino-pre-103500011.html"
+    },
+    {
+     "h": {
+      "nl": "Van Gerwen wint ondanks ontstoken oog op het WK darts",
+      "en": "Van Gerwen wins despite infected eye at the World Darts Championship"
+     },
+     "s": {
+      "nl": "Hij versloeg de Portugees Marques met 3-0, al was het spannender dan de cijfers zeggen. Fallon Sherrock ging er al uit.",
+      "en": "He beat Portugal's Marques 3-0, closer than the score suggests. Fallon Sherrock is already out."
+     },
+     "i": {
+      "nl": "In de tweede ronde wacht de Ier Keane Barry.",
+      "en": "Ireland's Keane Barry awaits in round two."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644585-van-gerwen-ondanks-ontstoken-oog-langs-portugees-marques-op-wk-alles-werd-wazig"
+    },
+    {
+     "h": {
+      "nl": "Datalek bij KNVB, apps van sportbonden lagen plat",
+      "en": "Data breach at Dutch FA, sports federation apps went down"
+     },
+     "s": {
+      "nl": "Een leverancier van de KNVB werd getroffen door een cyberincident. Ook Sportlink lag eruit, waardoor amateurwedstrijden werden afgelast.",
+      "en": "A KNVB supplier was hit by a cyber incident. Sportlink was also down, forcing amateur matches to be called off."
+     },
+     "i": {
+      "nl": "De KNVB heeft 1,2 miljoen leden, wees alert op nepberichten.",
+      "en": "The KNVB has 1.2 million members; watch out for phishing."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644556-datalek-bij-knvb-apps-van-sportbonden-lagen-plat-door-cyberincident"
+    },
+    {
+     "h": {
+      "nl": "Handbalsters verliezen van Denemarken en eindigen als zesde op het EK",
+      "en": "Dutch women's handball team loses to Denmark, finishes sixth at Euros"
+     },
+     "s": {
+      "nl": "Oranje eindigt net als vorige keer op de zesde plaats. Bondscoach Signell ziet potentie, maar mist ervaren tophandbalsters.",
+      "en": "The Netherlands finish sixth again. Coach Signell sees potential but lacks experienced top players."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644536-handbalsters-verliezen-van-denemarken-en-eindigen-opnieuw-als-zesde-op-ek"
+    },
+    {
+     "h": {
+      "nl": "Heracles gaat met elf punten voorsprong de winterstop in",
+      "en": "Heracles go into winter break eleven points clear"
+     },
+     "s": {
+      "nl": "De koploper van de Keuken Kampioen Divisie won met 3-0 bij De Graafschap. Nummer twee NAC versloeg Roda JC.",
+      "en": "The second-tier leaders won 3-0 at De Graafschap. Second-placed NAC beat Roda JC."
+     },
+     "i": {
+      "nl": "De nummers een en twee promoveren rechtstreeks naar de Eredivisie.",
+      "en": "The top two are promoted directly to the Eredivisie."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644570-koploper-heracles-zonder-zorgen-de-kerst-in-ook-nummer-twee-nac-wint"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Avengers: Doomsday op koers voor grootste openingsweekend ooit",
+      "en": "Avengers: Doomsday on track for biggest opening weekend ever"
+     },
+     "s": {
+      "nl": "Na de recordvoorpremières verwacht Deadline 360 tot 380 miljoen dollar in de VS. Dune: Part Three opent op flinke afstand.",
+      "en": "After record previews, Deadline expects 360 to 380 million dollars in the US. Dune: Part Three opens far behind."
+     },
+     "i": {
+      "nl": "De film draait ook in de Nederlandse bioscopen.",
+      "en": "The film is also showing in Dutch cinemas."
+     },
+     "src": "Deadline",
+     "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+    },
+    {
+     "h": {
+      "nl": "Vervolg op 007 First Light officieel in ontwikkeling",
+      "en": "Sequel to 007 First Light officially in development"
+     },
+     "s": {
+      "nl": "IO Interactive en Amazon MGM bevestigen een tweede Bond-game. Het eerste deel verkocht ruim vijf miljoen exemplaren.",
+      "en": "IO Interactive and Amazon MGM confirm a second Bond game. The first sold over five million copies."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Dark Horizons",
+     "url": "https://www.darkhorizons.com/007-first-light-sequel-in-development/"
+    },
+    {
+     "h": {
+      "nl": "GTA 6 grote winnaar bij Game of the Year-verkiezing van PlayStation",
+      "en": "GTA 6 sweeps PlayStation Blog Game of the Year awards"
+     },
+     "s": {
+      "nl": "Spelers kozen GTA 6 tot beste PS5-game, beste verhaal en mooiste graphics. Rockstar werd studio van het jaar.",
+      "en": "Players named GTA 6 best PS5 game, best story and best graphics. Rockstar was studio of the year."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "PlayStation Blog",
+     "url": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners"
+    },
+    {
+     "h": {
+      "nl": "Fortnite Winterfest loopt tot 8 januari met veertien gratis cadeaus",
+      "en": "Fortnite Winterfest runs to January 8 with fourteen free presents"
+     },
+     "s": {
+      "nl": "Het kerstevenement startte donderdag en duurt 22 dagen. De trailer is gemaakt met Sony Pictures Animation.",
+      "en": "The holiday event started Thursday and runs 22 days. The trailer was made with Sony Pictures Animation."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "GGRecon",
+     "url": "https://www.ggrecon.com/articles/fortnite-winterfest-2026-december-17/"
+    },
+    {
+     "h": {
+      "nl": "Lang op de plank gelegde Coyote vs. Acme eindelijk te streamen",
+      "en": "Long-shelved Coyote vs. Acme finally streaming"
+     },
+     "s": {
+      "nl": "De film met Wile E. Coyote staat nu op Paramount+. Ook nieuw deze week: April X op HBO Max en Ray Gunn op Netflix.",
+      "en": "The Wile E. Coyote film is now on Paramount+. Also new this week: April X on HBO Max and Ray Gunn on Netflix."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Yahoo / Mashable",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/whats-streaming-week-dec-18-100000737.html"
+    }
+   ]
+  }
+ ]
+}
