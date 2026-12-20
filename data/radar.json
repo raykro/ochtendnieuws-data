@@ -1,14 +1,26 @@
 {
- "dateIso": "2026-12-19",
- "updated": "17:44",
+ "dateIso": "2026-12-20",
+ "updated": "07:30",
  "items": [
-  {"nl": "<b>17:18</b> Migrantenboot gezonken bij Lampedusa, 19 doden gevonden", "en": "<b>17:18</b> Migrant boat sinks off Lampedusa, 19 bodies found"},
-  {"nl": "<b>16:32</b> Belgische Bpost gehackt, PostNL neemt deel van dienst over", "en": "<b>16:32</b> Belgian Bpost hacked, PostNL takes over part of service"},
-  {"nl": "<b>Net binnen</b> Van der Poel wint zijn comeback in het veld, Van Aert derde", "en": "<b>Just in</b> Van der Poel wins cyclocross comeback, Van Aert third"},
-  {"nl": "<b>Net binnen</b> Hockeysters verliezen met 1-0 van België in Pro League", "en": "<b>Just in</b> Dutch women lose 1-0 to Belgium in hockey Pro League"},
-  {"nl": "<b>Nu</b> Excelsior leidt tegen AZ, om 21:00 Utrecht tegen Heerenveen", "en": "<b>Live</b> Excelsior lead AZ, Utrecht v Heerenveen at 21:00"},
-  {"nl": "<b>Vandaag 18:30</b> Liverpool tegen Tottenham, Van Dijk twijfelachtig", "en": "<b>Today 18:30</b> Liverpool v Tottenham, Van Dijk a doubt"},
-  {"nl": "<b>Zo 15:10</b> Wereldbeker veldrijden in Koksijde met Van der Poel", "en": "<b>Sun 15:10</b> Cyclocross World Cup in Koksijde with Van der Poel"},
-  {"nl": "<b>Zo 17:30</b> Koploper Arsenal tegen Manchester United", "en": "<b>Sun 17:30</b> Leaders Arsenal v Manchester United"}
+  {
+   "nl": "<b>Vandaag 17:30</b> Koploper Arsenal tegen Manchester United",
+   "en": "<b>Today 17:30</b> Leaders Arsenal v Manchester United"
+  },
+  {
+   "nl": "<b>Vandaag</b> Weekendcijfers Avengers: Doomsday, op weg naar openingsrecord",
+   "en": "<b>Today</b> Avengers: Doomsday weekend figures, heading for opening record"
+  },
+  {
+   "nl": "<b>Deze week</b> 3FM Serious Request in Arnhem gaat door",
+   "en": "<b>This week</b> 3FM Serious Request continues in Arnhem"
+  },
+  {
+   "nl": "<b>T/m 23 dec</b> WK darts, daarna kerstpauze en finale op 3 januari",
+   "en": "<b>To 23 Dec</b> Darts Worlds, then Christmas break, final on 3 January"
+  },
+  {
+   "nl": "<b>Za 26 dec</b> Boxing Day in de Premier League",
+   "en": "<b>Sat 26 Dec</b> Boxing Day in the Premier League"
+  }
  ]
 }

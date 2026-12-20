@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-20",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Aanhangers van Netanyahu raken slaags met politie, 29 agenten gewond",
+      "en": "Netanyahu supporters clash with police, 29 officers injured"
+     },
+     "s": {
+      "nl": "Duizenden betogers blokkeerden een snelweg bij Tel Aviv en bekogelden agenten. Er waren zeker 45 arrestaties, het grootste protest sinds Eisenkot premier werd.",
+      "en": "Thousands blocked a highway near Tel Aviv and pelted police. At least 45 were arrested in the largest protest since Eisenkot became prime minister."
+     },
+     "i": {
+      "nl": "Onrust in Israël raakt ook het Nederlandse Midden-Oostenbeleid en de reisadviezen.",
+      "en": "Unrest in Israel also affects Dutch Middle East policy and travel advice."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644721-aanhangers-netanyahu-opnieuw-de-straat-op-in-israel-meerdere-agenten-gewond"
+    },
+    {
+     "h": {
+      "nl": "VS denken dat Rusland achter ontploffing in Servische munitiefabriek zit",
+      "en": "US intelligence suspects Russia behind Serbian munitions blast"
+     },
+     "s": {
+      "nl": "Volgens The New York Times wijzen Amerikaanse diensten de Russische GRU aan. Bij de explosies vielen zeker 16 doden, de fabriek leverde munitie aan Oekraïne.",
+      "en": "The New York Times says US agencies point to Russia's GRU. At least 16 died; the plant supplied ammunition to Ukraine."
+     },
+     "i": {
+      "nl": "Het voedt de zorgen over Russische sabotage tegen Europese defensie-industrie, ook in Nederland.",
+      "en": "It feeds concern about Russian sabotage of European defence industry, including in the Netherlands."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644704-inlichtingendiensten-vs-beschuldigen-rusland-van-sabotage-munitiedepot-servie"
+    },
+    {
+     "h": {
+      "nl": "Twijfels over Iraanse claim dat schepen bij Hormuz op mijnen varen",
+      "en": "Doubts over Iran's claim that ships hit mines near Hormuz"
+     },
+     "s": {
+      "nl": "AFP vond in zo'n 200 aanvallen geen bevestigde mijntreffers. Rederijen melden vooral drones en raketten, terwijl Iran ruim 40 incidenten aan mijnen toeschrijft.",
+      "en": "AFP found no confirmed mine strikes in about 200 attacks. Shipowners report drones and missiles, while Iran blames mines for over 40 incidents."
+     },
+     "i": {
+      "nl": "Onveiligheid in de zeestraat drukt op olieprijzen en Nederlandse scheepvaart.",
+      "en": "Insecurity in the strait weighs on oil prices and Dutch shipping."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644632-twijfels-over-iraanse-claims-dat-schepen-op-mijnen-varen-in-straat-van-hormuz"
+    },
+    {
+     "h": {
+      "nl": "Verdachte brein achter aanval in Overasselt opgepakt in Marokko",
+      "en": "Suspected organiser of Overasselt attack arrested in Morocco"
+     },
+     "s": {
+      "nl": "De 34-jarige Said K. werd op Nederlands verzoek in Rabat aangehouden. Volgens Het Parool speelde hij een grote rol bij de organisatie van het geweld.",
+      "en": "Said K., 34, was arrested in Rabat at Dutch request. Het Parool reports he played a major role in organising the violence."
+     },
+     "i": {
+      "nl": "In de zaak zijn nu ruim veertig verdachten opgepakt.",
+      "en": "More than forty suspects have now been arrested in the case."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644720-man-opgepakt-in-marokko-voor-aansturen-aanval-overasselt"
+    },
+    {
+     "h": {
+      "nl": "Jordanië voert negen terreurveroordeelden terecht, onder wie kerkaanvallers",
+      "en": "Jordan executes nine terror convicts, including church attackers"
+     },
+     "s": {
+      "nl": "Onder hen zijn de drie mannen die in oktober tien kerkgangers doodschoten bij Karak. Ook daders van oudere aanslagen werden opgehangen.",
+      "en": "They include three men who shot dead ten churchgoers near Karak in October. Perpetrators of older attacks were also hanged."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644723-negen-mensen-in-jordanie-opgehangen-onder-wie-daders-aanslag-op-kerk"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Europa heeft nog maar één TNT-fabriek na explosie in Servië",
+      "en": "Europe left with one TNT plant after Serbian blast"
+     },
+     "s": {
+      "nl": "Alleen het Poolse Nitro-Chem maakt nog TNT, en dat draait vol. Nieuwe fabrieken in Zweden, Finland en Griekenland komen pas rond 2030.",
+      "en": "Only Poland's Nitro-Chem still makes TNT, at full capacity. New plants in Sweden, Finland and Greece are not due until around 2030."
+     },
+     "i": {
+      "nl": "TNO werkt aan mobiele minifabrieken in containers om het tekort te dichten.",
+      "en": "Dutch institute TNO is developing container-sized mini plants to close the gap."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644617-nog-maar-een-tnt-fabriek-in-europa-na-explosie-terwijl-vraag-naar-munitie-stijgt"
+    },
+    {
+     "h": {
+      "nl": "Ook UMCG zonder contract met Menzis, patiënten vrezen bijbetalen",
+      "en": "UMCG also lacks Menzis contract, patients fear extra costs"
+     },
+     "s": {
+      "nl": "Drie van de acht academische ziekenhuizen hebben nog geen contract voor 2027. Menzis verwacht voor de jaarwisseling alsnog een akkoord.",
+      "en": "Three of eight academic hospitals have no 2027 contract yet. Menzis expects a deal before year end."
+     },
+     "i": {
+      "nl": "Check voor de overstapdeadline of jouw ziekenhuis gecontracteerd is.",
+      "en": "Check whether your hospital is contracted before the switching deadline."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644618-ook-umcg-komt-er-niet-uit-patienten-menzis-moeten-mogelijk-deel-vergoeding-betalen"
+    },
+    {
+     "h": {
+      "nl": "Anthropic wil zeventien miljard dollar lenen voor Nvidia-chips",
+      "en": "Anthropic seeks 17 billion dollars in debt for Nvidia chips"
+     },
+     "s": {
+      "nl": "Volgens Bloomberg praten Apollo, Blackstone en Goldman Sachs over de financiering. Het zou de eerste deal zijn onder het chippartnerschap met Nvidia.",
+      "en": "Bloomberg says Apollo, Blackstone and Goldman Sachs are discussing the financing, the first deal under its Nvidia chip partnership."
+     },
+     "i": {
+      "nl": "Het laat zien hoeveel geleend geld de AI-rekenkracht van leveranciers als ASML aandrijft.",
+      "en": "It shows how much debt fuels AI compute demand that benefits suppliers such as ASML."
+     },
+     "src": "Bloomberg",
+     "url": "https://news.bgov.com/delaware-brief/anthropic-seeks-17-billion-debt-deal-to-buy-nvidia-chips-1"
+    },
+    {
+     "h": {
+      "nl": "Verfconcern AkzoNobel definitief weg uit Rusland",
+      "en": "Paint maker AkzoNobel fully exits Russia"
+     },
+     "s": {
+      "nl": "AkzoNobel heeft zijn laatste aandelen in de Russische tak verkocht. Moskou had de dochters eerder dit jaar onder staatsbeheer geplaatst.",
+      "en": "AkzoNobel sold its remaining shares in the Russian unit, which Moscow had put under state administration earlier this year."
+     },
+     "i": {
+      "nl": "Weer een Nederlands beursfonds dat zijn Russische tak definitief afsluit.",
+      "en": "Another Dutch listed company closes the book on Russia."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644554-verfconcern-akzonobel-definitief-weg-uit-rusland-na-verkoop-aandelen"
+    },
+    {
+     "h": {
+      "nl": "Defensie wil gouden aandeel in dronesoftwarebedrijf Intelic",
+      "en": "Dutch defence ministry wants golden share in drone software firm Intelic"
+     },
+     "s": {
+      "nl": "Met een gouden aandeel krijgt de staat zeggenschap over het cruciale bedrijf. Defensie investeerde eerder al tientallen miljoenen in Intelic.",
+      "en": "A golden share would give the state a say over the critical company, in which Defence already invested tens of millions."
+     },
+     "i": {
+      "nl": "Kansen voor Nederlandse techbedrijven in de groeiende defensiemarkt.",
+      "en": "Opportunities for Dutch tech firms in the growing defence market."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644496-defensie-wil-gouden-aandeel-in-cruciaal-dronesoftwarebedrijf-intelic"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Anthropic blokkeert hulp bij pretraining-onderzoek in volgende Opus-model",
+      "en": "Anthropic to block pretraining research help in next Opus model"
+     },
+     "s": {
+      "nl": "Claude weigert dan standaard onderzoek naar het trainen van grote taalmodellen. Zulke vragen gaan naar een ouder model, uit vrees voor ongecontroleerde AI-groei.",
+      "en": "Claude will refuse LLM pretraining research by default, routing such requests to an older model over fears of unchecked AI progress."
+     },
+     "i": {
+      "nl": "Voor gewone MKB-toepassingen verandert er weinig.",
+      "en": "Little changes for typical small business use."
+     },
+     "src": "Anthropic",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "h": {
+      "nl": "Mistral presenteert Mistral 5, samen met Nvidia ontwikkeld",
+      "en": "Mistral unveils Mistral 5, built with Nvidia"
+     },
+     "s": {
+      "nl": "De Franse AI-maker bracht twee open modellen uit, Nano draait op één H100. Mistral haalde ook 229 miljoen euro op voor Franse datacenters.",
+      "en": "The French AI firm released two open-weight models; Nano runs on a single H100. It also raised 229 million euros for French data centres."
+     },
+     "i": {
+      "nl": "Een Europees alternatief voor klanten die data binnen de EU willen houden.",
+      "en": "A European option for clients who want data kept in the EU."
+     },
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+     "h": {
+      "nl": "Cryptodiefstal verdubbelt naar recordbedrag van tien miljard dollar",
+      "en": "Crypto theft doubles to a record 10 billion dollars"
+     },
+     "s": {
+      "nl": "Volgens Chainalysis zitten Noord-Koreaanse hackers achter bijna acht miljard daarvan. De hack bij Binance alleen al leverde 6,4 miljard op.",
+      "en": "Chainalysis says North Korean hackers took nearly 8 billion. The Binance hack alone netted 6.4 billion."
+     },
+     "i": {
+      "nl": "Noord-Koreaanse nep-IT'ers richten zich steeds vaker op Europese bedrijven.",
+      "en": "North Korean fake IT workers increasingly target European firms."
+     },
+     "src": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis"
+    },
+    {
+     "h": {
+      "nl": "OpenAI meldt ruim 1,2 miljard wekelijkse gebruikers",
+      "en": "OpenAI reports over 1.2 billion weekly users"
+     },
+     "s": {
+      "nl": "Dat staat in het eerste impactrapport van de OpenAI-onderneming. Ruim negen op de tien gebruikers betalen niet.",
+      "en": "That is in the first impact report of OpenAI's public benefit company. More than nine in ten users pay nothing."
+     },
+     "i": {
+      "nl": "De meeste werknemers gebruiken AI al, beleid binnen het MKB loopt achter.",
+      "en": "Most staff already use AI, while small business policy lags behind."
+     },
+     "src": "OpenAI",
+     "url": "https://openai.com/index/pbc-impact-report-2026/"
+    },
+    {
+     "h": {
+      "nl": "Sony heeft geen haast met PlayStation 6",
+      "en": "Sony in no hurry with PlayStation 6"
+     },
+     "s": {
+      "nl": "Topman Totoki zegt geen generatiewissel te willen forceren, de PS5 verkocht ruim honderd miljoen keer. Een latere PS6 lijkt daardoor waarschijnlijk.",
+      "en": "CEO Totoki says Sony won't push a generation change, with PS5 past 100 million sold, making a later PS6 likely."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "PlayStation LifeStyle",
+     "url": "https://www.playstationlifestyle.net/2026/12/18/sony-hints-at-ps6-release-date-delay"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "De Bruyne kan tekenen bij PSV, komst verwacht deze winter",
+      "en": "De Bruyne set to sign for PSV this winter"
+     },
+     "s": {
+      "nl": "De 35-jarige Belg krijgt een contract voor anderhalf jaar met een optie. Volgens NOS is PSV nu een bestemming voor wereldsterren.",
+      "en": "The 35-year-old Belgian would get an 18-month deal with an option. NOS says PSV is now a destination for world stars."
+     },
+     "i": {
+      "nl": "Een van de grootste namen ooit in de Eredivisie.",
+      "en": "One of the biggest names ever in the Eredivisie."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644725-komst-van-de-bruyne-is-signaal-psv-is-nu-bestemming-voor-wereldsterren"
+    },
+    {
+     "h": {
+      "nl": "Gakpo schiet Liverpool met twee goals langs Tottenham",
+      "en": "Gakpo double gives Liverpool win over Tottenham"
+     },
+     "s": {
+      "nl": "Liverpool won met 2-1 zonder de geblesseerde Van Dijk en Gravenberch. Haaland scoorde twee keer bij 2-1 van City tegen Hull, Newcastle won met 1-4 bij Brentford.",
+      "en": "Liverpool won 2-1 without injured Van Dijk and Gravenberch. Haaland scored twice in City's 2-1 over Hull, Newcastle won 4-1 at Brentford."
+     },
+     "i": {
+      "nl": "Eerste competitiegoals van Gakpo sinds augustus.",
+      "en": "Gakpo's first league goals since August."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644678-gakpo-bezorgt-liverpool-met-twee-goals-zege-op-spurs-records-voor-haaland"
+    },
+    {
+     "h": {
+      "nl": "Zegereeks Heerenveen voorbij na 0-0 bij Utrecht",
+      "en": "Heerenveen winning run ends with 0-0 at Utrecht"
+     },
+     "s": {
+      "nl": "Na tien zeges op rij speelde Heerenveen gelijk. AZ won met 1-3 bij Excelsior en Sparta boog een achterstand om tegen Fortuna.",
+      "en": "After ten straight wins Heerenveen drew. AZ won 3-1 at Excelsior and Sparta came from behind to beat Fortuna."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644710-zegereeks-heerenveen-ten-einde-met-doelpuntloos-gelijkspel-bij-utrecht"
+    },
+    {
+     "h": {
+      "nl": "Noppert naar tweede ronde WK darts, Van Schie uitgeschakeld",
+      "en": "Noppert into second round at Darts Worlds, Van Schie out"
+     },
+     "s": {
+      "nl": "Noppert won met 3-2 van de Canadees Hall. Van Schie was kansloos tegen een ontketende Aspinall.",
+      "en": "Noppert beat Canada's Hall 3-2. Van Schie was no match for an inspired Aspinall."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644668-noppert-plaatst-zich-voor-tweede-ronde-wk-darts-van-schie-met-opgeheven-hoofd-eruit"
+    },
+    {
+     "h": {
+      "nl": "Leverkusen nieuwe koploper in Bundesliga, Dortmund onderuit",
+      "en": "Leverkusen go top of Bundesliga, Dortmund beaten"
+     },
+     "s": {
+      "nl": "Bayer Leverkusen won met 4-1 van Eintracht Frankfurt. Borussia Dortmund verloor bij RB Leipzig.",
+      "en": "Bayer Leverkusen beat Eintracht Frankfurt 4-1. Borussia Dortmund lost at RB Leipzig."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644687-bayer-leverkusen-na-ruime-zege-aan-kop-in-bundesliga-dortmund-onderuit-bij-leipzig"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Avengers: Doomsday breekt record met 180 miljoen dollar op openingsdag",
+      "en": "Avengers: Doomsday breaks record with 180 million opening day"
+     },
+     "s": {
+      "nl": "Inclusief 75 miljoen uit voorpremières is het de beste filmstart ooit. De voorspelling voor het weekend is circa 377 miljoen, ook een record.",
+      "en": "Including 75 million in previews it is the best film start ever. The weekend is projected near 377 million, also a record."
+     },
+     "i": {
+      "nl": "Ook in Nederlandse bioscopen draait de film volle zalen.",
+      "en": "Dutch cinemas are also seeing full screenings."
+     },
+     "src": "IBTimes",
+     "url": "https://www.ibtimes.com.au/avengers-doomsday-opening-day-box-office-record-1881136"
+    },
+    {
+     "h": {
+      "nl": "China schrapt plotseling voorvertoning van Dune: Part Three",
+      "en": "China abruptly cancels Dune: Part Three screening"
+     },
+     "s": {
+      "nl": "Vermoedelijk vanwege uitspraken over de Dalai Lama. In de VS mikt Dune op een start van zo'n 90 miljoen dollar.",
+      "en": "Possibly over remarks about the Dalai Lama. In the US Dune is heading for a debut of about 90 million dollars."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644626-china-annuleert-plots-voorvertoning-dune-vermoedelijk-na-uitspraken-over-dalai-lama"
+    },
+    {
+     "h": {
+      "nl": "Rob Trip presenteert na zeventien jaar zijn laatste Achtuurjournaal",
+      "en": "Rob Trip presents his last 8 o'clock news after 17 years"
+     },
+     "s": {
+      "nl": "Het vertrouwde gezicht van het NOS Journaal stopt. Hij noemt het heerlijk om te stoppen.",
+      "en": "The familiar face of the NOS news is leaving and says he is happy to stop."
+     },
+     "i": {
+      "nl": "Een tijdperk eindigt voor het bekendste nieuwsprogramma van Nederland.",
+      "en": "An era ends for the Netherlands' best known news programme."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644494-rob-trip-na-17-jaar-nos-journaal-van-20-uur-heerlijk-om-te-stoppen"
+    },
+    {
+     "h": {
+      "nl": "Stemmen voor Team of the Year in EA FC 27 loopt tot 8 januari",
+      "en": "Team of the Year voting in EA FC 27 runs until 8 January"
+     },
+     "s": {
+      "nl": "Fans kiezen de beste spelers van het jaar, de kaarten verschijnen in januari in Ultimate Team. Virgil van Dijk staat bij de genomineerde verdedigers.",
+      "en": "Fans pick the year's best players, with cards arriving in Ultimate Team in January. Virgil van Dijk is among nominated defenders."
+     },
+     "i": {
+      "nl": "Stem op Nederlanders als Van Dijk voor een Oranje-tintje in je team.",
+      "en": "Vote for Dutch players like Van Dijk."
+     },
+     "src": "Hotspawn",
+     "url": "https://www.hotspawn.com/ea-fc-27/news/fc-27-team-of-the-year"
+    },
+    {
+     "h": {
+      "nl": "3FM Serious Request haalt op eerste dag ruim 4,2 miljoen euro op",
+      "en": "3FM Serious Request raises over 4.2 million euros on day one"
+     },
+     "s": {
+      "nl": "De actie in Arnhem is dit jaar voor de Brandwonden Stichting. De dj's zitten een week opgesloten.",
+      "en": "This year's campaign in Arnhem supports the Dutch Burns Foundation, with DJs locked in for a week."
+     },
+     "i": {
+      "nl": "Doneren kan nog de hele week.",
+      "en": "Donations are open all week."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644701-3fm-serious-request-haalt-na-een-dag-ruim-4-2-miljoen-op-voor-brandwonden-stichting"
+    }
+   ]
+  }
+ ]
+}
