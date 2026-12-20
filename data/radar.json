@@ -1,26 +1,14 @@
 {
  "dateIso": "2026-12-20",
- "updated": "07:30",
+ "updated": "12:19",
  "items": [
-  {
-   "nl": "<b>Vandaag 17:30</b> Koploper Arsenal tegen Manchester United",
-   "en": "<b>Today 17:30</b> Leaders Arsenal v Manchester United"
-  },
-  {
-   "nl": "<b>Vandaag</b> Weekendcijfers Avengers: Doomsday, op weg naar openingsrecord",
-   "en": "<b>Today</b> Avengers: Doomsday weekend figures, heading for opening record"
-  },
-  {
-   "nl": "<b>Deze week</b> 3FM Serious Request in Arnhem gaat door",
-   "en": "<b>This week</b> 3FM Serious Request continues in Arnhem"
-  },
-  {
-   "nl": "<b>T/m 23 dec</b> WK darts, daarna kerstpauze en finale op 3 januari",
-   "en": "<b>To 23 Dec</b> Darts Worlds, then Christmas break, final on 3 January"
-  },
-  {
-   "nl": "<b>Za 26 dec</b> Boxing Day in de Premier League",
-   "en": "<b>Sat 26 Dec</b> Boxing Day in the Premier League"
-  }
+  {"nl": "<b>Net binnen</b> Iran dreigt olie-overslag tussen tankers bij Hormuz aan te pakken", "en": "<b>Just in</b> Iran threatens ship-to-ship oil transfers near Hormuz"},
+  {"nl": "<b>Net binnen</b> Liverpool wint 2-1 van Spurs, City 2-1 van Hull", "en": "<b>Just in</b> Liverpool beat Spurs 2-1, City edge Hull 2-1"},
+  {"nl": "<b>Net binnen</b> Zware storm bedreigt kerstreizen in de VS", "en": "<b>Just in</b> Major storm threatens US Christmas travel"},
+  {"nl": "<b>Vandaag 15:00</b> Forest-Everton, Brighton-Ipswich en Sunderland-Palace", "en": "<b>Today 15:00</b> Forest v Everton, Brighton v Ipswich, Sunderland v Palace"},
+  {"nl": "<b>Vandaag 17:30</b> Koploper Arsenal tegen Manchester United", "en": "<b>Today 17:30</b> Leaders Arsenal v Manchester United"},
+  {"nl": "<b>Deze week</b> 3FM Serious Request in Arnhem gaat door", "en": "<b>This week</b> 3FM Serious Request continues in Arnhem"},
+  {"nl": "<b>T/m 23 dec</b> WK darts, daarna kerstpauze en finale op 3 januari", "en": "<b>To 23 Dec</b> Darts Worlds, then Christmas break, final on 3 January"},
+  {"nl": "<b>Za 26 dec</b> Boxing Day in de Premier League", "en": "<b>Sat 26 Dec</b> Boxing Day in the Premier League"}
  ]
 }
