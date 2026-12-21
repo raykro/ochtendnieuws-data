@@ -1,14 +1,34 @@
 {
- "dateIso": "2026-12-20",
- "updated": "17:44",
+ "dateIso": "2026-12-21",
+ "updated": "07:30",
  "items": [
-  {"nl": "<b>Net binnen</b> Feyenoord thuis onderuit, 1-4 tegen FC Twente", "en": "<b>Just in</b> Feyenoord thrashed 4-1 at home by FC Twente"},
-  {"nl": "<b>Net binnen</b> Forest wint 2-1 van Everton, Brighton verslaat Ipswich", "en": "<b>Just in</b> Forest beat Everton 2-1, Brighton see off Ipswich"},
-  {"nl": "<b>Net binnen</b> Sunderland-Palace 2-2, Man United zakt naar laatste plek", "en": "<b>Just in</b> Sunderland 2-2 Palace, Man United drop to bottom"},
-  {"nl": "<b>Nu bezig</b> Arsenal-Manchester United en Go Ahead Eagles-Ajax", "en": "<b>Live now</b> Arsenal v Manchester United and Go Ahead Eagles v Ajax"},
-  {"nl": "<b>Vandaag 20:00</b> PSV sluit 2026 af tegen PEC Zwolle", "en": "<b>Today 20:00</b> PSV end 2026 against PEC Zwolle"},
-  {"nl": "<b>Deze week</b> 3FM Serious Request in Arnhem gaat door", "en": "<b>This week</b> 3FM Serious Request continues in Arnhem"},
-  {"nl": "<b>T/m 23 dec</b> WK darts, daarna kerstpauze en finale op 3 januari", "en": "<b>To 23 Dec</b> Darts Worlds, then Christmas break, final on 3 January"},
-  {"nl": "<b>Za 26 dec</b> Boxing Day in de Premier League", "en": "<b>Sat 26 Dec</b> Boxing Day in the Premier League"}
+  {
+   "nl": "<b>Vandaag</b> Huis van Afgevaardigden stemt mogelijk over chipwet die ASML raakt",
+   "en": "<b>Today</b> US House may vote on chip bill affecting ASML"
+  },
+  {
+   "nl": "<b>Vandaag</b> Uitspraak over moordpoging op Iraanse activist in Haarlem",
+   "en": "<b>Today</b> Verdict on attempted murder of Iranian activist in Haarlem"
+  },
+  {
+   "nl": "<b>Vanavond</b> WK darts met Humphries en Aspinall",
+   "en": "<b>Tonight</b> Darts Worlds with Humphries and Aspinall"
+  },
+  {
+   "nl": "<b>Wo 23 dec</b> Amerikaanse inflatiecijfers (PCE)",
+   "en": "<b>Wed 23 Dec</b> US inflation figures (PCE)"
+  },
+  {
+   "nl": "<b>Do 24 dec</b> Slot van 3FM Serious Request in Arnhem",
+   "en": "<b>Thu 24 Dec</b> 3FM Serious Request finale in Arnhem"
+  },
+  {
+   "nl": "<b>Vr 25 dec 09:00</b> Harry Potter-serie start op HBO Max",
+   "en": "<b>Fri 25 Dec 09:00</b> Harry Potter series starts on HBO Max"
+  },
+  {
+   "nl": "<b>Za 26 dec</b> Boxing Day: Hull-Liverpool 18:30, Newcastle-Man City 21:00",
+   "en": "<b>Sat 26 Dec</b> Boxing Day: Hull v Liverpool 18:30, Newcastle v Man City 21:00"
+  }
  ]
 }
