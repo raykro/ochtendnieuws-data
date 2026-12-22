@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-22",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Amerikaanse drone doodt vier mensen in Irak, Iran vuurt op basis in Koeweit",
+      "en": "US drone kills four in Iraq, Iran fires at base in Kuwait"
+     },
+     "s": {
+      "nl": "Het doelwit was volgens bronnen een commandant van een pro-Iraanse militie. Iran zegt een Amerikaans Patriot-systeem op een Koeweitse luchtbasis te hebben geraakt.",
+      "en": "Sources say the target was a commander of a pro-Iranian militia. Iran says it hit a US Patriot system at a Kuwaiti air base."
+     },
+     "i": {
+      "nl": "Meer onrust in de Golf houdt de olieprijs en daarmee brandstof hier hoog.",
+      "en": "More Gulf unrest keeps oil, and Dutch fuel prices, elevated."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644956-vier-doden-bij-droneaanval-op-auto-in-irak-iran-raakt-luchtbasis-in-koeweit"
+    },
+    {
+     "h": {
+      "nl": "Israëlische premier Eisenkot ontmoet Trump vandaag in Florida",
+      "en": "Israeli PM Eisenkot meets Trump in Florida today"
+     },
+     "s": {
+      "nl": "Het is hun eerste ontmoeting sinds Eisenkot Netanyahu opvolgde. Grote besluiten over Iran of steun worden niet verwacht, de Amerikaanse steun voor Israël brokkelt af.",
+      "en": "It is their first meeting since Eisenkot succeeded Netanyahu. No big decisions on Iran or aid are expected as US support for Israel erodes."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida"
+    },
+    {
+     "h": {
+      "nl": "Groenlandse premier hield rekening met ontvoering door de Verenigde Staten",
+      "en": "Greenland's premier feared abduction by the United States"
+     },
+     "s": {
+      "nl": "Premier Nielsen noemt de gesprekken daarover huiveringwekkend. Groenland kocht zelfs explosieven om landingsbanen op te blazen.",
+      "en": "Premier Nielsen calls those discussions chilling. Greenland even bought explosives to blow up runways."
+     },
+     "i": {
+      "nl": "Nederland leverde militairen aan de Deense missie op Groenland en kreeg daarvoor Amerikaanse heffingen.",
+      "en": "The Netherlands sent troops to the Danish mission and was hit with US tariffs for it."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644940-premier-groenland-vreesde-net-als-maduro-door-vs-te-worden-ontvoerd"
+    },
+    {
+     "h": {
+      "nl": "Oud-premier van Servië opgepakt in corruptieonderzoek",
+      "en": "Former Serbian prime minister arrested in corruption probe"
+     },
+     "s": {
+      "nl": "Milos Vucevic zou als burgemeester van Novi Sad aanbestedingen hebben gemanipuleerd. Acht anderen, onder wie ambtenaren, zijn ook aangehouden.",
+      "en": "Milos Vucevic allegedly rigged tenders as mayor of Novi Sad. Eight others, including officials, were also detained."
+     },
+     "i": {
+      "nl": "Servië wil bij de EU, corruptiebestrijding weegt mee in die toetredingsgesprekken.",
+      "en": "Serbia wants to join the EU, and fighting corruption weighs on those talks."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644910-oud-premier-van-servie-opgepakt-in-corruptieonderzoek"
+    },
+    {
+     "h": {
+      "nl": "Lijnbus stort van viaduct bij Zuidplein in Rotterdam",
+      "en": "City bus plunges off overpass at Rotterdam Zuidplein"
+     },
+     "s": {
+      "nl": "De vrijwel lege RET-bus reed door het hekwerk en viel zo'n vier meter naar beneden. Alleen de chauffeur raakte gewond, de oorzaak is nog onbekend.",
+      "en": "The nearly empty RET bus broke through the railing and fell about four metres. Only the driver was hurt; the cause is unknown."
+     },
+     "i": {
+      "nl": "Wie vandaag via Zuidplein reist, kan rekening houden met hinder.",
+      "en": "Travellers via Zuidplein may face disruption today."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644916-lijnbus-stort-meters-naar-beneden-van-viaduct-in-rotterdam-charlois"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Ook Amerikaans Huis stemt voor anti-ASML-wet, alleen Trump moet nog tekenen",
+      "en": "US House also passes anti-ASML law, only Trump's signature left"
+     },
+     "s": {
+      "nl": "De Match Act laat Washington bepalen of ASML chipmachines aan China mag verkopen. Het kabinet noemt de wet onnodig en onverstandig.",
+      "en": "The Match Act lets Washington decide whether ASML may sell chip machines to China. The Dutch cabinet calls it unnecessary and unwise."
+     },
+     "i": {
+      "nl": "Een vijfde van ASML's omzet komt uit China, de schade kan oplopen tot 9 miljard euro.",
+      "en": "A fifth of ASML's revenue comes from China; damage could reach 9 billion euros."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644949-na-senaat-stemt-ook-huis-van-afgevaardigden-voor-amerikaanse-anti-asml-wet"
+    },
+    {
+     "h": {
+      "nl": "Olieprijs blijft rond 90 dollar door aanvallen bij Hormuz",
+      "en": "Oil holds near 90 dollars on Hormuz attacks"
+     },
+     "s": {
+      "nl": "Aanvallen op schepen houden Brent boven 90 dollar per vat. Hogere Saoedische export dempt de stijging.",
+      "en": "Attacks on ships keep Brent above 90 dollars a barrel. Higher Saudi exports cap the rise."
+     },
+     "i": {
+      "nl": "Tanken en verwarmen blijven daardoor duur deze winter.",
+      "en": "Fuel and heating stay expensive this winter."
+     },
+     "src": "Reuters",
+     "url": "https://finance.yahoo.com/news/oil-holds-steady-middle-east-012746428.html"
+    },
+    {
+     "h": {
+      "nl": "Cadeaukaarten na hack bij Intersolve pas na jaarwisseling weer bruikbaar",
+      "en": "Gift cards hit by Intersolve hack usable only after New Year"
+     },
+     "s": {
+      "nl": "Sinds 2 december werken veel kaarten niet, onder meer van Bol, HEMA en de VVV. Volgens Intersolve zijn de saldo's veilig.",
+      "en": "Since December 2 many cards from Bol, HEMA and VVV have not worked. Intersolve says balances are safe."
+     },
+     "i": {
+      "nl": "Geef je met kerst een cadeaukaart, dan kan de ontvanger die waarschijnlijk pas in januari gebruiken.",
+      "en": "Gift cards given at Christmas will likely only work in January."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644895-intersolve-na-hack-cadeaukaarten-waarschijnlijk-pas-na-jaarwisseling-weer-bruikbaar"
+    },
+    {
+     "h": {
+      "nl": "Amazon koopt twintig jaar lang stroom van kerncentrale",
+      "en": "Amazon buys twenty years of nuclear power"
+     },
+     "s": {
+      "nl": "Amazon tekende voor bijna 1.900 megawatt uit de kerncentrale Beaver Valley van Vistra. Ook wordt een park met kleine kernreactoren onderzocht.",
+      "en": "Amazon signed for nearly 1,900 megawatts from Vistra's Beaver Valley nuclear plant. A small modular reactor site is also being studied."
+     },
+     "i": {
+      "nl": "AI-datacenters jagen op stroom, ook in Nederland is netcapaciteit daarvoor een knelpunt.",
+      "en": "AI data centres are hunting for power; grid capacity is a bottleneck in the Netherlands too."
+     },
+     "src": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-21-2026"
+    },
+    {
+     "h": {
+      "nl": "Consumentenbond: jaarafrekening energie bij geen enkele leverancier op orde",
+      "en": "Consumer group: no energy supplier gets annual bill right"
+     },
+     "s": {
+      "nl": "Geen van de dertien leveranciers zet alle verplichte informatie op het voorblad. Bijna een op de vijf mensen snapt de rekening niet goed.",
+      "en": "None of thirteen suppliers puts all required details on the cover page. Nearly one in five people struggle to understand the bill."
+     },
+     "i": {
+      "nl": "Negen leveranciers passen hun voorblad aan, check je eigen afrekening dus goed.",
+      "en": "Nine suppliers will change their cover page, so check your own bill."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644874-consumentenbond-energieleveranciers-maken-onduidelijke-jaarafrekening"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Consumentenbond en privacytoezichthouder waarschuwen voor AI-agent Muse van Meta",
+      "en": "Dutch consumer and privacy watchdogs warn against Meta's Muse agent"
+     },
+     "s": {
+      "nl": "Muse in WhatsApp kan boeken en reserveren, maar vraagt toegang tot mail en bankrekening. Ook gegevens van je contacten gaan naar Meta.",
+      "en": "Muse in WhatsApp can book and reserve but wants access to email and bank accounts. Your contacts' data also goes to Meta."
+     },
+     "i": {
+      "nl": "Goed gespreksonderwerp voor MKB-klanten: wat mag een agent wel en niet zien.",
+      "en": "A useful topic for SME clients: what an agent may and may not see."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644959-zorgen-over-persoonlijke-ai-agents-verleidelijk-maar-je-privacy-is-weg"
+    },
+    {
+     "h": {
+      "nl": "OpenAI geeft beveiligers een speciaal model om aanvallen te simuleren",
+      "en": "OpenAI gives defenders a special model to simulate attacks"
+     },
+     "s": {
+      "nl": "GPT-6.2 Cyber is alleen voor gescreende teams en scoorde in eigen tests beter dan concurrenten. OpenAI versoepelt ook regels voor beveiligers.",
+      "en": "GPT-6.2 Cyber is for vetted teams only and beat rivals in OpenAI's own tests. OpenAI is also loosening rules for defenders."
+     },
+     "i": {
+      "nl": "Nederlandse securitybedrijven kunnen toegang aanvragen voor red-teaming.",
+      "en": "Dutch security firms can apply for red-teaming access."
+     },
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+    },
+    {
+     "h": {
+      "nl": "Wie oude Copilot-chats wil houden, moet voor 31 december inloggen",
+      "en": "Sign in before December 31 to keep old Copilot chats"
+     },
+     "s": {
+      "nl": "Particuliere gebruikers moeten inloggen in de nieuwe Copilot om gesprekken over te zetten. Daarna kan dat niet meer.",
+      "en": "Personal users must sign in to the new Copilot to migrate chats. After that it is no longer possible."
+     },
+     "i": {
+      "nl": "Handige tip voor klanten die Copilot privé gebruiken, zakelijke accounts vallen er niet onder.",
+      "en": "A handy tip for clients using Copilot personally; work accounts are not affected."
+     },
+     "src": "Windows Central",
+     "url": "https://www.windowscentral.com/artificial-intelligence/microsoft-copilot/december-31-deadline-new-copilot-eligible-content"
+    },
+    {
+     "h": {
+      "nl": "AMD draait groot DeepSeek-model volledig lokaal op één pc",
+      "en": "AMD runs large DeepSeek model fully locally on one PC"
+     },
+     "s": {
+      "nl": "Een Ryzen AI Max PRO met 192 gigabyte geheugen haalt tot 32 tokens per seconde. Het model is vrij te gebruiken.",
+      "en": "A Ryzen AI Max PRO with 192 gigabytes of memory reaches up to 32 tokens per second. The model is openly licensed."
+     },
+     "i": {
+      "nl": "Lokale AI houdt bedrijfsdata binnen de deur, interessant voor MKB met privacyzorgen.",
+      "en": "Local AI keeps company data in-house, appealing to privacy-minded SMEs."
+     },
+     "src": "Guru3D",
+     "url": "https://www.guru3d.com/story/amd-runs-deepseek-v41-flash-on-ryzen-ai-max-pro-495-with-192gb-memory/"
+    },
+    {
+     "h": {
+      "nl": "Een van twee koelsystemen van ruimtestation ISS uitgevallen",
+      "en": "One of two ISS cooling systems has failed"
+     },
+     "s": {
+      "nl": "Een pomp weigert dienst, de zeven bemanningsleden zijn ongedeerd. Mogelijk zijn ruimtewandelingen nodig om een reservepomp te plaatsen.",
+      "en": "A pump has failed and the seven crew are unharmed. Spacewalks may be needed to install a spare pump."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644958-een-van-twee-koelsystemen-ruimtestation-iss-uitgevallen"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Aston Villa wint met tien man op Stamford Bridge van Chelsea",
+      "en": "Ten-man Aston Villa win at Chelsea"
+     },
+     "s": {
+      "nl": "Alysson scoorde twee keer voor rust, Villa hield na de rode kaart van João Gomes stand. Het is twaalf duels ongeslagen, Chelsea zakt naar plek tien.",
+      "en": "Alysson scored twice before the break and Villa held on after João Gomes was sent off. They are unbeaten in twelve; Chelsea drop to tenth."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ESPN",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879202"
+    },
+    {
+     "h": {
+      "nl": "Manchester United laatste met kerst, Bruno Fernandes gelooft niet in degradatie",
+      "en": "Man United bottom at Christmas, Fernandes rules out relegation"
+     },
+     "s": {
+      "nl": "United heeft elf punten uit zestien duels. Van de ploegen die met kerst laatst stonden, degradeerde 88 procent.",
+      "en": "United have eleven points from sixteen games. 88 percent of teams bottom at Christmas went down."
+     },
+     "i": {
+      "nl": "In EA FC kun je het lot van United zelf proberen te keren.",
+      "en": "In EA FC you can try to rescue United yourself."
+     },
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13626270/bruno-fernandes-insists-relegation-wont-happen-to-man-utd-despite-club-being-bottom-of-table-at-christmas"
+    },
+    {
+     "h": {
+      "nl": "Ipswich ontslaat trainer Gary O'Neil na 4-0 bij Brighton",
+      "en": "Ipswich sack Gary O'Neil after 4-0 loss at Brighton"
+     },
+     "s": {
+      "nl": "O'Neil was ongeveer een half jaar in dienst. Ipswich kreeg 35 duels op rij een tegengoal, een record.",
+      "en": "O'Neil lasted about six months. Ipswich have now conceded in 35 straight games, a record."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "The False 9",
+     "url": "https://thefalse9.com/2026/12/ipswich-news-today-22-december-2026.html"
+    },
+    {
+     "h": {
+      "nl": "Vandaag uitspraak in proces over de dood van Maradona",
+      "en": "Verdict today in Maradona death trial"
+     },
+     "s": {
+      "nl": "Drie rechters oordelen over zes zorgverleners. Justitie eist tot twaalf jaar cel voor neurochirurg Luque.",
+      "en": "Three judges rule on six caregivers. Prosecutors seek up to twelve years for neurosurgeon Luque."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Voz",
+     "url": "https://voz.us/en/world/261219/1001479/was-maradona-murdered-argentine-court-hands-down-sentence-against-six-defendants.html"
+    },
+    {
+     "h": {
+      "nl": "Aspinall ligt uit WK darts, Humphries wint eenvoudig",
+      "en": "Aspinall out of Darts Worlds, Humphries cruises"
+     },
+     "s": {
+      "nl": "Callan Rydz won met 3-1 van de nummer negen. Humphries rekende met 3-0 af met Bradley Brooks, de 17-jarige Archie Self won een thriller.",
+      "en": "Callan Rydz beat the ninth seed 3-1. Humphries beat Bradley Brooks 3-0 and 17-year-old Archie Self won a thriller."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Darts News",
+     "url": "https://dartsnews.com/pdc/world-darts-championship-two-days-after-career-best-display-nathan-aspinall-falls-to-callan-rydz-as-17-year-old-archie-self-wins-five-set-thriller"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Tim Sweeney verdedigt verbod op AI-training met Fortnite",
+      "en": "Tim Sweeney defends ban on AI training with Fortnite"
+     },
+     "s": {
+      "nl": "Volgens de Epic-topman bevat Fortnite te veel merken van anderen. Critici vinden het hypocriet, omdat Epic zelf volop op AI inzet.",
+      "en": "Epic's chief says Fortnite contains too much third-party IP. Critics call it hypocritical as Epic itself goes all in on AI."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Kotaku",
+     "url": "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653"
+    },
+    {
+     "h": {
+      "nl": "Kim Kardashian krijgt eigen Winterfest-skin in Fortnite",
+      "en": "Kim Kardashian gets a Winterfest skin in Fortnite"
+     },
+     "s": {
+      "nl": "De bundel met outfit, pickaxe en emote staat in de Item Shop. Winterfest loopt tot 8 januari met veertien gratis cadeaus.",
+      "en": "The bundle with outfit, pickaxe and emote is in the Item Shop. Winterfest runs until January 8 with fourteen free presents."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/news/fortnite-reveals-kim-kardashians-winterfest-skin-and-release-date/"
+    },
+    {
+     "h": {
+      "nl": "Acteur Richard Portnow, advocaat in The Sopranos, overleden",
+      "en": "Actor Richard Portnow, lawyer in The Sopranos, has died"
+     },
+     "s": {
+      "nl": "Portnow werd 79. Hij speelde advocaat Mel Melvoin in dertien afleveringen en had tientallen bijrollen in films.",
+      "en": "Portnow was 79. He played lawyer Mel Melvoin in thirteen episodes and had dozens of film supporting roles."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644957-richard-portnow-79-bekend-van-rol-als-advocaat-in-serie-the-sopranos-overleden"
+    },
+    {
+     "h": {
+      "nl": "Nintendo heeft zes van de tien bestverkochte fysieke games in Groot-Brittannië",
+      "en": "Nintendo holds six of the UK's top ten physical games"
+     },
+     "s": {
+      "nl": "GTA 6 staat nog altijd bovenaan. De rest van de top tien wordt gedomineerd door Switch 2-titels.",
+      "en": "GTA 6 is still number one. Switch 2 titles dominate the rest of the top ten."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Nintendo Life",
+     "url": "https://www.nintendolife.com/news/2026/12/uk-charts-nintendos-dominating-with-6-games-in-the-top-10"
+    },
+    {
+     "h": {
+      "nl": "Destiny: Rising stopt op 21 februari",
+      "en": "Destiny: Rising shuts down on February 21"
+     },
+     "s": {
+      "nl": "NetEase haalt de mobiele game offline. Aankopen en nieuwe aanmeldingen zijn al stopgezet.",
+      "en": "NetEase is taking the mobile game offline. Purchases and sign-ups have already ended."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Gaming Route",
+     "url": "https://gamingroute.com/destiny-rising-shutdown-date/"
+    }
+   ]
+  }
+ ]
+}
