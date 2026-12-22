@@ -1,38 +1,14 @@
 {
  "dateIso": "2026-12-22",
- "updated": "12:25",
+ "updated": "17:44",
  "items": [
-  {
-   "nl": "<b>Net binnen</b> China meldt drie MERS-besmettingen in Xinjiang, één patiënt overleden",
-   "en": "<b>Just in</b> China reports three MERS cases in Xinjiang, one patient died"
-  },
-  {
-   "nl": "<b>Net binnen</b> Egyptisch muziekicoon Mohamed Mounir (72) overleden",
-   "en": "<b>Just in</b> Egyptian music icon Mohamed Mounir dies at 72"
-  },
-  {
-   "nl": "<b>Vandaag</b> Israëlische premier Eisenkot bij Trump in Mar-a-Lago",
-   "en": "<b>Today</b> Israeli PM Eisenkot meets Trump at Mar-a-Lago"
-  },
-  {
-   "nl": "<b>Vandaag</b> Uitspraak in Argentijns proces over de dood van Maradona",
-   "en": "<b>Today</b> Verdict in Argentine trial over Maradona's death"
-  },
-  {
-   "nl": "<b>Deze week</b> Handtekening Trump is laatste stap voor de anti-ASML-wet",
-   "en": "<b>This week</b> Trump's signature is the last step for the anti-ASML law"
-  },
-  {
-   "nl": "<b>Vanavond</b> WK darts gaat door, met onder meer Gary Anderson tegen Michael Smith",
-   "en": "<b>Tonight</b> Darts Worlds continue, including Gary Anderson v Michael Smith"
-  },
-  {
-   "nl": "<b>Zo 27 dec</b> Premier League: Nottingham Forest tegen Manchester United",
-   "en": "<b>Sun 27 Dec</b> Premier League: Nottingham Forest v Manchester United"
-  },
-  {
-   "nl": "<b>31 dec</b> Deadline om oude Copilot-chats over te zetten",
-   "en": "<b>31 Dec</b> Deadline to migrate old Copilot chats"
-  }
+  {"nl": "<b>Net binnen</b> Maradona-proces: zes veroordeeld, arts Luque krijgt tien jaar cel", "en": "<b>Just in</b> Maradona trial: six convicted, doctor Luque gets ten years"},
+  {"nl": "<b>Net binnen</b> Rijkswaterstaat stopt livebeelden van snelwegcamera's uit vrees voor Russische spionage", "en": "<b>Just in</b> Dutch road authority ends live highway camera feeds over Russian spying fears"},
+  {"nl": "<b>Net binnen</b> Koelsysteem op ruimtestation ISS uitgevallen, herstart lukt nog niet", "en": "<b>Just in</b> Cooling system on the ISS fails, restart not yet successful"},
+  {"nl": "<b>Vanavond</b> Premier Eisenkot bij Trump in Mar-a-Lago, Iran staat bovenaan de agenda", "en": "<b>Tonight</b> PM Eisenkot meets Trump at Mar-a-Lago, Iran tops the agenda"},
+  {"nl": "<b>Vanavond</b> WK darts: avondsessie met vier partijen uit de tweede ronde", "en": "<b>Tonight</b> Darts Worlds: evening session with four second-round matches"},
+  {"nl": "<b>Deze week</b> Handtekening Trump is laatste stap voor de anti-ASML-wet", "en": "<b>This week</b> Trump's signature is the last step for the anti-ASML law"},
+  {"nl": "<b>Zo 27 dec</b> Premier League: Nottingham Forest tegen Manchester United", "en": "<b>Sun 27 Dec</b> Premier League: Nottingham Forest v Manchester United"},
+  {"nl": "<b>31 dec</b> Deadline om oude Copilot-chats over te zetten", "en": "<b>31 Dec</b> Deadline to migrate old Copilot chats"}
  ]
 }
