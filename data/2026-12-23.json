@@ -1,0 +1,461 @@
+{
+ "dateIso": "2026-12-23",
+ "updated": "07:30",
+ "sections": [
+  {
+   "id": "wereld",
+   "color": "mint",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Trump en Eisenkot hebben geen plannen voor nieuwe aanvallen op Iran",
+      "en": "Trump and Eisenkot have no plans for new strikes on Iran"
+     },
+     "s": {
+      "nl": "De nieuwe Israëlische premier sprak ruim een uur met Trump in Mar-a-Lago. Trump noemt Iran nu te zwak voor nieuwe actie en steunt Israël als het Hamas met geweld ontwapent.",
+      "en": "Israel's new PM met Trump for over an hour at Mar-a-Lago. Trump says Iran is too weak to warrant new action and backs Israel if it disarms Hamas by force."
+     },
+     "i": {
+      "nl": "Minder kans op escalatie kan de olieprijs en daarmee de prijs aan de pomp drukken.",
+      "en": "Lower escalation risk could ease oil and pump prices."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645075-israelische-premier-eisenkot-op-bezoek-bij-trump-de-beste-vriend-van-israel"
+    },
+    {
+     "h": {
+      "nl": "Doden bij Russische aanvallen op Kyiv, vanavond begint kerstbestand",
+      "en": "Deaths in Russian strikes on Kyiv, Christmas truce starts tonight"
+     },
+     "s": {
+      "nl": "In Kyiv vielen een dode en veertien gewonden, in Zaporizja zes doden. Delen van Kyiv zitten zonder stroom en water. Om 22.01 uur gaat een bestand in tot zaterdagavond.",
+      "en": "One dead and 14 injured in Kyiv, six dead in Zaporizhzhia. Parts of Kyiv lack power and water. A truce starts at 22:01 Dutch time until Saturday night."
+     },
+     "i": {
+      "nl": "Een bestand dat standhoudt, is de eerste test voor het vredesproces dat Nederland via de EU steunt.",
+      "en": "A holding truce is a first test for the peace process the Netherlands backs via the EU."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645076-dode-en-gewonden-bij-russische-aanvallen-op-kyiv"
+    },
+    {
+     "h": {
+      "nl": "Ontploffingen bij Servische munitiefabriek waarschijnlijk door Russische drones",
+      "en": "Serbian munitions plant blasts likely caused by Russian drones"
+     },
+     "s": {
+      "nl": "Volgens de New York Times zien westerse inlichtingendiensten de Russische GRU achter de aanval. Het dodental steeg naar twintig. Moskou ontkent.",
+      "en": "Per the New York Times, Western intelligence suspects Russia's GRU. The death toll rose to 20. Moscow denies involvement."
+     },
+     "i": {
+      "nl": "Het past in een Russische sabotagecampagne tegen Europese defensie, waar ook Nederland op let.",
+      "en": "It fits a Russian sabotage campaign against European defence that also concerns the Netherlands."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645074-nyt-explosies-munitiefabriek-servie-vermoedelijk-veroorzaakt-door-drones"
+    },
+    {
+     "h": {
+      "nl": "Merz blokkeert onderzoek naar een verbod op de AfD",
+      "en": "Merz blocks inquiry into banning the AfD"
+     },
+     "s": {
+      "nl": "De Duitse bondskanselier vindt dat een verbodsonderzoek AfD-kiezers radicaliseert. De Bondsraad stemde vrijdag juist voor, coalitiepartner SPD wil een verbod.",
+      "en": "The German chancellor says a ban inquiry would radicalise AfD voters. The Bundesrat voted for one on Friday and coalition partner SPD wants a ban."
+     },
+     "i": {
+      "nl": "Het debat in Duitsland raakt ook de discussie over extreemrechts in Nederland.",
+      "en": "The German debate echoes Dutch discussions about the far right."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644977-merz-blokkeert-onderzoek-naar-afd-verbod-geeft-verkeerde-boodschap-af"
+    },
+    {
+     "h": {
+      "nl": "Jongen van zestien uit Hoeksche Waard opgepakt voor terroristische plannen",
+      "en": "16-year-old from Hoeksche Waard held over terror plans"
+     },
+     "s": {
+      "nl": "Hij zocht online naar bomhandleidingen en had contact met mensen rond IS, maar had nog geen doelwit. De AIVD tipte de politie, zijn voorarrest is verlengd.",
+      "en": "He searched online for bomb instructions and had contact with IS-linked people, but no target yet. The AIVD tipped off police."
+     },
+     "i": {
+      "nl": "Het is opnieuw een tiener: de NCTV waarschuwt al langer voor online radicalisering van jongeren.",
+      "en": "Another teenager: the NCTV has long warned about online radicalisation of youth."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645014-weer-tiener-opgepakt-voor-voorbereiding-terroristische-aanslag-nu-jongen-van-16"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "color": "lime",
+   "code": "BZ",
+   "title": {
+    "nl": "Business",
+    "en": "Business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "ABN Amro bouwt bankdiensten aan Strafhof af door Amerikaanse sancties",
+      "en": "ABN Amro to wind down banking for the ICC over US sanctions"
+     },
+     "s": {
+      "nl": "Volgens Reuters stopt de bank in februari. De sancties gaan in april in en ABN haalt zo'n twintig procent van de winst uit de VS. Premier Jetten vroeg de bank eerder te blijven.",
+      "en": "Per Reuters the bank stops in February. Sanctions start in April and ABN earns about 20% of profit in the US. PM Jetten urged it to stay."
+     },
+     "i": {
+      "nl": "Het Strafhof in Den Haag dreigt zonder Nederlandse bank te komen, een gevoelige zaak voor het kabinet.",
+      "en": "The ICC in The Hague risks losing its Dutch bank, a sensitive issue for the cabinet."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645045-abn-amro-gaat-diensten-aan-internationaal-strafhof-afbouwen-vanwege-sancties-vs"
+    },
+    {
+     "h": {
+      "nl": "Chipaandelen onderuit na afwaardering Nvidia, ook ASML verliest vier procent",
+      "en": "Chip stocks slide after Nvidia downgrade, ASML down 4%"
+     },
+     "s": {
+      "nl": "S&P verlaagde de kredietscore van Nvidia naar AA-min door zorgen over interne controle. Samen met de chipwet die naar Trump gaat, zakte de Nasdaq ruim één procent.",
+      "en": "S&P cut Nvidia to AA- over internal control concerns. With the chip bill heading to Trump, the Nasdaq fell over 1%."
+     },
+     "i": {
+      "nl": "Voor ASML en Besi-beleggers blijft de Amerikaanse chipwet de grote onzekerheid.",
+      "en": "For ASML and Besi investors the US chip law remains the big uncertainty."
+     },
+     "src": "Stocktitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    },
+    {
+     "h": {
+      "nl": "Brentolie stijgt naar bijna 94 dollar na aanval op tanker bij Basra",
+      "en": "Brent rises to nearly $94 after tanker strike at Basra"
+     },
+     "s": {
+      "nl": "Olie werd bijna vier procent duurder door aanhoudende aanvallen in de Golf. De Amerikaanse tienjaarsrente blijft boven de vijf procent.",
+      "en": "Oil rose almost 4% on continuing Gulf attacks. The US 10-year yield stays above 5%."
+     },
+     "i": {
+      "nl": "Duurdere olie zet druk op benzineprijzen en de inflatie hier.",
+      "en": "Pricier oil pushes up Dutch fuel prices and inflation."
+     },
+     "src": "Eurasia Business News",
+     "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+    },
+    {
+     "h": {
+      "nl": "Werkgevers willen volgend jaar minder praten over loon in cao's",
+      "en": "Employers want less focus on wages in next year's pay talks"
+     },
+     "s": {
+      "nl": "MKB-Nederland, VNO-NCW en AWVN willen ruimte voor investeringen en scholing. FNV eist 5,5 procent loonsverhoging en wijst op de hoge inflatie.",
+      "en": "MKB-Nederland, VNO-NCW and AWVN want room for investment and training. FNV demands 5.5% and points to high inflation."
+     },
+     "i": {
+      "nl": "Voor MKB-ondernemers bepaalt dit hoeveel ruimte er overblijft voor investeringen in bijvoorbeeld AI.",
+      "en": "For SMEs this sets how much room is left to invest, for instance in AI."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645006-werkgevers-volgend-jaar-minder-aandacht-voor-loon-bij-cao-overleg"
+    },
+    {
+     "h": {
+      "nl": "Eigenaar moet 8,6 miljoen euro in noodlijdend moederbedrijf van Bruna steken",
+      "en": "Owner ordered to inject 8.6 million euros into Bruna's parent"
+     },
+     "s": {
+      "nl": "De rechter dwingt Lector Capital binnen 48 uur te betalen aan Audax. Dat bedrijf heeft 91 Bruna-winkels en bijna achthonderd werknemers en dreigt failliet te gaan.",
+      "en": "A judge ordered Lector Capital to pay Audax within 48 hours. Audax runs 91 Bruna stores, employs nearly 800 and faces bankruptcy."
+     },
+     "i": {
+      "nl": "Het geeft de Bruna-winkels in Nederland tijd om de schulden te herstructureren.",
+      "en": "It buys Dutch Bruna stores time to restructure debt."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645017-eigenaren-van-moederbedrijf-bruna-moeten-van-rechter-miljoenen-in-bedrijf-steken"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "color": "pink",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Anthropic brengt Claude Opus 5.6 en Sonnet 5.6 uit voor dezelfde prijs",
+      "en": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at the same price"
+     },
+     "s": {
+      "nl": "De nieuwe modellen kosten evenveel als hun voorgangers. Nieuwe beveiligingen laten Opus wel weigeren bij hulp aan het trainen van taalmodellen, wat kritiek oplevert.",
+      "en": "The new models cost the same as before. New safeguards make Opus decline help with pretraining language models, drawing criticism."
+     },
+     "i": {
+      "nl": "Voor AI-adviseurs in het MKB: meer prestaties zonder hogere kosten per klant.",
+      "en": "For SME AI advisers: more capability without higher cost per client."
+     },
+     "src": "Quartz",
+     "url": "https://qz.com/anthropic-claude-opus-sonnet-5-6-launch-safeguards-122126"
+    },
+    {
+     "h": {
+      "nl": "Duizenden nepskills voor AI-agents verspreiden een Windows-infostealer",
+      "en": "Thousands of fake AI agent skills spread a Windows infostealer"
+     },
+     "s": {
+      "nl": "Beveiliger JFrog vond ruim achtduizend kwaadaardige skills die via de ranglijst van skills.sh bovenaan kwamen. Die zijn inmiddels verwijderd.",
+      "en": "JFrog found over 8,000 malicious skills that gamed the skills.sh rankings. They have since been removed."
+     },
+     "i": {
+      "nl": "Bedrijven die agents inzetten, moeten skills net zo streng controleren als software.",
+      "en": "Firms using agents should vet skills as strictly as software."
+     },
+     "src": "JFrog",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    },
+    {
+     "h": {
+      "nl": "SpaceX vangt voor het eerst een volledige Starship-raket weer op",
+      "en": "SpaceX catches a full Starship rocket for the first time"
+     },
+     "s": {
+      "nl": "Zowel de booster als het bovenste deel keerde terug naar de lanceertoren in Texas. Musk spreekt van een doorbraak naar volledig herbruikbare raketten.",
+      "en": "Both the booster and the upper stage returned to the tower in Texas. Musk calls it a breakthrough toward full reuse."
+     },
+     "i": {
+      "nl": "Goedkopere lanceringen zetten de Europese ruimtevaart, ook ESTEC in Noordwijk, verder onder druk.",
+      "en": "Cheaper launches pressure European space, including ESTEC in Noordwijk."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645063-mijlpaal-voor-ruimtevaart-voor-het-eerst-volledige-raket-opgevangen"
+    },
+    {
+     "h": {
+      "nl": "Hackers stelen ID-gegevens van bijna 300.000 Belgen bij Bpost",
+      "en": "Hackers steal ID data of nearly 300,000 Belgians at Bpost"
+     },
+     "s": {
+      "nl": "Ook zo'n honderdduizend zakelijke contactgegevens zijn buitgemaakt. Bpost waarschuwt voor gerichte fraude en zegt dat de systemen weer werken.",
+      "en": "About 100,000 business contacts were also taken. Bpost warns of targeted fraud and says systems are working again."
+     },
+     "i": {
+      "nl": "Wees alert op nepberichten over pakketjes, ook in Nederland, nu de kerstdrukte piekt.",
+      "en": "Watch out for fake parcel messages in the Netherlands during the Christmas rush."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645068-bijna-300-000-id-kaartgegevens-gestolen-bij-cyberaanval-op-belgisch-postbedrijf"
+    },
+    {
+     "h": {
+      "nl": "Google zet coding-app Antigravity op telefoons, maar niet in Europa",
+      "en": "Google puts Antigravity coding app on phones, but not in Europe"
+     },
+     "s": {
+      "nl": "Met de app starten en keuren ontwikkelaars AI-agents goed vanaf hun telefoon. De EER, het VK en Zwitserland zijn zonder uitleg uitgesloten.",
+      "en": "The app lets developers start and approve AI agents from their phone. The EEA, UK and Switzerland are excluded without explanation."
+     },
+     "i": {
+      "nl": "Nederlandse ontwikkelaars kunnen de app voorlopig niet gebruiken.",
+      "en": "Dutch developers can't use the app for now."
+     },
+     "src": "ShiftDelete",
+     "url": "https://shiftdelete.net/en/google-antigravity-mobile-app-android-ios"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "color": "blue",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Van Barneveld verrast met zege op Van Duijvenbode, ook Van Veen door",
+      "en": "Van Barneveld stuns Van Duijvenbode, Van Veen also through"
+     },
+     "s": {
+      "nl": "Van Barneveld won met 3-1 in sets van het nummer 23 van de plaatsingslijst. Vorig jaar finalist Van Veen versloeg Coates met 3-0 en een gemiddelde van 103,6.",
+      "en": "Van Barneveld beat the 23rd seed 3-1 in sets. Last year's finalist Van Veen beat Coates 3-0 averaging 103.6."
+     },
+     "i": {
+      "nl": "Vandaag spelen Nijman en Van Gerwen hun partij.",
+      "en": "Nijman and Van Gerwen play today."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645058-van-barneveld-laat-oude-tijden-herleven-met-verrassende-zege-ook-van-veen-door-op-wk"
+    },
+    {
+     "h": {
+      "nl": "Premier League zaterdag terug met zeven duels op Boxing Day",
+      "en": "Premier League returns Saturday with seven Boxing Day matches"
+     },
+     "s": {
+      "nl": "Liverpool speelt bij Hull, Newcastle ontvangt Manchester City. Zondag speelt hekkensluiter United tegen Nottingham Forest en gaat Arsenal naar Crystal Palace.",
+      "en": "Liverpool visit Hull and Newcastle host Man City. On Sunday bottom side United face Forest and Arsenal visit Crystal Palace."
+     },
+     "i": {
+      "nl": "Kijk of Van Dijk en Gakpo bij Liverpool in actie komen.",
+      "en": "Watch for Van Dijk and Gakpo at Liverpool."
+     },
+     "src": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+    },
+    {
+     "h": {
+      "nl": "Taylor en Noslin winnen met Lazio de Italiaanse Supercup",
+      "en": "Taylor and Noslin win the Italian Supercup with Lazio"
+     },
+     "s": {
+      "nl": "Lazio versloeg Inter met 2-1 in Milaan dankzij twee goals van Isaksen. Beide Nederlanders stonden in de basis en pakken hun eerste prijs bij de club.",
+      "en": "Lazio beat Inter 2-1 in Milan with two goals from Isaksen. Both Dutchmen started and won their first trophy at the club."
+     },
+     "i": {
+      "nl": "Een eerste prijs voor twee Oranje-kandidaten.",
+      "en": "A first trophy for two Netherlands hopefuls."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645070-taylor-en-noslin-pakken-eerste-prijs-met-lazio-door-zege-op-inter-in-italiaanse-supercup"
+    },
+    {
+     "h": {
+      "nl": "Roberto Martínez volgt Pochettino op als bondscoach van de VS",
+      "en": "Roberto Martínez succeeds Pochettino as US coach"
+     },
+     "s": {
+      "nl": "De oud-coach van Portugal en België neemt het over van Pochettino, die naar Manchester United vertrekt.",
+      "en": "The former Portugal and Belgium coach replaces Pochettino, who leaves for Manchester United."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644907-martinez-nieuwe-bondscoach-van-verenigde-staten-na-vertrek-pochettino"
+    },
+    {
+     "h": {
+      "nl": "Las Vegas krijgt een NBA-team vanaf seizoen 2029/2030",
+      "en": "Las Vegas gets an NBA team from 2029/30"
+     },
+     "s": {
+      "nl": "Erfgenamen van de Walmart-familie investeren zo'n 13 miljard dollar in de licentie en een nieuwe arena. Las Vegas heeft dan teams in alle vier grote Amerikaanse competities.",
+      "en": "Walmart heirs invest about $13 billion in the fee and a new arena. Las Vegas will then have teams in all four major US leagues."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645073-las-vegas-krijgt-nba-team-kwartet-amerikaanse-sporten-in-sin-city-compleet"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "color": "lav",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Clint Eastwood op 96-jarige leeftijd overleden",
+      "en": "Clint Eastwood dies aged 96"
+     },
+     "s": {
+      "nl": "Hij overleed thuis op zijn ranch in Californië. Eastwood brak door in de westerns van Sergio Leone en won regie-Oscars voor Unforgiven en Million Dollar Baby.",
+      "en": "He died at his California ranch. Eastwood rose to fame in Sergio Leone's westerns and won directing Oscars for Unforgiven and Million Dollar Baby."
+     },
+     "i": {
+      "nl": "Verwacht extra uitzendingen van zijn films op Nederlandse zenders en streamingdiensten.",
+      "en": "Expect tribute screenings on Dutch channels and streamers."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645077-acteur-en-regisseur-clint-eastwood-96-overleden"
+    },
+    {
+     "h": {
+      "nl": "Avengers: Doomsday passeert al de grens van een miljard dollar",
+      "en": "Avengers: Doomsday already passes one billion dollars"
+     },
+     "s": {
+      "nl": "Na de recordopening haalde de film ook een recordmaandag van 47 miljoen dollar in de VS.",
+      "en": "After its record opening the film also set a US Monday record of $47 million."
+     },
+     "i": {
+      "nl": "Ook in Nederlandse bioscopen is het de kassakraker van de kerstvakantie.",
+      "en": "It is also the Christmas holiday blockbuster in Dutch cinemas."
+     },
+     "src": "Deadline",
+     "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-billion-monday-record-1237256529/"
+    },
+    {
+     "h": {
+      "nl": "Eerste volledige trailer van de Zelda-film met echte acteurs",
+      "en": "First full trailer for the live-action Zelda film"
+     },
+     "s": {
+      "nl": "Benjamin Evan Ainsworth speelt Link, Bo Bragason Zelda. De film draait vanaf 30 april 2027 in de bioscoop.",
+      "en": "Benjamin Evan Ainsworth plays Link and Bo Bragason Zelda. The film opens on 30 April 2027."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer"
+    },
+    {
+     "h": {
+      "nl": "Remake van Star Wars: KOTOR komt niet direct in Game Pass",
+      "en": "Star Wars: KOTOR remake won't be day-one on Game Pass"
+     },
+     "s": {
+      "nl": "Dat zegt de baas van ontwikkelaar Saber. De game verschijnt op PS5, Xbox Series, Switch 2 en pc.",
+      "en": "Saber's CEO says so. The game comes to PS5, Xbox Series, Switch 2 and PC."
+     },
+     "i": {
+      "nl": "Game Pass-abonnees moeten de game dus apart kopen.",
+      "en": "Game Pass subscribers will need to buy it separately."
+     },
+     "src": "Kotaku",
+     "url": "https://kotaku.com/kotor-wont-be-on-game-pass-day-one-2001012366"
+    },
+    {
+     "h": {
+      "nl": "Drunken Goddess Reflux verkoopt drie miljoen keer in twee weken",
+      "en": "Drunken Goddess Reflux sells three million in two weeks"
+     },
+     "s": {
+      "nl": "De maker schrapte eerder een demo uit angst dat AI de game zou kopiëren. Bij de lancering speelden ruim 128.000 mensen tegelijk.",
+      "en": "The developer had cancelled a demo over AI cloning fears. Over 128,000 played concurrently at launch."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/"
+    }
+   ]
+  }
+ ]
+}

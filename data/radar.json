@@ -1,14 +1,34 @@
 {
- "dateIso": "2026-12-22",
- "updated": "17:44",
+ "dateIso": "2026-12-23",
+ "updated": "07:30",
  "items": [
-  {"nl": "<b>Net binnen</b> Maradona-proces: zes veroordeeld, arts Luque krijgt tien jaar cel", "en": "<b>Just in</b> Maradona trial: six convicted, doctor Luque gets ten years"},
-  {"nl": "<b>Net binnen</b> Rijkswaterstaat stopt livebeelden van snelwegcamera's uit vrees voor Russische spionage", "en": "<b>Just in</b> Dutch road authority ends live highway camera feeds over Russian spying fears"},
-  {"nl": "<b>Net binnen</b> Koelsysteem op ruimtestation ISS uitgevallen, herstart lukt nog niet", "en": "<b>Just in</b> Cooling system on the ISS fails, restart not yet successful"},
-  {"nl": "<b>Vanavond</b> Premier Eisenkot bij Trump in Mar-a-Lago, Iran staat bovenaan de agenda", "en": "<b>Tonight</b> PM Eisenkot meets Trump at Mar-a-Lago, Iran tops the agenda"},
-  {"nl": "<b>Vanavond</b> WK darts: avondsessie met vier partijen uit de tweede ronde", "en": "<b>Tonight</b> Darts Worlds: evening session with four second-round matches"},
-  {"nl": "<b>Deze week</b> Handtekening Trump is laatste stap voor de anti-ASML-wet", "en": "<b>This week</b> Trump's signature is the last step for the anti-ASML law"},
-  {"nl": "<b>Zo 27 dec</b> Premier League: Nottingham Forest tegen Manchester United", "en": "<b>Sun 27 Dec</b> Premier League: Nottingham Forest v Manchester United"},
-  {"nl": "<b>31 dec</b> Deadline om oude Copilot-chats over te zetten", "en": "<b>31 Dec</b> Deadline to migrate old Copilot chats"}
+  {
+   "nl": "<b>11:00</b> Hof Amsterdam doet uitspraak in hoger beroep van Quincy Promes",
+   "en": "<b>11:00</b> Amsterdam appeals court rules in Quincy Promes case"
+  },
+  {
+   "nl": "<b>14:30</b> VS: groeicijfer derde kwartaal en PCE-inflatie november",
+   "en": "<b>14:30</b> US: Q3 GDP and November PCE inflation"
+  },
+  {
+   "nl": "<b>Vandaag</b> WK darts: Nijman tegen Hopp, Van Gerwen tegen Keane Barry",
+   "en": "<b>Today</b> Darts Worlds: Nijman v Hopp, Van Gerwen v Keane Barry"
+  },
+  {
+   "nl": "<b>22:01</b> Kerstbestand Oekraïne en Rusland gaat in, loopt tot zaterdagavond",
+   "en": "<b>22:01</b> Ukraine-Russia Christmas truce starts, runs to Saturday night"
+  },
+  {
+   "nl": "<b>Do 24 dec</b> Wall Street sluit vervroegd om 19:00",
+   "en": "<b>Thu 24 Dec</b> Wall Street closes early at 19:00"
+  },
+  {
+   "nl": "<b>Za 26 dec</b> Boxing Day: Hull tegen Liverpool (18:30), Newcastle tegen Man City (21:00)",
+   "en": "<b>Sat 26 Dec</b> Boxing Day: Hull v Liverpool (18:30), Newcastle v Man City (21:00)"
+  },
+  {
+   "nl": "<b>Zo 27 dec</b> Man United tegen Forest (17:30), Crystal Palace tegen Arsenal (20:00)",
+   "en": "<b>Sun 27 Dec</b> Man United v Forest (17:30), Crystal Palace v Arsenal (20:00)"
+  }
  ]
 }
