@@ -1,38 +1,13 @@
 {
  "dateIso": "2026-12-23",
- "updated": "12:19",
+ "updated": "17:45",
  "items": [
-  {
-   "nl": "<b>Net binnen</b> Quincy Promes in hoger beroep veroordeeld tot acht jaar cel",
-   "en": "<b>Just in</b> Quincy Promes gets eight years in prison on appeal"
-  },
-  {
-   "nl": "<b>Net binnen</b> Russische aanvallen op Kyiv en Zaporizja kort voor kerstbestand, zeker tien doden",
-   "en": "<b>Just in</b> Russian strikes on Kyiv and Zaporizhzhia before truce, at least ten dead"
-  },
-  {
-   "nl": "<b>Net binnen</b> Zelensky belt vandaag met Trump over het kerstbestand",
-   "en": "<b>Just in</b> Zelensky to call Trump today about the holiday truce"
-  },
-  {
-   "nl": "<b>14:30</b> VS: groeicijfer derde kwartaal en PCE-inflatie november",
-   "en": "<b>14:30</b> US: Q3 GDP and November PCE inflation"
-  },
-  {
-   "nl": "<b>Vandaag</b> WK darts: Nijman tegen Hopp, Van Gerwen tegen Keane Barry",
-   "en": "<b>Today</b> Darts Worlds: Nijman v Hopp, Van Gerwen v Keane Barry"
-  },
-  {
-   "nl": "<b>22:01</b> Kerstbestand Oekraïne en Rusland gaat in, loopt tot zaterdagavond",
-   "en": "<b>22:01</b> Ukraine-Russia Christmas truce starts, runs to Saturday night"
-  },
-  {
-   "nl": "<b>Do 24 dec</b> Wall Street sluit vervroegd om 19:00",
-   "en": "<b>Thu 24 Dec</b> Wall Street closes early at 19:00"
-  },
-  {
-   "nl": "<b>Za 26 dec</b> Boxing Day: Hull tegen Liverpool (18:30), Newcastle tegen Man City (21:00)",
-   "en": "<b>Sat 26 Dec</b> Boxing Day: Hull v Liverpool (18:30), Newcastle v Man City (21:00)"
-  }
+  {"nl": "<b>Net binnen</b> Kremlin: Rusland houdt zich aan kerstbestand vanaf vanavond", "en": "<b>Just in</b> Kremlin says Russia will stick to tonight's holiday truce"},
+  {"nl": "<b>Net binnen</b> Amerikaanse economie groeide derde kwartaal 4,3 procent, kern-PCE 2,6 procent", "en": "<b>Just in</b> US economy grew 4.3% in Q3, core PCE at 2.6%"},
+  {"nl": "<b>Net binnen</b> WK darts: Kevin Doets wint met 3-0 van Dawid Herberg", "en": "<b>Just in</b> Darts Worlds: Kevin Doets beats Dawid Herberg 3-0"},
+  {"nl": "<b>20:00</b> WK darts: Nijman tegen Hopp, rond 22:00 Van Gerwen tegen Keane Barry", "en": "<b>20:00</b> Darts Worlds: Nijman v Hopp, around 22:00 Van Gerwen v Keane Barry"},
+  {"nl": "<b>22:01</b> Kerstbestand Oekraïne en Rusland gaat in, loopt tot zaterdagavond", "en": "<b>22:01</b> Ukraine-Russia Christmas truce starts, runs to Saturday night"},
+  {"nl": "<b>Do 24 dec</b> Wall Street sluit vervroegd om 19:00", "en": "<b>Thu 24 Dec</b> Wall Street closes early at 19:00"},
+  {"nl": "<b>Za 26 dec</b> Boxing Day: Hull tegen Liverpool (18:30), Newcastle tegen Man City (21:00)", "en": "<b>Sat 26 Dec</b> Boxing Day: Hull v Liverpool (18:30), Newcastle v Man City (21:00)"}
  ]
 }
