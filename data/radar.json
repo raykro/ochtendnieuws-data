@@ -1,10 +1,18 @@
 {
  "dateIso": "2026-12-23",
- "updated": "07:30",
+ "updated": "12:19",
  "items": [
   {
-   "nl": "<b>11:00</b> Hof Amsterdam doet uitspraak in hoger beroep van Quincy Promes",
-   "en": "<b>11:00</b> Amsterdam appeals court rules in Quincy Promes case"
+   "nl": "<b>Net binnen</b> Quincy Promes in hoger beroep veroordeeld tot acht jaar cel",
+   "en": "<b>Just in</b> Quincy Promes gets eight years in prison on appeal"
+  },
+  {
+   "nl": "<b>Net binnen</b> Russische aanvallen op Kyiv en Zaporizja kort voor kerstbestand, zeker tien doden",
+   "en": "<b>Just in</b> Russian strikes on Kyiv and Zaporizhzhia before truce, at least ten dead"
+  },
+  {
+   "nl": "<b>Net binnen</b> Zelensky belt vandaag met Trump over het kerstbestand",
+   "en": "<b>Just in</b> Zelensky to call Trump today about the holiday truce"
   },
   {
    "nl": "<b>14:30</b> VS: groeicijfer derde kwartaal en PCE-inflatie november",
@@ -25,10 +33,6 @@
   {
    "nl": "<b>Za 26 dec</b> Boxing Day: Hull tegen Liverpool (18:30), Newcastle tegen Man City (21:00)",
    "en": "<b>Sat 26 Dec</b> Boxing Day: Hull v Liverpool (18:30), Newcastle v Man City (21:00)"
-  },
-  {
-   "nl": "<b>Zo 27 dec</b> Man United tegen Forest (17:30), Crystal Palace tegen Arsenal (20:00)",
-   "en": "<b>Sun 27 Dec</b> Man United v Forest (17:30), Crystal Palace v Arsenal (20:00)"
   }
  ]
 }
