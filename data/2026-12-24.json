@@ -1,0 +1,546 @@
+{
+ "dateIso": "2026-12-24",
+ "updated": "07:00",
+ "sections": [
+  {
+   "id": "business",
+   "code": "BZ",
+   "title": {
+    "nl": "Business wereld",
+    "en": "Global business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "VS en China verlengen hun handelsbestand met zes maanden",
+      "en": "US and China extend their trade truce by six months"
+     },
+     "s": {
+      "nl": "Het bestand loopt nu tot 10 juli. Wel dreigt China met een verbod op zeldzame aardmetalen als Trump de nieuwe chipwet tekent.",
+      "en": "The truce now runs to July 10. China is still weighing a rare earth export ban if Trump signs the new chip bill."
+     },
+     "i": {
+      "nl": "Voor ASML en andere Nederlandse exporteurs neemt de onzekerheid voorlopig iets af.",
+      "en": "For ASML and other Dutch exporters, uncertainty eases somewhat for now."
+     },
+     "src": "Axios",
+     "url": "https://www.axios.com/2026/12/23/china-trade-truce-chips"
+    },
+    {
+     "h": {
+      "nl": "Olieprijs zakt ruim drie procent nadat Trump aanval op Iran uitsluit",
+      "en": "Oil drops over 3% after Trump rules out a strike on Iran"
+     },
+     "s": {
+      "nl": "Brentolie sloot op 90,65 dollar per vat. Ook een sterkere dollar en hogere Amerikaanse voorraden drukten de prijs.",
+      "en": "Brent settled at $90.65 a barrel. A firmer dollar and higher US stocks also weighed on prices."
+     },
+     "i": {
+      "nl": "Dat geeft wat lucht aan de prijzen aan de pomp en aan de luchtvaart.",
+      "en": "That offers some relief at the pump and for airlines."
+     },
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html"
+    },
+    {
+     "h": {
+      "nl": "Altria en Japan Tobacco doen definitief bod van 40 pond op Imperial Brands",
+      "en": "Altria and Japan Tobacco make a final £40 bid for Imperial Brands"
+     },
+     "s": {
+      "nl": "Het bod in contanten noemen ze hun laatste. Het aandeel steeg ruim zeven procent, vandaag loopt de Britse deadline af.",
+      "en": "They call the cash offer final. The stock jumped over 7% and the UK takeover deadline expires today."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Quartz",
+     "url": "https://qz.com/altria-japan-tobacco-imperial-brands-final-bid-122326"
+    },
+    {
+     "h": {
+      "nl": "SAP wil Franse AI-start-up Pigment kopen voor zo'n drie miljard",
+      "en": "SAP moves to buy French AI startup Pigment for about three billion"
+     },
+     "s": {
+      "nl": "SAP voert exclusieve gesprekken over de planningssoftware. Het wordt de grootste overname sinds Qualtrics.",
+      "en": "SAP is in exclusive talks for the planning software maker. It would be its biggest deal since Qualtrics."
+     },
+     "i": {
+      "nl": "Voor Nederlandse SAP-klanten komt AI-planning zo dichter bij hun bestaande systemen.",
+      "en": "For Dutch SAP customers, AI planning moves closer to their existing systems."
+     },
+     "src": "The Next Web",
+     "url": "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn"
+    },
+    {
+     "h": {
+      "nl": "Amerikaans consumentenvertrouwen keldert naar 92,2",
+      "en": "US consumer confidence slumps to 92.2"
+     },
+     "s": {
+      "nl": "Dat is fors lager dan de 102,4 van november. Ook de verkoop van nieuwe woningen zakte naar het laagste punt in ruim vier jaar.",
+      "en": "That is well below November's 102.4. New home sales also fell to their lowest in more than four years."
+     },
+     "i": {
+      "nl": "Een zwakkere Amerikaanse consument raakt ook Nederlandse bedrijven die veel in de VS verkopen.",
+      "en": "A weaker US consumer also hits Dutch firms that sell heavily in America."
+     },
+     "src": "Zacks via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-23-105500626.html"
+    }
+   ]
+  },
+  {
+   "id": "nlbusiness",
+   "code": "NL",
+   "title": {
+    "nl": "Business NL",
+    "en": "Dutch business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "AEX sluit hoger en nadert een record",
+      "en": "AEX closes higher and nears a record"
+     },
+     "s": {
+      "nl": "De hoofdindex won 0,7 procent tot 1133 punten, gesteund door herstel van chipfondsen. AMG steeg ruim vijf procent op vrees voor Chinese exportbeperkingen.",
+      "en": "The index rose 0.7% to 1,133, helped by a chip rebound. AMG gained over 5% on fears of Chinese export curbs."
+     },
+     "i": {
+      "nl": "Voor beleggers sluit het beursjaar zo met een kerstrally af, vandaag is de beurs korter open.",
+      "en": "For investors the year ends with a Christmas rally, with a shortened session today."
+     },
+     "src": "ANP via Welingelichte Kringen",
+     "url": "https://www.welingelichtekringen.nl/economie/aex-blijft-stijgen-richting-eind-van-het-beursjaar"
+    },
+    {
+     "h": {
+      "nl": "Kwart van de bedrijven overweegt vertrek uit Nederland",
+      "en": "A quarter of firms consider leaving the Netherlands"
+     },
+     "s": {
+      "nl": "Het ondernemingsklimaat krijgt een 5,6, het laagste cijfer sinds de start van de meting. Ondernemers klagen over onvoorspelbaar beleid, belastingen en regeldruk.",
+      "en": "The business climate scores 5.6, the lowest since the survey began. Firms cite unpredictable policy, taxes and red tape."
+     },
+     "i": {
+      "nl": "Voor het nieuwe kabinet is dit een duidelijke opdracht om het vestigingsklimaat te verbeteren.",
+      "en": "For the new cabinet it is a clear call to improve the business climate."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2644863-laagste-rapportcijfer-voor-nederlands-ondernemersklimaat-in-drie-jaar-tijd"
+    },
+    {
+     "h": {
+      "nl": "Philips-dochter Respironics strafrechtelijk aangeklaagd in de VS",
+      "en": "Philips unit Respironics criminally charged in the US"
+     },
+     "s": {
+      "nl": "De schikking van 335 miljoen dollar is definitief. Respironics bleef apparaten verkopen terwijl het van de risico's wist.",
+      "en": "The $335 million settlement is final. Respironics kept selling devices while aware of the risks."
+     },
+     "i": {
+      "nl": "Voor beleggers verdwijnt zo een grote juridische onzekerheid rond Philips.",
+      "en": "For investors, a major legal uncertainty around Philips is now removed."
+     },
+     "src": "DutchNews",
+     "url": "https://dutchnews.nl/2026/12/philips-unit-criminally-charged-in-us-over-sleep-apnoea-devices"
+    },
+    {
+     "h": {
+      "nl": "Shell verkoopt belang in zonne-energiebedrijf Silicon Ranch aan Apollo",
+      "en": "Shell sells Silicon Ranch stake to Apollo"
+     },
+     "s": {
+      "nl": "De deal is bijna 1,5 miljard dollar waard. Shell stoot zo opnieuw duurzame bezittingen af.",
+      "en": "The deal is worth nearly $1.5 billion. Shell is again shedding renewable assets."
+     },
+     "i": {
+      "nl": "Voor aandeelhouders onderstreept dit dat Shell de focus verder op olie en gas legt.",
+      "en": "For shareholders it underlines Shell's sharper focus on oil and gas."
+     },
+     "src": "ESG Today",
+     "url": "https://www.esgtoday.com/apollo-to-acquire-1-5-billion-stake-in-clean-energy-producer-silicon-ranch-from-shell/"
+    },
+    {
+     "h": {
+      "nl": "TomTom koopt voor 15 miljoen euro eigen aandelen in",
+      "en": "TomTom launches a 15 million euro share buyback"
+     },
+     "s": {
+      "nl": "Het aandeel steeg ruim zes procent, na een zwaar jaar waarin de koers bijna halveerde.",
+      "en": "The stock rose over 6% after a tough year in which it nearly halved."
+     },
+     "i": {
+      "nl": "Het bedrijf geeft zo aan dat het zijn eigen aandeel te goedkoop vindt.",
+      "en": "The company signals it sees its own shares as undervalued."
+     },
+     "src": "Investing.com",
+     "url": "https://nl.investing.com/news/stock-market-news/waarom-stijgt-het-aandeel-tomtom-vandaag-zo-sterk-93CH-1006010"
+    }
+   ]
+  },
+  {
+   "id": "wereld",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Kerstbestand tussen Oekraïne en Rusland is ingegaan",
+      "en": "Ukraine-Russia Christmas truce has begun"
+     },
+     "s": {
+      "nl": "Het bestand duurt 48 uur. Vlak ervoor vuurde Rusland nog tientallen raketten af, vooral op Kyiv.",
+      "en": "The truce lasts 48 hours. Just before, Russia fired dozens of missiles, mainly at Kyiv."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Nieuws.nl / ANP",
+     "url": "https://nieuws.nl/buitenland/kerstbestand-tussen-oekraine-en-rusland-ingegaan"
+    },
+    {
+     "h": {
+      "nl": "Catherine Pollard wordt eerste vrouw aan het hoofd van de VN",
+      "en": "Catherine Pollard becomes first woman to lead the UN"
+     },
+     "s": {
+      "nl": "Ze wordt tijdelijk secretaris-generaal, omdat de Veiligheidsraad het niet eens wordt over een opvolger van Guterres.",
+      "en": "She becomes interim secretary-general because the Security Council cannot agree on a successor to Guterres."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "The National",
+     "url": "https://www.thenationalnews.com/news/2026/12/23/catherine-pollard-sworn-in-as-uns-interim-secretary-leader/"
+    },
+    {
+     "h": {
+      "nl": "Frankrijk vervroegt presidentsverkiezingen naar 11 en 25 april",
+      "en": "France brings forward presidential election to April 11 and 25"
+     },
+     "s": {
+      "nl": "Zo valt de tweede ronde niet meer vlak na de Dag van de Arbeid, uit vrees voor onrust.",
+      "en": "This keeps the runoff away from Labour Day, amid fears of unrest."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Courthouse News",
+     "url": "https://www.courthousenews.com/france-presidential-election-brought-forward-to-april-11-and-25/"
+    },
+    {
+     "h": {
+      "nl": "Hongarije krijgt tien miljard euro aan bevroren EU-geld",
+      "en": "Hungary receives ten billion euros in frozen EU funds"
+     },
+     "s": {
+      "nl": "Premier Péter Magyar meldt dat het geld uit Brussel binnen is. De fondsen waren onder Orbán geblokkeerd.",
+      "en": "PM Péter Magyar says the money has arrived. The funds were blocked under Orbán."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Xinhua",
+     "url": "https://english.news.cn/20261223/afd66264e3dc4884bcc12299675c5042/c.html"
+    },
+    {
+     "h": {
+      "nl": "Alle ministers van Umno stappen op uit Maleisische regering",
+      "en": "All Umno ministers quit Malaysia's government"
+     },
+     "s": {
+      "nl": "Zeven ministers en vijf onderministers dienden hun ontslag in, een zware klap voor premier Anwar.",
+      "en": "Seven ministers and five deputies resigned, a heavy blow to PM Anwar."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "New Straits Times",
+     "url": "https://www.nst.com.my/news/nation/2026/12/1605178/seven-umno-ministers-five-deputies-submit-resignation-letters"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Cloudflare krijgt dertig keer zoveel noodoproepen door AI-hacks",
+      "en": "Cloudflare sees a 3,000% jump in calls as AI hacking spreads"
+     },
+     "s": {
+      "nl": "Aanvallers gebruiken autonome AI-tools en zoeken vooral test- en ontwikkelomgevingen op die slecht beveiligd zijn.",
+      "en": "Attackers use autonomous AI tools and target poorly secured test and development sites."
+     },
+     "i": {
+      "nl": "Voor Nederlandse bedrijven is de les: beveilig ook je niet-productieomgevingen.",
+      "en": "For Dutch firms the lesson is to secure non-production systems too."
+     },
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    },
+    {
+     "h": {
+      "nl": "Copilot Studio-agents worden vanaf nu standaard niet meer geblokkeerd",
+      "en": "Copilot Studio agents no longer blocked by default"
+     },
+     "s": {
+      "nl": "Microsoft stopt met de oude beveiligingsinstellingen. Klanten die geen nieuwe blokkeerregels maakten, draaien nu alleen in monitormodus.",
+      "en": "Microsoft retired the old protection setup. Customers without new blocking rules now run in monitor-only mode."
+     },
+     "i": {
+      "nl": "Voor Microsoft-partners en hun klanten is het zaak die regels snel te controleren.",
+      "en": "Microsoft partners and their clients should check those rules quickly."
+     },
+     "src": "Computerworld",
+     "url": "https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html"
+    },
+    {
+     "h": {
+      "nl": "OpenAI brengt GPT-6.3 Astra naar ChatGPT voor de financiële sector",
+      "en": "OpenAI brings GPT-6.3 Astra to ChatGPT for Financial Services"
+     },
+     "s": {
+      "nl": "Het model krijgt eigen financiële zoekdata en bedrijfsscreeners. OpenAI claimt betere scores tegen veel lagere kosten.",
+      "en": "The model gets a financial search index and company screeners. OpenAI claims better scores at far lower cost."
+     },
+     "i": {
+      "nl": "Banken en adviseurs in Nederland krijgen zo een sterkere concurrent voor hun analisten.",
+      "en": "Dutch banks and advisers face a stronger rival to their analysts."
+     },
+     "src": "OpenAI",
+     "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+    },
+    {
+     "h": {
+      "nl": "Meta zou op grote schaal illegale boeken hebben gedeeld",
+      "en": "Meta accused of seeding pirated books at scale"
+     },
+     "s": {
+      "nl": "Volgens rechtbankstukken deelde Meta via torrents tientallen terabytes aan boeken, terwijl het daarmee AI trainde.",
+      "en": "Court filings say Meta seeded tens of terabytes of books via torrents while training AI."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "TorrentFreak",
+     "url": "https://torrentfreak.com/meta-answered-annas-archives-call-for-seeders-rightsholders-say/"
+    },
+    {
+     "h": {
+      "nl": "Google DeepMind laat een AI-bewaker meekijken met agents",
+      "en": "Google DeepMind adds a real-time security guard for AI agents"
+     },
+     "s": {
+      "nl": "Een toezichtagent controleert acties voordat ze worden uitgevoerd en halveerde geslaagde promptaanvallen in tests.",
+      "en": "An oversight agent checks actions before they run and halved successful prompt injections in tests."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Google DeepMind",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Van Gerwen als laatste Nederlander door op WK darts",
+      "en": "Van Gerwen the last Dutchman through at the Darts Worlds"
+     },
+     "s": {
+      "nl": "Hij won met 3-1 van Keane Barry en treft Ryan Joyce. Wessel Nijman verloor kansloos van Max Hopp.",
+      "en": "He beat Keane Barry 3-1 and meets Ryan Joyce. Wessel Nijman lost heavily to Max Hopp."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Mansfield Radio / PA",
+     "url": "https://www.mansfieldradio.co.uk/newsandsport/news-and-sport/national-sport/world-darts-championship-michael-van-gerwen-battles-past-keane-barry-as-more-seeds-make-shock-exits-at-alexandra-palace/"
+    },
+    {
+     "h": {
+      "nl": "Van Dijk twijfelgeval voor Boxing Day-duel van Liverpool",
+      "en": "Van Dijk a doubt for Liverpool's Boxing Day trip"
+     },
+     "s": {
+      "nl": "De aanvoerder traint niet door een knieblessure. Araújo is geschorst voor het duel bij Hull.",
+      "en": "The captain is not training with a knee issue. Araújo is suspended for the Hull game."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/articles/van-dijk-araujo-set-miss-142600530.html"
+    },
+    {
+     "h": {
+      "nl": "Schreuder vertrekt bij NEC naar Sporting Kansas City",
+      "en": "Schreuder leaves NEC for Sporting Kansas City"
+     },
+     "s": {
+      "nl": "De clubs zijn het eens. NEC staat achtste en kan nog direct door in de Europa League.",
+      "en": "The clubs agree. NEC are eighth and can still go straight through in the Europa League."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645104-nec-moet-op-zoek-naar-nieuwe-hoofdtrainer-schreuder-op-weg-naar-vs"
+    },
+    {
+     "h": {
+      "nl": "Parijs-Roubaix moet mogelijk wijken voor Franse verkiezingen",
+      "en": "Paris-Roubaix may have to move for French election"
+     },
+     "s": {
+      "nl": "De koers valt samen met de eerste ronde. De Amstel Gold Race wil liever niet ruilen.",
+      "en": "The race clashes with the first round. The Amstel Gold Race would rather not swap."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645176-parijs-roubaix-moet-mogelijk-wijken-voor-verkiezingen-amstel-gold-race-ruilt-liever-niet"
+    },
+    {
+     "h": {
+      "nl": "Ronaldo scoort en wint Saudische Supercup met Al Nassr",
+      "en": "Ronaldo scores as Al Nassr win Saudi Super Cup"
+     },
+     "s": {
+      "nl": "Al Nassr versloeg Al Ahli met 3-1, Ronaldo benutte een strafschop.",
+      "en": "Al Nassr beat Al Ahli 3-1, with Ronaldo converting a penalty."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Jumanji: Open World draagt kerst, Doomsday blijft favoriet",
+      "en": "Jumanji: Open World opens at Christmas, Doomsday still favourite"
+     },
+     "s": {
+      "nl": "De nieuwe Jumanji mikt op 60 tot 70 miljoen dollar in de VS. Avengers: Doomsday blijft naar verwachting nummer één.",
+      "en": "The new Jumanji targets $60-70M in the US. Avengers: Doomsday is expected to stay number one."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Boxoffice Pro",
+     "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/"
+    },
+    {
+     "h": {
+      "nl": "Sony waarschuwt PS5-spelers voor accountfraude",
+      "en": "Sony warns PS5 players about account fraud"
+     },
+     "s": {
+      "nl": "Na een reeks gekaapte accounts adviseert Sony een passkey en waarschuwt het voor verdachte QR-codes.",
+      "en": "After a wave of hijacked accounts Sony urges passkeys and warns of suspicious QR codes."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Push Square",
+     "url": "https://www.pushsquare.com/news/2026/12/sony-sends-security-tips-to-all-ps5-players-amid-ongoing-social-engineering-scandal"
+    },
+    {
+     "h": {
+      "nl": "GTA 6-actrice speelt Lucia in clip van Travis Scott",
+      "en": "GTA 6 actress plays Lucia in a Travis Scott video"
+     },
+     "s": {
+      "nl": "Manni Perez brengt haar personage tot leven in de nieuwe videoclip.",
+      "en": "Manni Perez brings her character to life in the new music video."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Kotaku",
+     "url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035"
+    },
+    {
+     "h": {
+      "nl": "PlatinumGames zet Project G.G. in de ijskast",
+      "en": "PlatinumGames puts Project G.G. on hold"
+     },
+     "s": {
+      "nl": "De ontwikkeling ligt stil, maar de studio sluit een terugkeer niet uit.",
+      "en": "Development is paused, though the studio does not rule out a return."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "PlatinumGames",
+     "url": "https://www.platinumgames.com/official-blog/article/14112"
+    },
+    {
+     "h": {
+      "nl": "Sabrina Carpenter-items nog tot zaterdag in Fortnite-winkel",
+      "en": "Sabrina Carpenter items in the Fortnite shop until Saturday"
+     },
+     "s": {
+      "nl": "De kerstbundel kost 1500 V-Bucks. Alle items verdwijnen op 26 december.",
+      "en": "The Christmas bundle costs 1,500 V-Bucks. All items leave on December 26."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Gaming Route",
+     "url": "https://gamingroute.com/fortnite-sabrina-carpenter-skin/"
+    }
+   ]
+  }
+ ]
+}
