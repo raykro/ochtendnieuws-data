@@ -1,26 +1,30 @@
 {
  "dateIso": "2026-12-24",
- "updated": "07:00",
+ "updated": "16:53",
  "items": [
   {
-   "nl": "<b>Vandaag</b> Euronext Amsterdam sluit vervroegd om 14:05, Wall Street om 19:00",
-   "en": "<b>Today</b> Euronext Amsterdam closes early at 14:05, Wall Street at 19:00"
+   "nl": "<b>Net binnen</b> VS gaan kerstbestand in Oekraïne controleren, meldt Kyiv",
+   "en": "<b>Just in</b> US to monitor Christmas ceasefire in Ukraine, Kyiv says"
   },
   {
-   "nl": "<b>Vandaag</b> Deadline Britse overnameregels voor bod op Imperial Brands",
-   "en": "<b>Today</b> UK takeover deadline for the Imperial Brands bid"
+   "nl": "<b>Net binnen</b> Onrust op Cuba door geruchten over Amerikaanse militaire actie",
+   "en": "<b>Just in</b> Cuba on edge over rumours of US military action"
   },
   {
-   "nl": "<b>Vandaag</b> Toespraak van Bank of Japan-president Ueda",
-   "en": "<b>Today</b> Bank of Japan governor Ueda speaks"
+   "nl": "<b>Net binnen</b> Brand verwoest honderden woningen in sloppenwijk Kaapstad",
+   "en": "<b>Just in</b> Fire destroys hundreds of homes in Cape Town settlement"
+  },
+  {
+   "nl": "<b>Net binnen</b> Leider Unification Church krijgt in hoger beroep 28 maanden cel",
+   "en": "<b>Just in</b> Unification Church leader gets 28 months in jail on appeal"
+  },
+  {
+   "nl": "<b>Vr 25 dec</b> Kersttoespraak van koning Willem-Alexander en urbi et orbi van paus Leo",
+   "en": "<b>Fri 25 Dec</b> King Willem-Alexander's Christmas speech and Pope Leo's urbi et orbi"
   },
   {
    "nl": "<b>Vr 25 en za 26 dec</b> Beurzen in Amsterdam dicht, Wall Street vrijdag dicht",
    "en": "<b>Fri 25 and Sat 26 Dec</b> Amsterdam markets closed, Wall Street closed Friday"
-  },
-  {
-   "nl": "<b>Do 24 dec</b> Kerstbestand Oekraïne en Rusland loopt tot vrijdagavond",
-   "en": "<b>Thu 24 Dec</b> Ukraine-Russia truce runs until Friday night"
   },
   {
    "nl": "<b>Za 26 dec</b> Boxing Day: Hull tegen Liverpool (18:30), Newcastle tegen Man City (21:00)",
