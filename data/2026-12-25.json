@@ -1,0 +1,546 @@
+{
+ "dateIso": "2026-12-25",
+ "updated": "07:00",
+ "sections": [
+  {
+   "id": "business",
+   "code": "BZ",
+   "title": {
+    "nl": "Business wereld",
+    "en": "Global business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Wall Street sluit kerstavond hoger, Dow boven de 50.500 punten",
+      "en": "Wall Street closes higher on Christmas Eve, Dow above 50,500"
+     },
+     "s": {
+      "nl": "In een verkorte handelsdag steeg de Dow bijna een procent naar 50.539 punten. Het verlengde handelsbestand tussen de VS en China gaf beleggers vertrouwen.",
+      "en": "In a shortened session the Dow rose almost one percent to 50,539. The extended US-China trade truce lifted investor confidence."
+     },
+     "i": {
+      "nl": "Voor Nederlandse beleggers begint de eindejaarsrally zo met de wind in de rug, al zijn de beurzen hier tot maandag dicht.",
+      "en": "For Dutch investors the year-end rally starts with a tailwind, although Amsterdam stays closed until Monday."
+     },
+     "src": "The Bay Area Brief",
+     "url": "https://thebayareabrief.com/articles/wall-street-christmas-eve-close-dow-50539-sp500-7430-santa-claus-rally-dec-2026"
+    },
+    {
+     "h": {
+      "nl": "Honda benadert Nissan over kapitaalband, aandeel Nissan schiet omhoog",
+      "en": "Honda approaches Nissan about capital tie-up, Nissan shares soar"
+     },
+     "s": {
+      "nl": "Volgens NHK wil Honda een kapitaalband met Nissan, nadat Toyota hybride technologie aanbood. Nissan steeg bijna dertien procent, de grootste dagwinst in twee jaar.",
+      "en": "According to NHK, Honda seeks a capital tie-up with Nissan after Toyota offered hybrid technology. Nissan rose almost 13 percent, its biggest daily gain in two years."
+     },
+     "i": {
+      "nl": "Voor Nederlandse Nissan-dealers en leveranciers kan een Japanse samenwerking meer zekerheid geven over de toekomst van het merk.",
+      "en": "For Dutch Nissan dealers and suppliers, a Japanese alliance could bring more certainty about the brand's future."
+     },
+     "src": "TimesLIVE / Reuters",
+     "url": "https://www.timeslive.co.za/motoring/2026-12-24-honda-approaches-nissan-about-strengthening-ties/"
+    },
+    {
+     "h": {
+      "nl": "Ares koopt groene-energiebedrijf XPLR met verdubbelde koers",
+      "en": "Ares buys renewables firm XPLR at double the share price"
+     },
+     "s": {
+      "nl": "Ares biedt 11 dollar per aandeel, zo'n honderd procent boven de slotkoers. XPLR bezit ongeveer tien gigawatt aan Amerikaanse wind-, zon- en batterijparken.",
+      "en": "Ares offers 11 dollars per unit, about 100 percent above the closing price. XPLR owns about 10 gigawatts of US wind, solar and battery assets."
+     },
+     "i": {
+      "nl": "Voor Nederlandse pensioenfondsen laat dit zien dat private partijen flink betalen voor duurzame infrastructuur.",
+      "en": "For Dutch pension funds, it shows private investors will pay up for renewable infrastructure."
+     },
+     "src": "XPLR Infrastructure",
+     "url": "https://www.investor.xplrinfrastructure.com/news-and-events/news-releases/2026/12-24-2026-123036446"
+    },
+    {
+     "h": {
+      "nl": "Bestuur Imperial Brands steunt bod van 38,5 miljard dollar",
+      "en": "Imperial Brands board backs 38.5 billion dollar offer"
+     },
+     "s": {
+      "nl": "Het bestuur wil het definitieve bod van Altria en Japan Tobacco aanbevelen, na vijf biedingen. Het aandeel Imperial steeg zo'n vijf procent.",
+      "en": "The board is minded to recommend the final Altria and Japan Tobacco offer after five bids. Imperial shares rose about 5 percent."
+     },
+     "i": {
+      "nl": "Voor Nederlandse rokers verandert er voorlopig niets, maar de tabaksmarkt raakt verder in minder handen.",
+      "en": "For Dutch smokers nothing changes yet, but the tobacco market is consolidating further."
+     },
+     "src": "Quartz",
+     "url": "https://qz.com/imperial-brands-altria-japan-tobacco-takeover-board-122426"
+    },
+    {
+     "h": {
+      "nl": "Goldman Sachs neemt Koreaanse navigatie-app TMAP over",
+      "en": "Goldman Sachs takes control of Korean navigation app TMAP"
+     },
+     "s": {
+      "nl": "Goldman koopt 81,5 procent van TMAP Mobility van SK Square voor zo'n 449 miljoen dollar. De bank wil de autosoftware wereldwijd uitrollen.",
+      "en": "Goldman buys 81.5 percent of TMAP Mobility from SK Square for about 449 million dollars. The bank wants to take its car software global."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Quartz",
+     "url": "https://qz.com/goldman-sachs-tmap-mobility-acquisition-south-korea-122426"
+    }
+   ]
+  },
+  {
+   "id": "nlbusiness",
+   "code": "NL",
+   "title": {
+    "nl": "Business NL",
+    "en": "Dutch business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Trump tekent toch de chipwet die ASML raakt",
+      "en": "Trump will sign the chip law that hits ASML"
+     },
+     "s": {
+      "nl": "Trump zegt de Match Act niet te zullen tegenhouden. De wet verbiedt ook oudere DUV-machines en onderhoud in China, goed voor zo'n twintig procent van de ASML-omzet.",
+      "en": "Trump says he will not veto the Match Act. It also covers older DUV machines and servicing in China, about 20 percent of ASML's revenue."
+     },
+     "i": {
+      "nl": "Voor Nederland dreigt een klap voor de grootste techexporteur en zijn toeleveranciers in Brainport; premier Jetten noemt het slecht nieuws.",
+      "en": "For the Netherlands it threatens its biggest tech exporter and Brainport suppliers; PM Jetten calls it bad news."
+     },
+     "src": "Latin Times",
+     "url": "https://www.latintimes.com/house-passes-match-act-chip-export-package-603303"
+    },
+    {
+     "h": {
+      "nl": "Rechter verbiedt verkoop van Meta's camerabril in Nederland",
+      "en": "Court bans sales of Meta's camera glasses in the Netherlands"
+     },
+     "s": {
+      "nl": "De rechtbank Amsterdam geeft de Consumentenbond gelijk: heimelijk filmen is te makkelijk. Vanaf 18 januari volgt een dwangsom van een ton per dag; Meta gaat in beroep.",
+      "en": "The Amsterdam court sided with the Consumentenbond: covert filming is too easy. From 18 January a 100,000 euro daily penalty applies; Meta will appeal."
+     },
+     "i": {
+      "nl": "Voor winkeliers betekent dit dat de bril per direct uit de schappen moet.",
+      "en": "For retailers it means the glasses must come off the shelves immediately."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645225-rechter-verbiedt-verkoop-van-meta-camerabrillen-in-nederland"
+    },
+    {
+     "h": {
+      "nl": "OpenAI opent eerste Nederlandse vestiging in Amsterdam",
+      "en": "OpenAI registers first Dutch office in Amsterdam"
+     },
+     "s": {
+      "nl": "OpenAI Netherlands staat sinds oktober in het Handelsregister, ontdekte BNR. Een vacature voor een AI-architect voor grote klanten wijst op uitbreiding.",
+      "en": "OpenAI Netherlands has been in the trade register since October, BNR found. A job ad for an enterprise AI architect points to expansion."
+     },
+     "i": {
+      "nl": "Voor Nederlandse IT-partners en adviseurs komt er zo een directe concurrent en partner dichterbij bij grote klanten.",
+      "en": "For Dutch IT partners and advisers, a direct competitor and partner moves closer to large clients."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/24/openai-coming-amsterdam-tech-giant-registers-branch-office"
+    },
+    {
+     "h": {
+      "nl": "Huishoudens houden iets meer te besteden, zzp'ers juist minder",
+      "en": "Households have slightly more to spend, self-employed less"
+     },
+     "s": {
+      "nl": "Het reëel besteedbaar inkomen steeg in het derde kwartaal met 0,8 procent, meldt het CBS. Het inkomen van zelfstandigen daalde met 1,8 procent.",
+      "en": "Real disposable income rose 0.8 percent in the third quarter, CBS says. Self-employed income fell 1.8 percent."
+     },
+     "i": {
+      "nl": "Voor ondernemers in retail en horeca is dat een voorzichtig positief signaal voor de consumentenbestedingen.",
+      "en": "For retail and hospitality businesses it is a cautiously positive sign for consumer spending."
+     },
+     "src": "NL Times / CBS",
+     "url": "https://nltimes.nl/2026/12/24/dutch-household-disposable-income-rises-08-period-july-september"
+    },
+    {
+     "h": {
+      "nl": "Mkb-financier BridgeFund groeit 37 procent en maakt winst",
+      "en": "SME lender BridgeFund grows 37 percent and turns a profit"
+     },
+     "s": {
+      "nl": "De kredietportefeuille groeide naar 326,6 miljoen euro, met ruim 12.800 ondernemers als klant. Volgend jaar verwacht BridgeFund opnieuw meer dan dertig procent groei.",
+      "en": "Its loan book grew to 326.6 million euros, with over 12,800 business clients. BridgeFund expects more than 30 percent growth next year."
+     },
+     "i": {
+      "nl": "Voor mkb'ers groeit zo het alternatief voor de bank, met leningen tot een half miljoen euro.",
+      "en": "For small firms, the alternative to bank lending is growing, with loans up to half a million euros."
+     },
+     "src": "InFinance",
+     "url": "https://infinance.nl/artikel/kredietportefeuille-bridgefund-groeit-met-37-procent/"
+    }
+   ]
+  },
+  {
+   "id": "wereld",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Kerstbestand in Oekraïne lijkt grotendeels te houden",
+      "en": "Christmas truce in Ukraine appears largely to hold"
+     },
+     "s": {
+      "nl": "Grote aanvallen blijven uit, al melden beide landen honderden schendingen. Het bestand van 48 uur loopt vanavond om 22:01 af.",
+      "en": "Major attacks have not happened, though both sides report hundreds of violations. The 48-hour truce ends tonight at 22:01."
+     },
+     "i": {
+      "nl": "Voor Nederland, een van de grootste steunpilaren van Kyiv, is het een eerste test voor bredere vredesgesprekken.",
+      "en": "For the Netherlands, one of Kyiv's key backers, it is a first test for wider peace talks."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645205-grote-aanvallen-blijven-uit-kerstbestand-rusland-oekraine-lijkt-het-te-houden"
+    },
+    {
+     "h": {
+      "nl": "Finse straaljagers schieten vliegend object neer boven Midden-Finland",
+      "en": "Finnish jets shoot down flying object over central Finland"
+     },
+     "s": {
+      "nl": "De vermoedelijke drone of raket kwam vanuit het oosten binnen en werd na een half uur neergehaald. Finland onderzoekt een schending van zijn grondgebied.",
+      "en": "The suspected drone or missile entered from the east and was downed after half an hour. Finland is probing a sovereignty violation."
+     },
+     "i": {
+      "nl": "Voor de NAVO, en dus ook Nederland, verhoogt dit de spanning aan de oostgrens.",
+      "en": "For NATO, including the Netherlands, it raises tension on the eastern flank."
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
+    },
+    {
+     "h": {
+      "nl": "Trump beslist binnen weken over militaire actie tegen Cuba",
+      "en": "Trump to decide within weeks on military action against Cuba"
+     },
+     "s": {
+      "nl": "Trump zei tegen NBC dat hij de komende weken besluit. Cuba zegt zich militair voor te bereiden op elke verrassing.",
+      "en": "Trump told NBC he will decide in the coming weeks. Cuba says it is preparing militarily for any surprise."
+     },
+     "i": {
+      "nl": "Voor de Caribische delen van het Koninkrijk, vlak bij de regio, is dat een zorgelijke ontwikkeling.",
+      "en": "For the Caribbean parts of the Kingdom, close to the region, it is a worrying development."
+     },
+     "src": "Vanguard / AFP",
+     "url": "https://www.vanguardngr.com/2026/12/trump-says-hell-soon-decide-on-possible-cuba-military-action/"
+    },
+    {
+     "h": {
+      "nl": "Zeker 27 doden bij zelfmoordaanslag op begrafenis in Pakistan",
+      "en": "At least 27 dead in suicide attack on funeral in Pakistan"
+     },
+     "s": {
+      "nl": "De aanslag in Khyber Pakhtunkhwa volgde een dag na Pakistaanse luchtaanvallen in Afghanistan. Niemand heeft de aanslag opgeëist.",
+      "en": "The attack in Khyber Pakhtunkhwa came a day after Pakistani airstrikes in Afghanistan. No one has claimed it."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645220-zeker-27-doden-bij-zelfmoordaanslag-pakistan-door-niemand-opgeeist"
+    },
+    {
+     "h": {
+      "nl": "Syriër van 21 opgepakt in Ede op verdenking van aanslagplannen",
+      "en": "Syrian, 21, arrested in Ede over suspected attack plans"
+     },
+     "s": {
+      "nl": "De AIVD had aanwijzingen dat de man in een azc een aanslag wilde plegen, zonder concreet doelwit. Hij blijft twee weken vast.",
+      "en": "Intelligence service AIVD had indications the man, living in an asylum centre, planned an attack, with no concrete target. He is held for two weeks."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645260-syrier-21-opgepakt-in-ede-wilde-mogelijk-aanslag-plegen"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Beurswaarde van Anthropic passeert twee biljoen dollar",
+      "en": "Anthropic's market value passes two trillion dollars"
+     },
+     "s": {
+      "nl": "Het aandeel sloot op een record van 157 dollar, ruim zestig procent boven de beursgang in november. Beleggers reageren op de nieuwe Claude-modellen.",
+      "en": "The stock closed at a record 157 dollars, over 60 percent above its November IPO. Investors cheered the new Claude models."
+     },
+     "i": {
+      "nl": "Voor Nederlandse bedrijven die op AI bouwen onderstreept het hoe snel de markt voor zakelijke AI groeit.",
+      "en": "For Dutch firms building on AI, it underlines how fast the enterprise AI market is growing."
+     },
+     "src": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/"
+    },
+    {
+     "h": {
+      "nl": "Nvidia-chips gevonden in Iraanse drones, Singapore vervolgt smokkelaar",
+      "en": "Nvidia chips found in Iranian drones, Singapore to charge smuggler"
+     },
+     "s": {
+      "nl": "Volgens de New York Times zaten Jetson-chips in drones die Amerikaanse troepen aanvielen. Singapore klaagt cloudbedrijf Megaspeed aan voor chipsmokkel.",
+      "en": "The New York Times says Jetson chips were in drones that attacked US forces. Singapore will charge cloud firm Megaspeed over chip smuggling."
+     },
+     "i": {
+      "nl": "Dat voedt de roep om strengere exportregels, waar ook ASML onder lijdt.",
+      "en": "It fuels calls for tighter export rules, which also hurt ASML."
+     },
+     "src": "The Next Web",
+     "url": "https://thenextweb.com/news/nvidia-chips-iranian-drones-us-forces-nyt"
+    },
+    {
+     "h": {
+      "nl": "SpaceX geeft toe dat het Starlink in Oekraïne afknijpt",
+      "en": "SpaceX admits throttling Starlink in Ukraine"
+     },
+     "s": {
+      "nl": "SpaceX beperkte sinds oktober de snelheid, omdat de verbinding voor drones werd gebruikt. In door Rusland bezet gebied blijft die beperking gelden.",
+      "en": "SpaceX limited speeds since October because the service was used for drones. The limit stays in Russian-held territory."
+     },
+     "i": {
+      "nl": "Voor Europa onderstreept dit de afhankelijkheid van één Amerikaans bedrijf voor kritieke verbindingen.",
+      "en": "For Europe it underlines dependence on one US company for critical connectivity."
+     },
+     "src": "Axios",
+     "url": "https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink"
+    },
+    {
+     "h": {
+      "nl": "Microsoft lost inlogprobleem in Microsoft 365 eindelijk op",
+      "en": "Microsoft finally fixes Microsoft 365 sign-in problem"
+     },
+     "s": {
+      "nl": "Gebruikers moesten wekenlang steeds opnieuw inloggen in Office-apps op Windows. Een tweede fix lijkt nu te werken.",
+      "en": "Users had to sign in repeatedly to Office apps on Windows for weeks. A second fix now appears to work."
+     },
+     "i": {
+      "nl": "Voor IT-beheerders in Nederland scheelt dat na de feestdagen een stroom helpdeskmeldingen.",
+      "en": "For Dutch IT admins it saves a flood of helpdesk tickets after the holidays."
+     },
+     "src": "Mezha / The Register",
+     "url": "https://mezha.net/eng/news/mezha-a3330efdea97dd5cbb0ac2d5_microsoft_rolls_out"
+    },
+    {
+     "h": {
+      "nl": "Andreessen Horowitz investeerde in omstreden uitkleed-apps",
+      "en": "Andreessen Horowitz invested in controversial nudify apps"
+     },
+     "s": {
+      "nl": "Volgens een rapport, aangehaald door de FT, stak het durfkapitaalfonds honderden miljoenen in makers van zulke apps en seksuele chatbots.",
+      "en": "According to a report cited by the FT, the venture firm put hundreds of millions into makers of such apps and sexual chatbots."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Let's Data Science",
+     "url": "https://letsdatascience.com/news/tech-transparency-project-report-links-a16z-to-nudify-apps-a-63e36370"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Arsenal viert kerst met zes punten voorsprong",
+      "en": "Arsenal top at Christmas by six points"
+     },
+     "s": {
+      "nl": "Arsenal staat op 37 punten, Manchester City volgt met 31. Zondag om 20:00 speelt Arsenal bij Crystal Palace.",
+      "en": "Arsenal have 37 points, Manchester City 31. On Sunday at 20:00 Arsenal visit Crystal Palace."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "365Scores",
+     "url": "https://www.365scores.com/news/arsenal-secure-record-6-point-premier-league-christmas-lead"
+    },
+    {
+     "h": {
+      "nl": "Boxing Day: Liverpool naar Hull, City naar vormploeg Newcastle",
+      "en": "Boxing Day: Liverpool at Hull, City at in-form Newcastle"
+     },
+     "s": {
+      "nl": "Zaterdag speelt Liverpool om 18:30 bij Hull. Om 21:00 ontvangt Newcastle, de beste ploeg van de laatste vijf duels, Manchester City.",
+      "en": "On Saturday Liverpool play at Hull at 18:30. At 21:00 Newcastle, the best side over five games, host Manchester City."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points"
+    },
+    {
+     "h": {
+      "nl": "Vijf NBA-wedstrijden op eerste kerstdag",
+      "en": "Five NBA games on Christmas Day"
+     },
+     "s": {
+      "nl": "Vanaf 18:00 onze tijd staan onder meer Knicks tegen Spurs en Lakers tegen 76ers op het programma.",
+      "en": "From 18:00 Dutch time the slate includes Knicks v Spurs and Lakers v 76ers."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Yardbarker",
+     "url": "https://www.yardbarker.com/nba/articles/nba_christmas_day_schedule_2026_all_five_games_tv_channels_and_what_to_watch/s1_17668_44754469"
+    },
+    {
+     "h": {
+      "nl": "Quincy Promes gaat in cassatie tegen acht jaar cel",
+      "en": "Quincy Promes appeals eight-year sentence to Supreme Court"
+     },
+     "s": {
+      "nl": "Zijn advocaten vinden dat het hof te veel op gevoel afging. De straf blijft voorlopig van kracht.",
+      "en": "His lawyers argue the court relied too much on gut feeling. The sentence stays in force for now."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Voetbalzone",
+     "url": "https://www.voetbalzone.nl/nieuws/advocaten-quincy-promes-gaan-in-cassatie-tegen-celstraf-van-acht-jaar/blt1672da5f6900755d"
+    },
+    {
+     "h": {
+      "nl": "Keniaanse oppositie wil protest bij oefenduel Ajax in Nairobi",
+      "en": "Kenyan opposition calls protest at Ajax friendly in Nairobi"
+     },
+     "s": {
+      "nl": "Ajax opent op 5 januari tegen Bayern het nieuwe stadion in Nairobi. Oppositieleider Gachagua roept op tot demonstraties.",
+      "en": "Ajax open Nairobi's new stadium against Bayern on 5 January. Opposition leader Gachagua calls for protests."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Voetbalzone",
+     "url": "https://www.voetbalzone.nl/nieuws/keniaanse-oppositieleider-roept-op-tot-protest-bij-duel-van-ajax-in-nairobi/blt1d0a3bb547965d08"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Doomsday op weg naar recordkerst in de bioscoop",
+      "en": "Doomsday heading for a record Christmas at the box office"
+     },
+     "s": {
+      "nl": "Avengers: Doomsday kan dit weekend tot 150 miljoen dollar halen. Samen met Jumanji en Dune 3 lonkt een kerstrecord.",
+      "en": "Avengers: Doomsday could take up to 150 million dollars this weekend. With Jumanji and Dune 3, a Christmas record is in sight."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Boxoffice Pro",
+     "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/"
+    },
+    {
+     "h": {
+      "nl": "Tweede Winter Wildcards-team verschijnt vandaag in FC 27",
+      "en": "Second Winter Wildcards team drops today in FC 27"
+     },
+     "s": {
+      "nl": "EA brengt vandaag team 2 uit in Ultimate Team, morgen volgt een extra drop. Spelers zijn nog niet bevestigd.",
+      "en": "EA releases team 2 in Ultimate Team today, with an extra drop tomorrow. Players are not yet confirmed."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "FUT Evolution",
+     "url": "https://www.futevolution.com/news/fc-27-winter-wildcards-team-2"
+    },
+    {
+     "h": {
+      "nl": "Netflix zendt vandaag twee NFL-duels uit",
+      "en": "Netflix streams two NFL games today"
+     },
+     "s": {
+      "nl": "Packers tegen Bears en Bills tegen Broncos zijn live te zien. Ook nieuw: de Koreaanse actiekomedie Mission: Cross 2.",
+      "en": "Packers v Bears and Bills v Broncos stream live. Also new: Korean action comedy Mission: Cross 2."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/coming-soon/whats-coming-to-netflix-this-week-christmas-week-dec-21-to-27-2026/"
+    },
+    {
+     "h": {
+      "nl": "Fortnite-spelers krijgen opnieuw 48 miljoen dollar terug",
+      "en": "Fortnite players get another 48 million dollars back"
+     },
+     "s": {
+      "nl": "De Amerikaanse FTC betaalde Amerikaanse spelers uit van de schikking met Epic over misleidend ontwerp.",
+      "en": "The US FTC paid out US players from the Epic settlement over deceptive design."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Gaming Route",
+     "url": "https://gamingroute.com/fortnite-ftc-refunds-december-2026/"
+    },
+    {
+     "h": {
+      "nl": "Activision: Modern Warfare 4 groeit, maar geeft geen cijfers",
+      "en": "Activision says Modern Warfare 4 is growing, but gives no figures"
+     },
+     "s": {
+      "nl": "Na een kritisch verkooprapport zegt Activision dat de game jaar op jaar groeit. Seizoen 2 brengt een grote kaartuitbreiding.",
+      "en": "After a critical sales report, Activision says the game is growing year on year. Season 2 brings a large map expansion."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Pure Xbox",
+     "url": "https://www.purexbox.com/news/2026/12/activision-issues-official-statement-in-response-to-modern-warfare-4-sales-report"
+    }
+   ]
+  }
+ ]
+}

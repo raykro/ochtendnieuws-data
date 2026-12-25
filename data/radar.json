@@ -1,38 +1,34 @@
 {
- "dateIso": "2026-12-24",
- "updated": "16:53",
+ "dateIso": "2026-12-25",
+ "updated": "07:00",
  "items": [
   {
-   "nl": "<b>Net binnen</b> VS gaan kerstbestand in Oekraïne controleren, meldt Kyiv",
-   "en": "<b>Just in</b> US to monitor Christmas ceasefire in Ukraine, Kyiv says"
+   "nl": "<b>Vandaag</b> Kersttoespraak van koning Willem-Alexander en urbi et orbi van paus Leo",
+   "en": "<b>Today</b> King Willem-Alexander's Christmas speech and Pope Leo's urbi et orbi"
   },
   {
-   "nl": "<b>Net binnen</b> Onrust op Cuba door geruchten over Amerikaanse militaire actie",
-   "en": "<b>Just in</b> Cuba on edge over rumours of US military action"
+   "nl": "<b>Vr 25 en za 26 dec</b> Beurzen in Amsterdam dicht, Wall Street vandaag dicht; maandag weer handel",
+   "en": "<b>Fri 25 and Sat 26 Dec</b> Amsterdam markets closed, Wall Street closed today; trading resumes Monday"
   },
   {
-   "nl": "<b>Net binnen</b> Brand verwoest honderden woningen in sloppenwijk Kaapstad",
-   "en": "<b>Just in</b> Fire destroys hundreds of homes in Cape Town settlement"
-  },
-  {
-   "nl": "<b>Net binnen</b> Leider Unification Church krijgt in hoger beroep 28 maanden cel",
-   "en": "<b>Just in</b> Unification Church leader gets 28 months in jail on appeal"
-  },
-  {
-   "nl": "<b>Vr 25 dec</b> Kersttoespraak van koning Willem-Alexander en urbi et orbi van paus Leo",
-   "en": "<b>Fri 25 Dec</b> King Willem-Alexander's Christmas speech and Pope Leo's urbi et orbi"
-  },
-  {
-   "nl": "<b>Vr 25 en za 26 dec</b> Beurzen in Amsterdam dicht, Wall Street vrijdag dicht",
-   "en": "<b>Fri 25 and Sat 26 Dec</b> Amsterdam markets closed, Wall Street closed Friday"
+   "nl": "<b>Vandaag vanaf 18:00</b> Vijf NBA-kerstduels en twee NFL-wedstrijden op Netflix",
+   "en": "<b>Today from 18:00</b> Five NBA Christmas games and two NFL games on Netflix"
   },
   {
    "nl": "<b>Za 26 dec</b> Boxing Day: Hull tegen Liverpool (18:30), Newcastle tegen Man City (21:00)",
    "en": "<b>Sat 26 Dec</b> Boxing Day: Hull v Liverpool (18:30), Newcastle v Man City (21:00)"
   },
   {
-   "nl": "<b>Zo 27 dec</b> WK darts derde ronde begint, met Luke Littler",
-   "en": "<b>Sun 27 Dec</b> Darts Worlds round three starts, with Luke Littler"
+   "nl": "<b>Zo 27 dec</b> Crystal Palace tegen koploper Arsenal (20:00) en Man United tegen Forest (17:30)",
+   "en": "<b>Sun 27 Dec</b> Crystal Palace v leaders Arsenal (20:00) and Man United v Forest (17:30)"
+  },
+  {
+   "nl": "<b>Ma 28 dec</b> Beurzen weer open; Singapore klaagt Megaspeed aan in Nvidia-smokkelzaak",
+   "en": "<b>Mon 28 Dec</b> Markets reopen; Singapore charges Megaspeed in Nvidia smuggling case"
+  },
+  {
+   "nl": "<b>Komende dagen</b> Trump zet handtekening onder de Match Act, gevolgen voor ASML",
+   "en": "<b>Coming days</b> Trump to sign the Match Act, with consequences for ASML"
   }
  ]
 }
