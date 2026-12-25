@@ -1,34 +1,14 @@
 {
  "dateIso": "2026-12-25",
- "updated": "07:00",
+ "updated": "16:53",
  "items": [
-  {
-   "nl": "<b>Vandaag</b> Kersttoespraak van koning Willem-Alexander en urbi et orbi van paus Leo",
-   "en": "<b>Today</b> King Willem-Alexander's Christmas speech and Pope Leo's urbi et orbi"
-  },
-  {
-   "nl": "<b>Vr 25 en za 26 dec</b> Beurzen in Amsterdam dicht, Wall Street vandaag dicht; maandag weer handel",
-   "en": "<b>Fri 25 and Sat 26 Dec</b> Amsterdam markets closed, Wall Street closed today; trading resumes Monday"
-  },
-  {
-   "nl": "<b>Vandaag vanaf 18:00</b> Vijf NBA-kerstduels en twee NFL-wedstrijden op Netflix",
-   "en": "<b>Today from 18:00</b> Five NBA Christmas games and two NFL games on Netflix"
-  },
-  {
-   "nl": "<b>Za 26 dec</b> Boxing Day: Hull tegen Liverpool (18:30), Newcastle tegen Man City (21:00)",
-   "en": "<b>Sat 26 Dec</b> Boxing Day: Hull v Liverpool (18:30), Newcastle v Man City (21:00)"
-  },
-  {
-   "nl": "<b>Zo 27 dec</b> Crystal Palace tegen koploper Arsenal (20:00) en Man United tegen Forest (17:30)",
-   "en": "<b>Sun 27 Dec</b> Crystal Palace v leaders Arsenal (20:00) and Man United v Forest (17:30)"
-  },
-  {
-   "nl": "<b>Ma 28 dec</b> Beurzen weer open; Singapore klaagt Megaspeed aan in Nvidia-smokkelzaak",
-   "en": "<b>Mon 28 Dec</b> Markets reopen; Singapore charges Megaspeed in Nvidia smuggling case"
-  },
-  {
-   "nl": "<b>Komende dagen</b> Trump zet handtekening onder de Match Act, gevolgen voor ASML",
-   "en": "<b>Coming days</b> Trump to sign the Match Act, with consequences for ASML"
-  }
+  {"nl": "<b>Net binnen</b> Koning in kersttoespraak: ga met hoop om met AI, klimaat en polarisatie", "en": "<b>Just in</b> King's Christmas speech: face AI, climate and polarisation with hope"},
+  {"nl": "<b>Net binnen</b> Paus Leo vraagt aandacht voor kinderen in Oekraïne, Gaza en Soedan", "en": "<b>Just in</b> Pope Leo highlights suffering children in Ukraine, Gaza and Sudan"},
+  {"nl": "<b>Net binnen</b> Kerstbestand Oekraïne broos: twee doden in Donetsk, over en weer verwijten", "en": "<b>Just in</b> Fragile Ukraine Christmas truce: two dead in Donetsk, mutual accusations"},
+  {"nl": "<b>Net binnen</b> Stormen in de VS: ruim 700 binnenlandse vluchten geschrapt op kerstdag", "en": "<b>Just in</b> US storms: over 700 domestic flights cancelled on Christmas Day"},
+  {"nl": "<b>Vanavond</b> NFL op Netflix: Packers tegen Bears (19:00), Bills tegen Broncos (22:30); NBA vanaf 18:00 met Knicks tegen Spurs", "en": "<b>Tonight</b> NFL on Netflix: Packers v Bears (19:00), Bills v Broncos (22:30); NBA from 18:00 with Knicks v Spurs"},
+  {"nl": "<b>Za 26 dec</b> Boxing Day: Hull tegen Liverpool (18:30), Newcastle tegen Man City (21:00), City op zes punten van Arsenal", "en": "<b>Sat 26 Dec</b> Boxing Day: Hull v Liverpool (18:30), Newcastle v Man City (21:00), City six points behind Arsenal"},
+  {"nl": "<b>Zo 27 dec</b> Crystal Palace tegen koploper Arsenal (20:00), hekkensluiter Man United tegen Forest (17:30)", "en": "<b>Sun 27 Dec</b> Crystal Palace v leaders Arsenal (20:00), bottom side Man United v Forest (17:30)"},
+  {"nl": "<b>Ma 28 dec</b> Beurzen weer open; Singapore klaagt Megaspeed aan in Nvidia-smokkelzaak", "en": "<b>Mon 28 Dec</b> Markets reopen; Singapore charges Megaspeed in Nvidia smuggling case"}
  ]
 }
