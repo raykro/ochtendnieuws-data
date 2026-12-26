@@ -1,14 +1,34 @@
 {
- "dateIso": "2026-12-25",
- "updated": "16:53",
+ "dateIso": "2026-12-26",
+ "updated": "07:00",
  "items": [
-  {"nl": "<b>Net binnen</b> Koning in kersttoespraak: ga met hoop om met AI, klimaat en polarisatie", "en": "<b>Just in</b> King's Christmas speech: face AI, climate and polarisation with hope"},
-  {"nl": "<b>Net binnen</b> Paus Leo vraagt aandacht voor kinderen in Oekraïne, Gaza en Soedan", "en": "<b>Just in</b> Pope Leo highlights suffering children in Ukraine, Gaza and Sudan"},
-  {"nl": "<b>Net binnen</b> Kerstbestand Oekraïne broos: twee doden in Donetsk, over en weer verwijten", "en": "<b>Just in</b> Fragile Ukraine Christmas truce: two dead in Donetsk, mutual accusations"},
-  {"nl": "<b>Net binnen</b> Stormen in de VS: ruim 700 binnenlandse vluchten geschrapt op kerstdag", "en": "<b>Just in</b> US storms: over 700 domestic flights cancelled on Christmas Day"},
-  {"nl": "<b>Vanavond</b> NFL op Netflix: Packers tegen Bears (19:00), Bills tegen Broncos (22:30); NBA vanaf 18:00 met Knicks tegen Spurs", "en": "<b>Tonight</b> NFL on Netflix: Packers v Bears (19:00), Bills v Broncos (22:30); NBA from 18:00 with Knicks v Spurs"},
-  {"nl": "<b>Za 26 dec</b> Boxing Day: Hull tegen Liverpool (18:30), Newcastle tegen Man City (21:00), City op zes punten van Arsenal", "en": "<b>Sat 26 Dec</b> Boxing Day: Hull v Liverpool (18:30), Newcastle v Man City (21:00), City six points behind Arsenal"},
-  {"nl": "<b>Zo 27 dec</b> Crystal Palace tegen koploper Arsenal (20:00), hekkensluiter Man United tegen Forest (17:30)", "en": "<b>Sun 27 Dec</b> Crystal Palace v leaders Arsenal (20:00), bottom side Man United v Forest (17:30)"},
-  {"nl": "<b>Ma 28 dec</b> Beurzen weer open; Singapore klaagt Megaspeed aan in Nvidia-smokkelzaak", "en": "<b>Mon 28 Dec</b> Markets reopen; Singapore charges Megaspeed in Nvidia smuggling case"}
+  {
+   "nl": "<b>Vandaag</b> Boxing Day: Hull tegen Liverpool (18:30) en Newcastle tegen Man City (21:00)",
+   "en": "<b>Today</b> Boxing Day: Hull v Liverpool (18:30) and Newcastle v Man City (21:00)"
+  },
+  {
+   "nl": "<b>Vandaag</b> Treinhinder rond Den Haag en Leiden na brand bij ProRail, check de reisplanner",
+   "en": "<b>Today</b> Rail disruption around The Hague and Leiden after ProRail fire, check the journey planner"
+  },
+  {
+   "nl": "<b>Zo 27 dec</b> Crystal Palace tegen koploper Arsenal (20:00), Man United tegen Forest (17:30)",
+   "en": "<b>Sun 27 Dec</b> Crystal Palace v leaders Arsenal (20:00), Man United v Forest (17:30)"
+  },
+  {
+   "nl": "<b>Ma 28 dec</b> Beurzen weer open; Megaspeed voor de rechter in Singapore in Nvidia-smokkelzaak",
+   "en": "<b>Mon 28 Dec</b> Markets reopen; Megaspeed in Singapore court in Nvidia smuggling case"
+  },
+  {
+   "nl": "<b>Di 29 dec, 00:00</b> PaperCut brengt noodpatches uit voor aangevallen printservers",
+   "en": "<b>Tue 29 Dec, 00:00</b> PaperCut releases emergency patches for attacked print servers"
+  },
+  {
+   "nl": "<b>Do 31 dec</b> Laatste beursdag van 2026",
+   "en": "<b>Thu 31 Dec</b> Last trading day of 2026"
+  },
+  {
+   "nl": "<b>Vr 1 jan</b> Zelfstandigenaftrek naar 900 euro, salderingsregeling stopt",
+   "en": "<b>Fri 1 Jan</b> Self-employed deduction falls to 900 euros, net metering ends"
+  }
  ]
 }

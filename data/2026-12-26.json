@@ -1,0 +1,546 @@
+{
+ "dateIso": "2026-12-26",
+ "updated": "07:00",
+ "sections": [
+  {
+   "id": "business",
+   "code": "BZ",
+   "title": {
+    "nl": "Business wereld",
+    "en": "Global business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Opnieuw tankers aangevallen voor de kust van Oman",
+      "en": "More tankers attacked off the coast of Oman"
+     },
+     "s": {
+      "nl": "Twee tankers werden geraakt, één aanval kostte meerdere levens. Brent sloot kerstavond rond 91 dollar en staat dit jaar 48 procent hoger.",
+      "en": "Two tankers were hit, one attack causing several casualties. Brent closed near 91 dollars on Christmas Eve and is up 48 percent this year."
+     },
+     "i": {
+      "nl": "Voor Nederlandse transporteurs en de industrie blijven brandstof en energie daardoor duur.",
+      "en": "For Dutch hauliers and industry, fuel and energy stay expensive."
+     },
+     "src": "Reuters via The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"
+    },
+    {
+     "h": {
+      "nl": "Inflatie in Tokio stijgt naar hoogste niveau in anderhalf jaar",
+      "en": "Tokyo inflation rises to highest in eighteen months"
+     },
+     "s": {
+      "nl": "De kerninflatie in Tokio liep in december op naar 3,1 procent, vooral door energie. Dat houdt een nieuwe renteverhoging door de Bank of Japan in januari in beeld.",
+      "en": "Tokyo core inflation rose to 3.1 percent in December, driven by energy. That keeps another Bank of Japan rate hike in January in view."
+     },
+     "i": {
+      "nl": "Een hogere Japanse rente kan wereldwijd de leenkosten en beurzen beïnvloeden.",
+      "en": "Higher Japanese rates can move borrowing costs and markets worldwide."
+     },
+     "src": "Reuters via GSM Global News",
+     "url": "https://gsmglobalnews.com/article/d20261225-sub14798-tokyocpi1.html"
+    },
+    {
+     "h": {
+      "nl": "China dreigt met tegenmaatregelen nu Trump de chipwet tekent",
+      "en": "China threatens countermeasures as Trump signs chip bill"
+     },
+     "s": {
+      "nl": "Peking waarschuwt voor vergelding als de Amerikaanse wet tegen export van AI-chips en chipmachines van kracht wordt. Dat zet het pas verlengde handelsbestand onder druk.",
+      "en": "Beijing warns of retaliation once the US law curbing exports of AI chips and chipmaking tools takes effect, straining the newly extended trade truce."
+     },
+     "i": {
+      "nl": "Voor ASML en andere Nederlandse toeleveranciers dreigt zo een nieuwe ronde handelsonzekerheid.",
+      "en": "For ASML and other Dutch suppliers, this threatens a new round of trade uncertainty."
+     },
+     "src": "Reuters via Arab News",
+     "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
+    },
+    {
+     "h": {
+      "nl": "Toyota wil geen kapitaalband met Nissan, Honda blijft kanshebber",
+      "en": "Toyota rules out capital tie-up with Nissan, Honda remains in play"
+     },
+     "s": {
+      "nl": "Volgens de FT heeft Nissan de fusiegesprekken met Honda heropend. Toyota biedt wel hybridetechniek aan, maar sluit een belang uit. Nissan schrapt 20.000 banen.",
+      "en": "The FT says Nissan has reopened merger talks with Honda. Toyota offers hybrid technology but rules out a stake. Nissan is cutting 20,000 jobs."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "The Next Web",
+     "url": "https://thenextweb.com/news/nissan-honda-merger-talks-reopen-toyota-hybrid"
+    },
+    {
+     "h": {
+      "nl": "Amerikanen geven deze feestdagen 5,7 procent meer uit",
+      "en": "Americans spend 5.7 percent more this holiday season"
+     },
+     "s": {
+      "nl": "Volgens Mastercard stegen de Amerikaanse winkelverkopen van november tot 20 december met 5,7 procent. Online groeide met bijna 14 procent veel harder dan de winkels.",
+      "en": "Mastercard says US retail sales rose 5.7 percent from November to December 20. Online grew almost 14 percent, far faster than stores."
+     },
+     "i": {
+      "nl": "Voor Nederlandse webwinkels met Amerikaanse klanten is dat een sterk signaal.",
+      "en": "For Dutch webshops with US customers, that is a strong signal."
+     },
+     "src": "Mastercard",
+     "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html"
+    }
+   ]
+  },
+  {
+   "id": "nlbusiness",
+   "code": "NL",
+   "title": {
+    "nl": "Business NL",
+    "en": "Dutch business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Brand bij ProRail legt treinverkeer rond Den Haag en Leiden plat",
+      "en": "ProRail fire halts trains around The Hague and Leiden"
+     },
+     "s": {
+      "nl": "Een brand in een onderstation stopte eerste kerstdag de treinen van en naar Den Haag en Leiden. Het herstel duurt volgens ProRail enkele dagen.",
+      "en": "A fire at a substation stopped trains to and from The Hague and Leiden on Christmas Day. ProRail says repairs will take several days."
+     },
+     "i": {
+      "nl": "Wie de komende dagen voor werk of klanten moet reizen, doet er goed aan eerst de reisplanner te checken.",
+      "en": "Anyone travelling for work in the coming days should check the journey planner first."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/25/repairs-hague-railway-substation-take-days-fire-trains-still-suspended"
+    },
+    {
+     "h": {
+      "nl": "Hackers stelen persoonsgegevens van KLM-personeel",
+      "en": "Hackers steal personal data of KLM staff"
+     },
+     "s": {
+      "nl": "Via het bestelsysteem van een uniformleverancier zijn namen, adressen en functies van KLM-medewerkers buitgemaakt. De eigen systemen van KLM zijn volgens de maatschappij niet geraakt.",
+      "en": "Names, addresses and job titles of KLM staff were stolen via a uniform supplier's ordering system. KLM says its own systems were not affected."
+     },
+     "i": {
+      "nl": "Voor bedrijven is het een les dat leveranciers vaak de zwakste schakel in de beveiliging zijn.",
+      "en": "For companies it shows suppliers are often the weakest link in security."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/25/hackers-steal-klm-employees-personal-information-data-breach"
+    },
+    {
+     "h": {
+      "nl": "Zelfstandigenaftrek daalt per 1 januari naar 900 euro",
+      "en": "Self-employed tax deduction drops to 900 euros on January 1"
+     },
+     "s": {
+      "nl": "De aftrek voor ondernemers gaat van 1.200 naar 900 euro, na 2.470 euro in 2025. Ook stopt de salderingsregeling voor kleine bedrijven met zonnepanelen.",
+      "en": "The deduction falls from 1,200 to 900 euros, after 2,470 in 2025. Net metering also ends for small firms with solar panels."
+     },
+     "i": {
+      "nl": "Voor zzp'ers betekent dit dat ze volgend jaar meer belasting betalen over dezelfde winst.",
+      "en": "For freelancers this means more tax on the same profit next year."
+     },
+     "src": "Ondernemersplein",
+     "url": "https://ondernemersplein.overheid.nl/wetswijzigingen/zelfstandigenaftrek-verder-omlaag-0/"
+    },
+    {
+     "h": {
+      "nl": "Bouw ligt stil, maar meer werknemers werken door met kerst",
+      "en": "Construction pauses, but more employees work through Christmas"
+     },
+     "s": {
+      "nl": "De meeste bouwbedrijven sluiten twee weken en ruim de helft van de horeca gaat dicht. Volgens werkgeversvereniging AWVN werken wel meer mensen in retail en industrie door.",
+      "en": "Most builders close for two weeks and over half of hospitality shuts. Employers' group AWVN says more people in retail and manufacturing keep working."
+     },
+     "i": {
+      "nl": "Voor werkgevers betekent dit dat roosters en toeslagen rond de feestdagen steeds belangrijker worden.",
+      "en": "For employers, holiday rosters and premiums are becoming more important."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/25/construction-halts-roads-empty-dutch-workers-clock-christmas"
+    },
+    {
+     "h": {
+      "nl": "Negen op de tien supermarkten vandaag open",
+      "en": "Nine in ten supermarkets open today"
+     },
+     "s": {
+      "nl": "Op tweede kerstdag is negen op de tien supermarkten open, op eerste kerstdag was dat ruim vier op de tien. Dat aandeel is sinds 2024 stabiel.",
+      "en": "On Boxing Day nine in ten supermarkets are open, versus over four in ten on Christmas Day. That share has been stable since 2024."
+     },
+     "i": {
+      "nl": "Voor consumenten is boodschappen doen op feestdagen inmiddels normaal.",
+      "en": "For consumers, holiday grocery shopping is now normal."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/25/4-10-supermarkets-open-christmas-day-9-10-boxing-day"
+    }
+   ]
+  },
+  {
+   "id": "wereld",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Raketten op Kyiv direct na einde van het kerstbestand",
+      "en": "Missiles hit Kyiv right after Christmas truce ends"
+     },
+     "s": {
+      "nl": "Ongeveer een uur nadat het bestand van 48 uur afliep, werd Kyiv getroffen door Russische raketten. Rusland weigerde de wapenstilstand te verlengen.",
+      "en": "About an hour after the 48-hour truce expired, Russian missiles struck Kyiv. Russia refused to extend the ceasefire."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "BBC",
+     "url": "https://www.bbc.com/news/articles/cqlyyvv34eydo"
+    },
+    {
+     "h": {
+      "nl": "Iraakse militie claimt aanval op Amerikaanse basis in Koeweit",
+      "en": "Iraqi militia claims attack on US base in Kuwait"
+     },
+     "s": {
+      "nl": "Het door Iran gesteunde Kataib Hezbollah zegt een Amerikaanse basis in Koeweit te hebben aangevallen. De VS en Koeweit hebben dat niet bevestigd.",
+      "en": "Iran-backed Kataib Hezbollah says it attacked a US base in Kuwait. The US and Kuwait have not confirmed it."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Anadolu",
+     "url": "https://aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390"
+    },
+    {
+     "h": {
+      "nl": "Trump: Rubio praat met Cuba, land is sterk verzwakt",
+      "en": "Trump says Rubio is talking to Cuba, calls it badly weakened"
+     },
+     "s": {
+      "nl": "Trump zegt dat minister Rubio contact heeft met Cuba en noemt het land zeer verzwakt. Op het eiland groeit de onrust over mogelijke Amerikaanse militaire actie.",
+      "en": "Trump says Secretary Rubio is in contact with Cuba and calls the country very weakened. Anxiety grows on the island over possible US military action."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Reuters via Devdiscourse",
+     "url": "https://www.devdiscourse.com/article/international/4025817-trump-says-rubio-speaking-to-cuba-describes-cuba-as-being-in-weakened-state"
+    },
+    {
+     "h": {
+      "nl": "Negentien doden bij gedrang om kerstvoedsel in Nigeria",
+      "en": "Nineteen dead in crush over Christmas food in Nigeria"
+     },
+     "s": {
+      "nl": "In Calabar kwamen negentien mensen om in het gedrang na een vals gerucht over een gratis rijstuitdeling.",
+      "en": "In Calabar nineteen people died in a crush after a false rumour of a free rice handout."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"
+    },
+    {
+     "h": {
+      "nl": "Vijf Nederlanders in Amsterdam opgepakt voor plofkraken in Duitsland",
+      "en": "Five Dutch nationals arrested in Amsterdam over German ATM blasts"
+     },
+     "s": {
+      "nl": "De politie arresteerde vijf Nederlanders die worden verdacht van het opblazen van geldautomaten in Duitsland.",
+      "en": "Police arrested five Dutch nationals suspected of blowing up cash machines in Germany."
+     },
+     "i": {
+      "nl": "Nederlandse bendes staan al jaren bekend als drijvende kracht achter plofkraken bij de oosterburen.",
+      "en": "Dutch gangs have long been seen as the driving force behind ATM blasts in Germany."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/25/five-dutch-nationals-arrested-amsterdam-suspected-atm-bombings-germany"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Microsoft: AI-aanval op 25 financiële doelwitten kostte maar 30 dollar",
+      "en": "Microsoft: AI attack on 25 financial targets cost just 30 dollars"
+     },
+     "s": {
+      "nl": "Microsoft las de chats van aanvallers met hun AI-agents op blootliggende servers. Een campagne tegen banken draaide bijna vijf dagen op goedkope modellen.",
+      "en": "Microsoft read attackers' chats with their AI agents on exposed servers. One campaign against banks ran for almost five days on cheap models."
+     },
+     "i": {
+      "nl": "Voor het mkb betekent dit dat geautomatiseerde aanvallen goedkoper en dus talrijker worden.",
+      "en": "For smaller firms, automated attacks are getting cheaper and more frequent."
+     },
+     "src": "The Next Web",
+     "url": "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats"
+    },
+    {
+     "h": {
+      "nl": "PaperCut-printservers aangevallen, patch pas op 28 december",
+      "en": "PaperCut print servers attacked, patch only on December 28"
+     },
+     "s": {
+      "nl": "Aanvallers misbruiken onbekende lekken in PaperCut NG en MF. Het advies is de servers van internet af te halen tot de update maandagnacht verschijnt.",
+      "en": "Attackers exploit unknown flaws in PaperCut NG and MF. The advice is to take servers off the internet until the update lands Monday night."
+     },
+     "i": {
+      "nl": "Veel Nederlandse scholen, gemeenten en kantoren gebruiken PaperCut, dus IT-afdelingen moeten nu handelen.",
+      "en": "Many Dutch schools, councils and offices use PaperCut, so IT teams must act now."
+     },
+     "src": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks"
+    },
+    {
+     "h": {
+      "nl": "Ruim twee miljoen beleggers handelen met AI-tools van brokers",
+      "en": "Over two million investors trade with brokers' AI tools"
+     },
+     "s": {
+      "nl": "Bij Robinhood, SoFi, Webull en eToro gebruikten dit jaar ruim twee miljoen klanten AI-handelstools. Bij eToro handelen zij dertig tot vijftig keer vaker.",
+      "en": "Over two million clients at Robinhood, SoFi, Webull and eToro used AI trading tools this year. At eToro they trade thirty to fifty times more often."
+     },
+     "i": {
+      "nl": "Ook Nederlandse beleggers krijgen via eToro toegang tot zulke AI-agents.",
+      "en": "Dutch investors can also reach such AI agents via eToro."
+     },
+     "src": "Bloomberg via AI Weekly",
+     "url": "https://aiweekly.co/alerts/robinhood-sofi-webull-etoro-2m-used-ai-trading-tools-in-2026"
+    },
+    {
+     "h": {
+      "nl": "New York beperkt de bouw van grote datacenters",
+      "en": "New York curbs construction of large data centers"
+     },
+     "s": {
+      "nl": "Gouverneur Hochul tekende een pakket wetten dat belastingvoordelen en subsidies voor hyperscale datacenters inperkt en goedkope waterkrachtstroom afsluit.",
+      "en": "Governor Hochul signed a package curbing tax breaks and subsidies for hyperscale data centers and cutting off cheap hydropower."
+     },
+     "i": {
+      "nl": "Het debat over stroom en ruimte voor datacenters speelt ook volop in Nederland.",
+      "en": "The debate over power and space for data centers is also alive in the Netherlands."
+     },
+     "src": "Bloomberg Government",
+     "url": "https://news.bgov.com/bloomberg-government-news/hochul-signs-sweeping-data-center-measure-in-new-york"
+    },
+    {
+     "h": {
+      "nl": "Microsoft: Windows 11 werd dit jaar tot twintig procent sneller",
+      "en": "Microsoft: Windows 11 got up to twenty percent faster this year"
+     },
+     "s": {
+      "nl": "Windows-baas Pavan Davuluri belooft voor 2027 meer snelheid en geheugenbesparing, onder meer met een nieuwe NVMe-driver voor snellere SSD's.",
+      "en": "Windows chief Pavan Davuluri promises more speed and memory savings in 2027, including a new NVMe driver for faster SSDs."
+     },
+     "i": {
+      "nl": "Voor bedrijven met oudere laptops kan dat de levensduur van hardware verlengen.",
+      "en": "For firms with older laptops this could extend hardware life."
+     },
+     "src": "Windows Latest",
+     "url": "https://www.windowslatest.com/2026/12/25/were-not-done-microsoft-says-windows-11-got-20-faster-in-2026-and-2027-could-bring-a-free-ssd-speed-boost-and-more-ram-savings/"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Josh Allen beslist kraker tegen Denver in laatste seconden",
+      "en": "Josh Allen settles Denver thriller in final seconds"
+     },
+     "s": {
+      "nl": "De Buffalo Bills wonnen met 24-20 bij de Broncos dankzij een late touchdownpass van Allen. Buffalo pakt zo de controle over de eerste plek in de AFC.",
+      "en": "The Buffalo Bills won 24-20 in Denver thanks to a late Allen touchdown pass, taking control of the AFC's top seed."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ESPN",
+     "url": "https://www.espn.com/nfl/recap?gameId=401873142"
+    },
+    {
+     "h": {
+      "nl": "Bears verslaan Packers en zijn zeker van play-offs",
+      "en": "Bears beat Packers and clinch playoffs"
+     },
+     "s": {
+      "nl": "Chicago won de kerstklassieker met 21-19. Green Bay heeft nog maar een kleine kans op de play-offs.",
+      "en": "Chicago won the Christmas classic 21-19. Green Bay's playoff hopes are now slim."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/live/bears-packers-score-live-updates-highlights-stats-week-16-christmas-day-163759082.html"
+    },
+    {
+     "h": {
+      "nl": "Wembanyama scoort 41 punten in zege op Knicks",
+      "en": "Wembanyama scores 41 in win over Knicks"
+     },
+     "s": {
+      "nl": "In de herhaling van de NBA-finale won San Antonio met 93-91 in New York. Wembanyama pakte ook dertien rebounds.",
+      "en": "In the NBA Finals rematch San Antonio won 93-91 in New York. Wembanyama also grabbed thirteen rebounds."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401909097"
+    },
+    {
+     "h": {
+      "nl": "Manchester United voor het eerst sinds 1936 laatste met kerst",
+      "en": "Manchester United bottom at Christmas for first time since 1936"
+     },
+     "s": {
+      "nl": "United staat onderaan in de Premier League en ontvangt zondag Nottingham Forest. Koploper Arsenal heeft zes punten voorsprong.",
+      "en": "United are bottom of the Premier League and host Nottingham Forest on Sunday. Leaders Arsenal are six points clear."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Reuters via Devdiscourse",
+     "url": "https://www.devdiscourse.com/article/sports-games/4025755-matchweek-17-preview-arsenal-aim-to-extend-6-point-lead-at-christmas-as-premier-league-returns-for-festive-fixtures"
+    },
+    {
+     "h": {
+      "nl": "Stemmen voor Team of the Year in FC 27 kan tot 8 januari",
+      "en": "FC 27 Team of the Year voting runs until January 8"
+     },
+     "s": {
+      "nl": "EA opende de stemming voor de TOTY eerder dan normaal. De speciale kaarten verschijnen naar verwachting half januari.",
+      "en": "EA opened TOTY voting earlier than usual. The special cards are expected in mid-January."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Hotspawn",
+     "url": "https://www.hotspawn.com/ea-fc-27/news/fc-27-team-of-the-year"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Avengers: Doomsday passeert 1,25 miljard dollar",
+      "en": "Avengers: Doomsday passes 1.25 billion dollars"
+     },
+     "s": {
+      "nl": "De Marvel-film haalde in zes dagen wereldwijd een miljard op en evenaart het record als snelste film naar 500 miljoen in Amerika.",
+      "en": "The Marvel film made a billion worldwide in six days and ties the record as fastest to 500 million in North America."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Filmbunch",
+     "url": "https://www.filmbunch.com/2026/12/jumanji-open-world-werwulf-north-america-previews/"
+    },
+    {
+     "h": {
+      "nl": "Jumanji: Open World en Werwulf openen met kerst",
+      "en": "Jumanji: Open World and Werwulf open at Christmas"
+     },
+     "s": {
+      "nl": "Jumanji haalde 5,6 miljoen dollar uit voorpremières. Robert Eggers' horrorfilm Werwulf verdeelt de critici.",
+      "en": "Jumanji took 5.6 million dollars in previews. Robert Eggers' horror film Werwulf divides critics."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Variety",
+     "url": "https://au.variety.com/2026/film/global/werwulf-review-43994/"
+    },
+    {
+     "h": {
+      "nl": "Deathloop vandaag nog gratis in de Epic Games Store",
+      "en": "Deathloop free on the Epic Games Store today"
+     },
+     "s": {
+      "nl": "De shooter van Arkane is het laatste gratis kerstspel van Epic. Je hebt tot vanmiddag om hem te claimen.",
+      "en": "Arkane's shooter is Epic's final free holiday game. You have until this afternoon to claim it."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/10th-Epic-Games-Store-mystery-free-game-for-Christmas-Day-2026-may-be-an-AAA-hit.1488076.0.html"
+    },
+    {
+     "h": {
+      "nl": "Idris Elba spreekt koning Charles in Netflix-docu The Trust",
+      "en": "Idris Elba talks to King Charles in Netflix doc The Trust"
+     },
+     "s": {
+      "nl": "Vanaf vandaag op Netflix: een documentaire over The King's Trust, waarin Elba met de Britse koning praat.",
+      "en": "Out today on Netflix: a documentary on The King's Trust, with Elba in conversation with the British king."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/coming-soon/whats-coming-to-netflix-this-week-christmas-week-dec-21-to-27-2026/"
+    },
+    {
+     "h": {
+      "nl": "Fortnite Winterfest loopt nog met gratis cadeaus",
+      "en": "Fortnite Winterfest still running with free gifts"
+     },
+     "s": {
+      "nl": "In de Winterfest-hut kun je dagelijks een cadeau openen, met onder meer gratis skins.",
+      "en": "In the Winterfest cabin you can open a gift daily, including free skins."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Dexerto",
+     "url": "https://dexerto.com/fortnite/all-fortnite-winterfest-2026-cabin-presents-rewards-3437690"
+    }
+   ]
+  }
+ ]
+}
