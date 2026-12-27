@@ -1,34 +1,14 @@
 {
  "dateIso": "2026-12-27",
- "updated": "07:00",
+ "updated": "16:54",
  "items": [
-  {
-   "nl": "<b>Vandaag 17:30</b> Manchester United tegen Nottingham Forest",
-   "en": "<b>Today 17:30</b> Manchester United v Nottingham Forest"
-  },
-  {
-   "nl": "<b>Vandaag 20:00</b> Crystal Palace tegen koploper Arsenal; WK darts derde ronde",
-   "en": "<b>Today 20:00</b> Crystal Palace v leaders Arsenal; darts World Championship third round"
-  },
-  {
-   "nl": "<b>Ma 28 dec</b> Beurzen weer open voor de laatste handelsweek van 2026",
-   "en": "<b>Mon 28 Dec</b> Markets reopen for the final trading week of 2026"
-  },
-  {
-   "nl": "<b>Di 29 dec, 21:15</b> Everton tegen Man City; PaperCut brengt noodpatches uit",
-   "en": "<b>Tue 29 Dec, 21:15</b> Everton v Man City; PaperCut releases emergency patches"
-  },
-  {
-   "nl": "<b>Wo 30 dec</b> Fulham tegen Arsenal (20:30) en Aston Villa tegen Liverpool (21:15)",
-   "en": "<b>Wed 30 Dec</b> Fulham v Arsenal (20:30) and Aston Villa v Liverpool (21:15)"
-  },
-  {
-   "nl": "<b>Do 31 dec</b> Laatste dag om van zorgverzekering te wisselen; Attack on Titan-items weg uit Fortnite",
-   "en": "<b>Thu 31 Dec</b> Last day to switch health insurer; Attack on Titan items leave Fortnite"
-  },
-  {
-   "nl": "<b>Vr 1 jan</b> Zelfstandigenaftrek naar 900 euro, salderingsregeling stopt",
-   "en": "<b>Fri 1 Jan</b> Self-employed deduction falls to 900 euros, net metering ends"
-  }
+  {"nl": "<b>Net binnen</b> Hattrick João Pedro voor Chelsea bij Coventry", "en": "<b>Just in</b> João Pedro hat trick for Chelsea at Coventry"},
+  {"nl": "<b>Net binnen</b> Rusland bestookt Kyiv na kerstbestand, elf gewonden, water uitgevallen", "en": "<b>Just in</b> Russia strikes Kyiv after truce, 11 hurt, water cut"},
+  {"nl": "<b>Net binnen</b> SK Hynix start eerder dan gepland massaproductie HBM4E-geheugen", "en": "<b>Just in</b> SK Hynix starts HBM4E mass production ahead of schedule"},
+  {"nl": "<b>Vandaag 17:30</b> Manchester United tegen Nottingham Forest", "en": "<b>Today 17:30</b> Manchester United v Nottingham Forest"},
+  {"nl": "<b>Vandaag 20:00</b> Crystal Palace tegen koploper Arsenal; WK darts derde ronde", "en": "<b>Today 20:00</b> Crystal Palace v leaders Arsenal; darts World Championship third round"},
+  {"nl": "<b>Di 29 dec, 21:15</b> Everton tegen Man City; PaperCut brengt noodpatches uit", "en": "<b>Tue 29 Dec, 21:15</b> Everton v Man City; PaperCut releases emergency patches"},
+  {"nl": "<b>Wo 30 dec</b> Fulham tegen Arsenal (20:30) en Aston Villa tegen Liverpool (21:15)", "en": "<b>Wed 30 Dec</b> Fulham v Arsenal (20:30) and Aston Villa v Liverpool (21:15)"},
+  {"nl": "<b>31 dec en 1 jan</b> Laatste dag zorgverzekeraar wisselen, daarna stopt de salderingsregeling", "en": "<b>31 Dec and 1 Jan</b> Last day to switch health insurer, then net metering ends"}
  ]
 }
