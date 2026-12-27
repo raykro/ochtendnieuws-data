@@ -1,0 +1,546 @@
+{
+ "dateIso": "2026-12-27",
+ "updated": "07:00",
+ "sections": [
+  {
+   "id": "business",
+   "code": "BZ",
+   "title": {
+    "nl": "Business wereld",
+    "en": "Global business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Iran meldt nieuwe tankerbranden bij Hormuz, VS spreekt van een leugen",
+      "en": "Iran reports new tanker fires near Hormuz, US calls it a lie"
+     },
+     "s": {
+      "nl": "Volgens Iran raakten zaterdag weer tankers een mijn. Minister Bessent ontkent, scheepvaartorganisaties wijzen op drones en raketten. Brent gaat rond 91 dollar de nieuwe week in.",
+      "en": "Iran says more tankers hit mines on Saturday. Treasury Secretary Bessent denies it; shipping groups point to drones and missiles. Brent heads into the new week near $91."
+     },
+     "i": {
+      "nl": "Voor Nederlandse automobilisten en industrie blijven brandstof en energie daardoor duur.",
+      "en": "For Dutch drivers and industry, fuel and energy stay expensive as a result."
+     },
+     "src": "Stockcircle / AFP",
+     "url": "https://stockcircle.com/feed/iran-claims-new-tanker-mine-blasts-in-the-strait-of-hormuz-us-calls-it-a-lie-as-4657bee0"
+    },
+    {
+     "h": {
+      "nl": "Recordjaar voor overnames: wereldwijd 5,1 biljoen dollar aan deals",
+      "en": "Record year for M&A: $5.1 trillion in global deals"
+     },
+     "s": {
+      "nl": "De waarde van fusies en overnames steeg dit jaar met 16 procent, gedreven door megadeals in tech en AI. Bankiers verwachten dat de golf in 2027 doorgaat.",
+      "en": "Global M&A value rose 16 percent this year, driven by tech and AI megadeals. Bankers expect the wave to continue into 2027."
+     },
+     "i": {
+      "nl": "Ook Nederlandse beursfondsen en scale-ups kunnen daardoor vaker een overnamebod verwachten.",
+      "en": "Dutch listed firms and scale-ups may therefore see more takeover bids."
+     },
+     "src": "Reuters",
+     "url": "https://www.khaleejtimes.com/business/megadeals-to-drive-global-ma-surge-into-2027-bankers-say"
+    },
+    {
+     "h": {
+      "nl": "Emiraatse investeerders stappen ook uit voorgenomen cryptobank van Trump",
+      "en": "Emirati investors also exit Trump family's planned crypto bank"
+     },
+     "s": {
+      "nl": "Na World Liberty Financial geven investeerders rond sjeik Tahnoon ook hun belang van 49 procent in de beoogde cryptobank op, vlak voordat Democraten onderzoek kunnen afdwingen.",
+      "en": "After World Liberty Financial, investors tied to Sheikh Tahnoon also give up their 49 percent stake in the planned crypto bank, just before Democrats gain subpoena power."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "CNBC",
+     "url": "https://mlq.ai/news/uae-investors-also-exit-49-stake-in-trump-familys-proposed-crypto-bank-cnbc-reports/"
+    },
+    {
+     "h": {
+      "nl": "Goud stevent af op slechtste jaar sinds 2013",
+      "en": "Gold heads for its worst year since 2013"
+     },
+     "s": {
+      "nl": "Na een record van bijna 5.600 dollar in januari staat goud rond 3.600 dollar, zo'n 16 procent lager dan begin dit jaar. Renteverhogingen van de Fed drukken de prijs.",
+      "en": "After a record near $5,600 in January, gold trades around $3,600, about 16 percent down on the year. Fed rate hikes weigh on the price."
+     },
+     "i": {
+      "nl": "Voor Nederlandse beleggers in goud en goudfondsen wordt 2026 daarmee een verliesjaar.",
+      "en": "For Dutch investors in gold and gold funds, 2026 becomes a losing year."
+     },
+     "src": "FXStreet",
+     "url": "https://www.fxstreet.com/analysis/gold-heads-for-its-worst-year-since-2013-nearly-40-below-its-record-202612211431"
+    },
+    {
+     "h": {
+      "nl": "SpaceX deelt ook aandelen uit aan later aangemelde Amerikaanse kinderen",
+      "en": "SpaceX to give shares to later-registered US children too"
+     },
+     "s": {
+      "nl": "Musk belooft twee aandelen aan elk kind wiens beleggingsrekening na de eerste ronde werd aangemaakt. Eerder ging zo'n 2,8 miljard dollar naar 9,2 miljoen kinderen.",
+      "en": "Musk promises two shares to every child whose investment account was claimed after the first round. Earlier, about $2.8 billion went to 9.2 million children."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Reuters",
+     "url": "https://www.freedom969.com/us-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts"
+    }
+   ]
+  },
+  {
+   "id": "nlbusiness",
+   "code": "NL",
+   "title": {
+    "nl": "Business NL",
+    "en": "Dutch business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Teva sluit fabriek in Haarlem, 250 banen op de tocht",
+      "en": "Teva to close Haarlem plant, 250 jobs at risk"
+     },
+     "s": {
+      "nl": "De farmaceut verhuist de productie van kankermedicijnen uiterlijk in 2029 naar het buitenland. Minister Hermans noemt het inkoopbeleid van zorgverzekeraars een factor.",
+      "en": "The drugmaker will move cancer drug production abroad by 2029. Health Minister Hermans calls insurers' purchasing policy a factor."
+     },
+     "i": {
+      "nl": "Voor Nederland betekent dit meer afhankelijkheid van buitenlandse medicijnproductie en een groter risico op tekorten.",
+      "en": "For the Netherlands this means more reliance on foreign drug production and a higher risk of shortages."
+     },
+     "src": "NL Times / BNR",
+     "url": "https://nltimes.nl/2026/12/26/250-may-lose-jobs-tevas-pharmaceutical-factory-haarlem-expected-close"
+    },
+    {
+     "h": {
+      "nl": "Hack bij betaalbedrijf Serrala raakt 350.000 klanten van Achmea, Menzis en Dela",
+      "en": "Hack at payment firm Serrala hits 350,000 Achmea, Menzis and Dela customers"
+     },
+     "s": {
+      "nl": "Hackers zagen e-mailadressen, polisnummers en betaalde bedragen van wie per betaallink betaalt. Medische gegevens en rekeningnummers zijn volgens het bedrijf niet ingezien.",
+      "en": "Hackers saw email addresses, policy numbers and amounts paid by customers who pay via payment links. Medical data and account numbers were not viewed, the company says."
+     },
+     "i": {
+      "nl": "Voor verzekerden is het zaak alert te zijn op nepfacturen, en voor bedrijven toont het hoe kwetsbaar uitbestede betaalketens zijn.",
+      "en": "Policyholders should watch for fake invoices, and for businesses it shows how vulnerable outsourced payment chains are."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/l/2645329"
+    },
+    {
+     "h": {
+      "nl": "Honderden fysiopraktijken zonder contract met zorgverzekeraars voor 2027",
+      "en": "Hundreds of physio practices lack insurer contracts for 2027"
+     },
+     "s": {
+      "nl": "Ongeveer acht procent van de 6.000 praktijken heeft geen contract. Patiënten betalen daar mogelijk een deel zelf; VGZ vergoedt soms maar 17,50 euro per behandeling.",
+      "en": "About eight percent of 6,000 practices have no contract. Patients there may pay part themselves; VGZ sometimes reimburses only 17.50 euros per session."
+     },
+     "i": {
+      "nl": "Wie nog wil overstappen van zorgverzekering, heeft daarvoor tot en met 31 december.",
+      "en": "Anyone wanting to switch health insurer has until December 31."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/26/hundreds-dutch-physiotherapy-practices-lack-health-insurance-contracts-2027"
+    },
+    {
+     "h": {
+      "nl": "Drie academische ziekenhuizen sluiten op valreep contracten voor 2027",
+      "en": "Three academic hospitals clinch 2027 insurer contracts at the last minute"
+     },
+     "s": {
+      "nl": "Amsterdam UMC, UMCG en Radboudumc bereikten vlak voor kerst akkoorden, onder meer met Zilveren Kruis en Menzis. Zonder deal dreigden hogere eigen kosten voor patiënten.",
+      "en": "Amsterdam UMC, UMCG and Radboudumc reached deals just before Christmas, including with Zilveren Kruis and Menzis. Without them, patients faced higher out-of-pocket costs."
+     },
+     "i": {
+      "nl": "Voor patiënten betekent dit dat zorg in deze ziekenhuizen volgend jaar gewoon vergoed blijft.",
+      "en": "For patients this means care at these hospitals stays covered next year."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/26/three-dutch-university-hospitals-reach-health-insurance-agreements-2027"
+    },
+    {
+     "h": {
+      "nl": "Hoge vlammen bij Shell Pernis door herstart van drie installaties",
+      "en": "Tall flames at Shell Pernis as three units restart"
+     },
+     "s": {
+      "nl": "Na onderhoud fakkelt Shell overtollige gassen af, zichtbaar tot in Maassluis. Volgens de veiligheidsregio is er geen storing en geen gevaar.",
+      "en": "After maintenance Shell is flaring excess gas, visible as far as Maassluis. The safety region says there is no fault and no danger."
+     },
+     "i": {
+      "nl": "Voor omwonenden kan het affakkelen tot vanavond laat blijven duren.",
+      "en": "For local residents, the flaring may continue until late tonight."
+     },
+     "src": "NOS / Rijnmond",
+     "url": "https://nos.nl/l/2645344"
+    }
+   ]
+  },
+  {
+   "id": "wereld",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Zelensky waarschuwt voor massale Russische aanval vlak voor oud en nieuw",
+      "en": "Zelensky warns of massive Russian strike just before New Year"
+     },
+     "s": {
+      "nl": "Direct na het kerstbestand trof Rusland een energiecentrale in Kyiv met Noord-Koreaanse raketten. Oekraïne vraagt dringend om Patriot-onderscheppers.",
+      "en": "Right after the Christmas truce, Russia hit a Kyiv power plant with North Korean missiles. Ukraine urgently asks for Patriot interceptors."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "The Tribune / ANI",
+     "url": "https://www.tribuneindia.com/news/world/zelenskyy-accuses-russia-of-using-ceasefire-to-inflict-pain-warns-of-possible-massive-strikes-ahead-of-new-year"
+    },
+    {
+     "h": {
+      "nl": "Amerikaans oorlogsschip gezien voor kust van Cuba, Congres waarschuwt Trump",
+      "en": "US warship spotted off Cuba as Congress warns Trump"
+     },
+     "s": {
+      "nl": "Een Amerikaans marineschip lag op zo'n elf kilometer van Oost-Cuba. Het Pentagon werkt aan opties, terwijl senatoren van beide partijen zeggen dat het Congres moet instemmen.",
+      "en": "A US Navy ship sat about seven miles off eastern Cuba. The Pentagon is drawing up options, while senators from both parties say Congress must approve."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "TIME",
+     "url": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/"
+    },
+    {
+     "h": {
+      "nl": "Zeker 56 Tsjadische militairen gedood bij aanval van Boko Haram",
+      "en": "At least 56 Chadian soldiers killed in Boko Haram attack"
+     },
+     "s": {
+      "nl": "Bij het Tsjaadmeer duurde het gevecht vijf uur, 145 militairen raakten gewond. Het leger zegt ruim tweehonderd strijders te hebben gedood.",
+      "en": "Near Lake Chad the battle lasted five hours and 145 soldiers were wounded. The army says it killed more than two hundred fighters."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645393-honderden-doden-bij-vijf-uur-durend-gevecht-na-aanval-boko-haram-op-leger-tsjaad"
+    },
+    {
+     "h": {
+      "nl": "Opnieuw geweld bij protest tegen premier Eisenkot in Tel Aviv",
+      "en": "More violence at protest against PM Eisenkot in Tel Aviv"
+     },
+     "s": {
+      "nl": "Aanhangers van Netanyahu blokkeerden een snelweg en bekogelden de politie. 74 mensen werden behandeld, onder wie 31 agenten, en 29 mensen opgepakt.",
+      "en": "Netanyahu supporters blocked a highway and pelted police. 74 people were treated, including 31 officers, and 29 were arrested."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645448-weer-geweld-bij-anti-eisenkot-betoging-in-tel-aviv-tientallen-gewonden"
+    },
+    {
+     "h": {
+      "nl": "Veertien ouderen omgekomen bij brand in verzorgingshuis in Brazilië",
+      "en": "Fourteen elderly people die in Brazil care home fire"
+     },
+     "s": {
+      "nl": "De brand brak met kerst uit in een verzorgingshuis. De oorzaak wordt onderzocht.",
+      "en": "The fire broke out at a care home over Christmas. The cause is under investigation."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645380-kerstdrama-in-brazilie-brand-in-verzorgingshuis-kost-14-ouderen-het-leven"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Amazon praat met Meta en OpenAI over AI-agents die bij Amazon winkelen",
+      "en": "Amazon in talks with Meta and OpenAI over AI agents shopping on Amazon"
+     },
+     "s": {
+      "nl": "Amazon zet de deur op een kier voor externe shopping-assistenten. De gesprekken lopen stroef over data en commissies, want Amazon vreest advertentie-inkomsten te verliezen.",
+      "en": "Amazon is cautiously opening up to outside shopping assistants. Talks are slow over data and commissions, as Amazon fears losing ad revenue."
+     },
+     "i": {
+      "nl": "Voor Nederlandse webwinkels is dit een voorbode: AI-agents worden een nieuw verkoopkanaal waar je vindbaar moet zijn.",
+      "en": "For Dutch web shops this is a sign: AI agents are becoming a sales channel where you need to be findable."
+     },
+     "src": "Financial Times via Crypto Briefing",
+     "url": "https://cryptobriefing.com/amazon-discusses-meta-openai-agent-tie-ins/"
+    },
+    {
+     "h": {
+      "nl": "China's markt voor AI-cloud groeit met 123 procent",
+      "en": "China's AI cloud market grows 123 percent"
+     },
+     "s": {
+      "nl": "Volgens IDC zet bijna de helft van de Chinese bedrijven al AI-agents in productie in. Inferentie is nu de grootste afnemer van rekenkracht.",
+      "en": "According to IDC, nearly half of Chinese companies already run AI agents in production. Inference is now the largest consumer of compute."
+     },
+     "i": {
+      "nl": "Voor Europese bedrijven onderstreept dit hoe snel AI-agents van experiment naar dagelijkse praktijk gaan.",
+      "en": "For European firms it underlines how fast AI agents move from pilot to daily practice."
+     },
+     "src": "IDC via ai.info",
+     "url": "https://ai.info/news/china-ai-cloud-market-first-half-2026-idc"
+    },
+    {
+     "h": {
+      "nl": "ChatGPT en Codex kunnen nu geluid en muziek maken",
+      "en": "ChatGPT and Codex can now generate sound and music"
+     },
+     "s": {
+      "nl": "Betalende gebruikers maken geluidseffecten, sfeergeluid, instrumentale muziek en spraak. Stemmen klonen en complete liedjes kan niet, elk fragment krijgt een watermerk.",
+      "en": "Paying users can create sound effects, ambience, instrumental music and speech. Voice cloning and full songs are not allowed; every clip is watermarked."
+     },
+     "i": {
+      "nl": "Voor Nederlandse marketeers en contentmakers wordt audio maken voor video's en presentaties zo een stuk goedkoper.",
+      "en": "For Dutch marketers and creators, producing audio for videos and presentations becomes much cheaper."
+     },
+     "src": "OpenAI via ai.info",
+     "url": "https://ai.info/news/openai-chatgpt-codex-sound-generation"
+    },
+    {
+     "h": {
+      "nl": "India vraagt advies over aansprakelijkheid voor autonome AI-agents",
+      "en": "India seeks input on liability for autonomous AI agents"
+     },
+     "s": {
+      "nl": "In een consultatie vraagt India wie verantwoordelijk is als een AI-agent betaalt, data deelt of buiten zijn boekje gaat, en of er een aparte AI-wet nodig is.",
+      "en": "A consultation asks who is liable when an AI agent pays, shares data or exceeds its authority, and whether a dedicated AI law is needed."
+     },
+     "i": {
+      "nl": "Ook voor Nederlandse bedrijven die agents inzetten wordt die aansprakelijkheidsvraag steeds urgenter.",
+      "en": "For Dutch companies deploying agents, that liability question is becoming more urgent too."
+     },
+     "src": "MyGov via ai.info",
+     "url": "https://ai.info/news/india-ai-law-consultation-agent-liability"
+    },
+    {
+     "h": {
+      "nl": "Roblox betaalt 75 miljoen dollar en beperkt chat tussen volwassenen en kinderen",
+      "en": "Roblox pays $75 million and limits chat between adults and children"
+     },
+     "s": {
+      "nl": "In een schikking met Texas belooft Roblox chat met kinderen onder de zestien te beperken en ouderlijk toezicht uit te breiden, tot en met 2028.",
+      "en": "In a settlement with Texas, Roblox agrees to limit chat with under-16s and expand parental controls through 2028."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Gaming Route",
+     "url": "https://gamingroute.com/roblox-new-rules-for-kids-texas-settlement/"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Man City wint bij Newcastle en nadert Arsenal tot drie punten",
+      "en": "Man City win at Newcastle to close within three points of Arsenal"
+     },
+     "s": {
+      "nl": "Haaland en Doku scoorden bij de 1-2. City is al zeven duels ongeslagen.",
+      "en": "Haaland and Doku scored in the 2-1 win. City are unbeaten in seven league games."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652"
+    },
+    {
+     "h": {
+      "nl": "Liverpool laat punten liggen bij promovendus Hull",
+      "en": "Liverpool drop points at promoted Hull"
+     },
+     "s": {
+      "nl": "Mac Allister kopte Liverpool op voorsprong, John Egan maakte na rust gelijk: 1-1.",
+      "en": "Mac Allister headed Liverpool ahead, John Egan equalised after the break: 1-1."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652"
+    },
+    {
+     "h": {
+      "nl": "Brighton wint met 4-0 bij Fulham, Sunderland stunt op Goodison",
+      "en": "Brighton win 4-0 at Fulham, Sunderland stun Everton"
+     },
+     "s": {
+      "nl": "Brighton stond even tweede. Sunderland won met 0-2 bij Everton en Spurs klopte Bournemouth met 1-0.",
+      "en": "Brighton were briefly second. Sunderland won 2-0 at Everton and Spurs beat Bournemouth 1-0."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652"
+    },
+    {
+     "h": {
+      "nl": "Koploper Arsenal vanavond op bezoek bij Crystal Palace",
+      "en": "Leaders Arsenal visit Crystal Palace tonight"
+     },
+     "s": {
+      "nl": "Arsenal kan het gat met City weer naar zes punten brengen. Eerder speelt Manchester United thuis tegen Forest.",
+      "en": "Arsenal can restore a six-point gap to City. Earlier, Manchester United host Forest."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ANI",
+     "url": "https://www.aninews.in/news/sports/football/premier-league-man-city-beat-newcastle-2-1-to-close-gap-on-arsenal-liverpool-held-by-hull20261227081347/"
+    },
+    {
+     "h": {
+      "nl": "Derde ronde WK darts begint met vijf Nederlanders",
+      "en": "Darts World Championship third round starts with five Dutch players"
+     },
+     "s": {
+      "nl": "Onder anderen Van Barneveld tegen Bunting en Van Veen tegen Gurney. Doets en Dekker treffen elkaar.",
+      "en": "Including Van Barneveld against Bunting and Van Veen against Gurney. Doets and Dekker meet each other."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/darts/news/13626874/world-darts-championship-raymond-van-barneveld-warns-he-can-still-do-damage-to-worlds-best-after-reaching-third-round"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Avengers: Doomsday pakt ook kerstweekend met 122 miljoen dollar",
+      "en": "Avengers: Doomsday takes Christmas weekend with $122 million"
+     },
+     "s": {
+      "nl": "In Noord-Amerika nadert de film 650 miljoen. Dune: Part Three zakt naar plek drie.",
+      "en": "In North America the film nears $650 million. Dune: Part Three slips to third."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-saturday-christmas-box-office/"
+    },
+    {
+     "h": {
+      "nl": "Jumanji: Open World opent met naar schatting 56 miljoen",
+      "en": "Jumanji: Open World opens to an estimated $56 million"
+     },
+     "s": {
+      "nl": "Recensenten zijn lauw, het publiek geeft een B-plus.",
+      "en": "Critics are lukewarm, audiences give it a B-plus."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-saturday-christmas-box-office/"
+    },
+    {
+     "h": {
+      "nl": "Harry Potter-serie krijgt overwegend lovende recensies",
+      "en": "Harry Potter series earns mostly glowing reviews"
+     },
+     "s": {
+      "nl": "Critici prijzen de jonge cast, sommigen vinden het traag. Vanaf 3 januari volgt elke zondag een aflevering.",
+      "en": "Critics praise the young cast, some find it slow. From January 3 a new episode follows every Sunday."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "IBTimes",
+     "url": "https://www.ibtimes.com.au/hbo-harry-potter-series-reviews-cast-pacing-1881893"
+    },
+    {
+     "h": {
+      "nl": "Fortnite verkoopt DC Titans-skins tot 7 januari",
+      "en": "Fortnite sells DC Titans skins until January 7"
+     },
+     "s": {
+      "nl": "Vijf skins vanaf 1.500 V-Bucks. De Attack on Titan-items verdwijnen al op oudjaarsdag.",
+      "en": "Five skins from 1,500 V-Bucks. The Attack on Titan items leave on New Year's Eve."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Gaming Route",
+     "url": "https://gamingroute.com/fortnite-dc-titans-skins/"
+    },
+    {
+     "h": {
+      "nl": "Minecraft start sneeuwbalevent met vier capes",
+      "en": "Minecraft kicks off snowball event with four capes"
+     },
+     "s": {
+      "nl": "Snowball Showdown loopt tot 2 januari op Bedrock.",
+      "en": "Snowball Showdown runs until January 2 on Bedrock."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Gaming Route",
+     "url": "https://gamingroute.com/minecraft-snowball-showdown/"
+    }
+   ]
+  }
+ ]
+}
