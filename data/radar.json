@@ -1,34 +1,14 @@
 {
  "dateIso": "2026-12-28",
- "updated": "07:00",
+ "updated": "16:54",
  "items": [
-  {
-   "nl": "<b>Vandaag 09:00</b> Opening Damrak na daling Aziatische chipfondsen, ASML en Besi in de schijnwerpers",
-   "en": "<b>Today 09:00</b> Amsterdam open after Asian chip stocks fall, ASML and Besi in focus"
-  },
-  {
-   "nl": "<b>Vandaag 10:35</b> Slotdag NK allround en sprint in Thialf",
-   "en": "<b>Today 10:35</b> Final day of Dutch allround and sprint championships in Thialf"
-  },
-  {
-   "nl": "<b>Di 29 dec, 21:15</b> Everton tegen Man City; WK darts gaat door",
-   "en": "<b>Tue 29 Dec, 21:15</b> Everton v Man City; darts World Championship continues"
-  },
-  {
-   "nl": "<b>Wo 30 dec</b> Notulen van de Fed en bestuursvergadering Yes Bank over SMFG",
-   "en": "<b>Wed 30 Dec</b> Fed minutes and Yes Bank board meeting on SMFG"
-  },
-  {
-   "nl": "<b>Wo 30 dec</b> Fulham tegen Arsenal, Villa tegen Liverpool, United tegen Sunderland",
-   "en": "<b>Wed 30 Dec</b> Fulham v Arsenal, Villa v Liverpool, United v Sunderland"
-  },
-  {
-   "nl": "<b>Do 31 dec</b> Laatste dag overstappen zorgverzekering",
-   "en": "<b>Thu 31 Dec</b> Last day to switch health insurer"
-  },
-  {
-   "nl": "<b>Vr 1 jan</b> Amerikaanse chipwet van kracht; nieuwe fiscale regels voor ondernemers en einde saldering",
-   "en": "<b>Fri 1 Jan</b> US chip law takes effect; new tax rules for businesses and end of net metering"
-  }
+  {"nl": "<b>Net binnen</b> Bosker pakt vierde NK allroundtitel, Huizinga wint de 10 km", "en": "<b>Just in</b> Bosker takes fourth Dutch allround title, Huizinga wins the 10 km"},
+  {"nl": "<b>Net binnen</b> Iran wil pas met VS praten als sancties en blokkade verdwijnen", "en": "<b>Just in</b> Iran rules out US talks until sanctions and blockade end"},
+  {"nl": "<b>Net binnen</b> ASML ruim 1 procent lager door chipwet, Europese beurzen licht hoger", "en": "<b>Just in</b> ASML down over 1% on chip law, European stocks edge higher"},
+  {"nl": "<b>Vanavond 20:00</b> WK darts: Zonneveld tegen Ross Smith, Van Veen tegen Gurney, Humphries tegen Edhouse", "en": "<b>Tonight 20:00</b> Darts World Championship: Zonneveld v Ross Smith, Van Veen v Gurney, Humphries v Edhouse"},
+  {"nl": "<b>Di 29 dec</b> 20:30 Spurs tegen Brighton en Hull tegen Leeds, 21:15 Everton tegen Man City", "en": "<b>Tue 29 Dec</b> 20:30 Spurs v Brighton and Hull v Leeds, 21:15 Everton v Man City"},
+  {"nl": "<b>Wo 30 dec</b> Notulen Fed; Fulham tegen Arsenal, Villa tegen Liverpool, United tegen Sunderland", "en": "<b>Wed 30 Dec</b> Fed minutes; Fulham v Arsenal, Villa v Liverpool, United v Sunderland"},
+  {"nl": "<b>Do 31 dec</b> Laatste dag overstappen zorgverzekering", "en": "<b>Thu 31 Dec</b> Last day to switch health insurer"},
+  {"nl": "<b>Vr 1 jan</b> Amerikaanse chipwet van kracht; nieuwe fiscale regels voor ondernemers en einde saldering", "en": "<b>Fri 1 Jan</b> US chip law takes effect; new tax rules for businesses and end of net metering"}
  ]
 }
