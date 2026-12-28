@@ -1,14 +1,34 @@
 {
- "dateIso": "2026-12-27",
- "updated": "16:54",
+ "dateIso": "2026-12-28",
+ "updated": "07:00",
  "items": [
-  {"nl": "<b>Net binnen</b> Hattrick João Pedro voor Chelsea bij Coventry", "en": "<b>Just in</b> João Pedro hat trick for Chelsea at Coventry"},
-  {"nl": "<b>Net binnen</b> Rusland bestookt Kyiv na kerstbestand, elf gewonden, water uitgevallen", "en": "<b>Just in</b> Russia strikes Kyiv after truce, 11 hurt, water cut"},
-  {"nl": "<b>Net binnen</b> SK Hynix start eerder dan gepland massaproductie HBM4E-geheugen", "en": "<b>Just in</b> SK Hynix starts HBM4E mass production ahead of schedule"},
-  {"nl": "<b>Vandaag 17:30</b> Manchester United tegen Nottingham Forest", "en": "<b>Today 17:30</b> Manchester United v Nottingham Forest"},
-  {"nl": "<b>Vandaag 20:00</b> Crystal Palace tegen koploper Arsenal; WK darts derde ronde", "en": "<b>Today 20:00</b> Crystal Palace v leaders Arsenal; darts World Championship third round"},
-  {"nl": "<b>Di 29 dec, 21:15</b> Everton tegen Man City; PaperCut brengt noodpatches uit", "en": "<b>Tue 29 Dec, 21:15</b> Everton v Man City; PaperCut releases emergency patches"},
-  {"nl": "<b>Wo 30 dec</b> Fulham tegen Arsenal (20:30) en Aston Villa tegen Liverpool (21:15)", "en": "<b>Wed 30 Dec</b> Fulham v Arsenal (20:30) and Aston Villa v Liverpool (21:15)"},
-  {"nl": "<b>31 dec en 1 jan</b> Laatste dag zorgverzekeraar wisselen, daarna stopt de salderingsregeling", "en": "<b>31 Dec and 1 Jan</b> Last day to switch health insurer, then net metering ends"}
+  {
+   "nl": "<b>Vandaag 09:00</b> Opening Damrak na daling Aziatische chipfondsen, ASML en Besi in de schijnwerpers",
+   "en": "<b>Today 09:00</b> Amsterdam open after Asian chip stocks fall, ASML and Besi in focus"
+  },
+  {
+   "nl": "<b>Vandaag 10:35</b> Slotdag NK allround en sprint in Thialf",
+   "en": "<b>Today 10:35</b> Final day of Dutch allround and sprint championships in Thialf"
+  },
+  {
+   "nl": "<b>Di 29 dec, 21:15</b> Everton tegen Man City; WK darts gaat door",
+   "en": "<b>Tue 29 Dec, 21:15</b> Everton v Man City; darts World Championship continues"
+  },
+  {
+   "nl": "<b>Wo 30 dec</b> Notulen van de Fed en bestuursvergadering Yes Bank over SMFG",
+   "en": "<b>Wed 30 Dec</b> Fed minutes and Yes Bank board meeting on SMFG"
+  },
+  {
+   "nl": "<b>Wo 30 dec</b> Fulham tegen Arsenal, Villa tegen Liverpool, United tegen Sunderland",
+   "en": "<b>Wed 30 Dec</b> Fulham v Arsenal, Villa v Liverpool, United v Sunderland"
+  },
+  {
+   "nl": "<b>Do 31 dec</b> Laatste dag overstappen zorgverzekering",
+   "en": "<b>Thu 31 Dec</b> Last day to switch health insurer"
+  },
+  {
+   "nl": "<b>Vr 1 jan</b> Amerikaanse chipwet van kracht; nieuwe fiscale regels voor ondernemers en einde saldering",
+   "en": "<b>Fri 1 Jan</b> US chip law takes effect; new tax rules for businesses and end of net metering"
+  }
  ]
 }

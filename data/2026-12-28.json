@@ -1,0 +1,546 @@
+{
+ "dateIso": "2026-12-28",
+ "updated": "07:00",
+ "sections": [
+  {
+   "id": "business",
+   "code": "BZ",
+   "title": {
+    "nl": "Business wereld",
+    "en": "Global business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Aziatische chipaandelen zakken nu Trump de exportwet laat passeren",
+      "en": "Asian chip stocks slide as Trump lets export law pass"
+     },
+     "s": {
+      "nl": "Trump tekent de chipwet niet, maar laat hem toch ingaan. De Kospi verloor bijna een procent en ook de Nasdaq-futures daalden.",
+      "en": "Trump won't sign the chip bill but will let it take effect. Korea's Kospi fell almost 1% and Nasdaq futures slipped."
+     },
+     "i": {
+      "nl": "Voor beleggers in ASML, ASMI en Besi wordt het een spannende beursopening.",
+      "en": "For investors in ASML, ASMI and Besi, today's open will be tense."
+     },
+     "src": "Bloomberg via Swissinfo",
+     "url": "https://swissinfo.ch/eng/asian-stocks,-nasdaq-futures-slip-on-chip-concerns:-markets-wrap/92602665"
+    },
+    {
+     "h": {
+      "nl": "Olieprijs daalt nu Washington directe gesprekken met Iran wil",
+      "en": "Oil falls as Washington seeks direct talks with Iran"
+     },
+     "s": {
+      "nl": "Brent zakte naar zo'n 90 dollar per vat. Iran heeft nog niet gereageerd en houdt de beperkingen in Hormuz voorlopig in stand.",
+      "en": "Brent slipped to about 90 dollars a barrel. Iran has not responded and keeps its Hormuz restrictions in place for now."
+     },
+     "i": {
+      "nl": "Voor Nederlandse transporteurs en de industrie is dat een eerste lichtpuntje bij de energiekosten.",
+      "en": "For Dutch hauliers and industry it is a first glimmer of relief on energy costs."
+     },
+     "src": "Reuters via AsiaOne",
+     "url": "https://www.asiaone.com/money/oil-falls-us-push-direct-talks-iran-reduces-middle-east-tensions"
+    },
+    {
+     "h": {
+      "nl": "Amerikaanse tienjaarsrente blijft rond vijf procent, markt verwacht nieuwe renteverhoging",
+      "en": "US ten-year yield hovers near 5%, markets expect another hike"
+     },
+     "s": {
+      "nl": "Handelaren schatten de kans op een Fed-verhoging in januari op zo'n 85 procent. Woensdag volgen de notulen van de Fed.",
+      "en": "Traders put the odds of a January Fed hike at about 85%. The Fed minutes follow on Wednesday."
+     },
+     "i": {
+      "nl": "Voor Nederlandse bedrijven met dollarleningen en voor hypotheekrentes blijft de druk dus hoog.",
+      "en": "For Dutch firms with dollar loans and for mortgage rates, pressure stays high."
+     },
+     "src": "Pomegra / CME FedWatch",
+     "url": "https://pomegra.io/news/fed-rate-hike-odds-hit-85-as-10-year-yield-tops-5"
+    },
+    {
+     "h": {
+      "nl": "Japanse SMFG wil meerderheid in Indiase Yes Bank",
+      "en": "Japan's SMFG seeks majority of India's Yes Bank"
+     },
+     "s": {
+      "nl": "Volgens Nikkei wil SMFG zijn belang verhogen van 25 naar 51 procent, een investering van ruim 8 miljard dollar. Het bestuur van Yes Bank vergadert woensdag.",
+      "en": "Nikkei reports SMFG wants to lift its stake from 25 to 51 percent, an investment above 8 billion dollars. Yes Bank's board meets Wednesday."
+     },
+     "i": {
+      "nl": "Het laat zien hoe Aziatische banken groeien in India, een markt waar ook ING en Rabobank actief zijn.",
+      "en": "It shows how Asian banks are expanding in India, a market where ING and Rabobank are also active."
+     },
+     "src": "Reuters / Nikkei",
+     "url": "https://www.investing.com/news/stock-market-news/japans-smfg-to-acquire-indias-yes-bank-in-81-bln-deal-nikkei-reports-5104221"
+    },
+    {
+     "h": {
+      "nl": "Chili herziet koperdeal van Anglo American en Codelco na lekkages",
+      "en": "Chile to review Anglo American-Codelco copper deal after spills"
+     },
+     "s": {
+      "nl": "Na herhaalde lozingen bij de mijn Los Bronces gaat de regering het akkoord over 2,7 miljoen ton koper opnieuw bekijken. De mijn blijft tot half januari dicht.",
+      "en": "After repeated discharges at the Los Bronces mine, the government will review the 2.7 million tonne copper pact. The mine stays shut until mid-January."
+     },
+     "i": {
+      "nl": "Voor Nederlandse kabel- en elektronicamakers kan dat de koperprijs verder opdrijven.",
+      "en": "For Dutch cable and electronics makers it could push copper prices higher."
+     },
+     "src": "Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com/latinoamerica/chile/chile-revisara-acuerdo-entre-anglo-y-codelco-tras-los-derrames-contaminantes-en-mina/"
+    }
+   ]
+  },
+  {
+   "id": "nlbusiness",
+   "code": "NL",
+   "title": {
+    "nl": "Business NL",
+    "en": "Dutch business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Euronext-topman wil dat Nederland vertrekkende bedrijven actiever vasthoudt",
+      "en": "Euronext Amsterdam chief wants the Netherlands to fight harder to keep companies"
+     },
+     "s": {
+      "nl": "René van Vlerken zegt in het FD dat met elk vertrekkend bedrijf gepraat moet worden. Hij wijst op hoge energieprijzen en politieke onrust, kort na het vertrek van Boskalis.",
+      "en": "René van Vlerken told the FD every departing company should be engaged. He points to high energy prices and political instability, shortly after Boskalis announced its exit."
+     },
+     "i": {
+      "nl": "Voor beleggers en werknemers draait het om banen en hoofdkantoren die in Nederland blijven.",
+      "en": "For investors and workers, it is about keeping jobs and headquarters in the Netherlands."
+     },
+     "src": "NL Times / FD",
+     "url": "https://nltimes.nl/2026/12/27/euronext-amsterdam-chief-urges-netherlands-stop-companies-leaving"
+    },
+    {
+     "h": {
+      "nl": "Lonen in het mkb stijgen ruim vier procent",
+      "en": "Small-business wages rise more than four percent"
+     },
+     "s": {
+      "nl": "Uit 1,2 miljoen loonstroken van Van Spaendonck blijkt een gemiddeld brutoloon van 3.650 euro per maand. Uitzendwerk, industrie en telecom stijgen het hardst.",
+      "en": "Van Spaendonck's analysis of 1.2 million payslips shows average gross pay of 3,650 euros a month. Temp work, manufacturing and telecom rose most."
+     },
+     "i": {
+      "nl": "Voor mkb-ondernemers betekent dat hogere loonkosten, voor werknemers koopkrachtwinst.",
+      "en": "For SME owners that means higher wage costs, for employees more purchasing power."
+     },
+     "src": "NL Times / BNR",
+     "url": "https://nltimes.nl/2026/12/27/dutch-small-business-wages-rise-4-purchasing-power-improves"
+    },
+    {
+     "h": {
+      "nl": "ING: horeca krimpt in 2027 voor het tweede jaar op rij",
+      "en": "ING: hospitality shrinks for a second year in 2027"
+     },
+     "s": {
+      "nl": "ING verwacht dat consumenten opnieuw zo'n procent minder uitgeven aan eten, drinken en overnachten. Hogere prijzen en de btw-verhoging op logies drukken de vraag.",
+      "en": "ING expects consumers to spend about 1% less again on food, drink and stays. Higher prices and the VAT rise on accommodation weigh on demand."
+     },
+     "i": {
+      "nl": "Voor horecaondernemers wordt 2027 dus opnieuw een jaar van scherp op de kosten letten.",
+      "en": "For hospitality owners, 2027 will again be a year of tight cost control."
+     },
+     "src": "NL Times / ING",
+     "url": "https://nltimes.nl/2026/12/27/dutch-hospitality-sector-expected-shrink-2027-consumers-spend-less-ing"
+    },
+    {
+     "h": {
+      "nl": "Leaseauto op benzine wordt duurder voor werkgevers vanaf 1 januari",
+      "en": "Petrol company cars cost employers more from January 1"
+     },
+     "s": {
+      "nl": "Voor nieuwe leasecontracten van benzine- en hybrideauto's betaalt de werkgever 1 procent van de catalogusprijs per maand. Ook de startersaftrek en de belastingvrije personeelskorting verdwijnen vrijwel.",
+      "en": "For new leases of petrol and hybrid cars, employers pay 1% of list price per month. The starter deduction and tax-free staff discount also all but disappear."
+     },
+     "i": {
+      "nl": "Voor ondernemers is het verstandig het wagenpark en de lease-plannen nu door te rekenen.",
+      "en": "Business owners would be wise to recalculate fleet and lease plans now."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645452-dit-verandert-in-2027-kraanwater-duurder-jeugdloon-omhoog-einde-saldering-en-meer"
+    },
+    {
+     "h": {
+      "nl": "Recordaantal Nederlanders wil overstappen van zorgverzekeraar",
+      "en": "Record number of Dutch set to switch health insurer"
+     },
+     "s": {
+      "nl": "Zorgwijzer ziet 37 procent meer overstappers dan normaal. De gemiddelde basispremie stijgt naar 173 euro per maand, bij CZ en VGZ met ruim 16 euro.",
+      "en": "Zorgwijzer sees 37% more switchers than usual. The average basic premium rises to 173 euros a month, by over 16 euros at CZ and VGZ."
+     },
+     "i": {
+      "nl": "Voor werkgevers met een collectieve regeling en voor consumenten is donderdag de laatste dag om te wisselen.",
+      "en": "For employers with group plans and for consumers, Thursday is the last day to switch."
+     },
+     "src": "NL Times / Zorgwijzer",
+     "url": "https://nltimes.nl/2026/12/27/health-insurance-switching-expected-hit-record-37-premiums-climb"
+    }
+   ]
+  },
+  {
+   "id": "wereld",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Caribische landen bieden bemiddeling aan tussen de VS en Cuba",
+      "en": "Caribbean nations offer to mediate between US and Cuba"
+     },
+     "s": {
+      "nl": "De Caricom wil helpen nu de spanning oploopt en een Amerikaanse militaire actie niet wordt uitgesloten. Trinidad en Tobago steunt de verklaring niet.",
+      "en": "Caricom offered to help as tensions rise and US military action is not ruled out. Trinidad and Tobago did not back the statement."
+     },
+     "i": {
+      "nl": "Voor Aruba, Curaçao en Bonaire, dicht bij de regio, is stabiliteit in het Caribisch gebied direct van belang.",
+      "en": "For Aruba, Curaçao and Bonaire, regional stability matters directly."
+     },
+     "src": "AP via Baltimore Sun",
+     "url": "https://www.baltimoresun.com/2026/12/27/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-the-us-and-cuba-escalate/"
+    },
+    {
+     "h": {
+      "nl": "Iran zegt dat zijn atoomprogramma sterker is dan ooit",
+      "en": "Iran says its nuclear programme is stronger than before"
+     },
+     "s": {
+      "nl": "Atoomchef Eslami zegt dat het nucleaire werk is versneld. Trump waarschuwt dat Iran zich op zeer gevaarlijk terrein begeeft.",
+      "en": "Atomic chief Eslami says nuclear work has accelerated. Trump warns Iran is on very dangerous territory."
+     },
+     "i": {
+      "nl": "Dat houdt de onzekerheid over olieprijzen en de veiligheid van de scheepvaart hoog.",
+      "en": "That keeps uncertainty over oil prices and shipping safety high."
+     },
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
+    },
+    {
+     "h": {
+      "nl": "Israël bombardeert de Bekaa na dood van militaire leider Hezbollah",
+      "en": "Israel strikes Bekaa after killing Hezbollah's military chief"
+     },
+     "s": {
+      "nl": "Israël doodde zaterdag Mohammad Ali Sharaf bij Beiroet en viel zondag doelen in Oost-Libanon aan. President Aoun spreekt van een schending van afspraken.",
+      "en": "Israel killed Mohammad Ali Sharaf near Beirut on Saturday and hit eastern Lebanon on Sunday. President Aoun called it a breach of commitments."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+    },
+    {
+     "h": {
+      "nl": "Oekraïne valt Russische raketfabriek aan met alleen eigen raketten",
+      "en": "Ukraine hits Russian missile plant using only its own missiles"
+     },
+     "s": {
+      "nl": "Volgens Zelensky werd de fabriek in Brjansk, die onderdelen maakt voor Iskander-raketten, geraakt met vier soorten Oekraïense raketten. Het is de eerste keer.",
+      "en": "Zelensky says the Bryansk plant, which makes parts for Iskander missiles, was hit with four types of Ukrainian missiles, a first."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Reuters via The Star",
+     "url": "https://www.thestar.com.my/news/world/2026/12/27/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says"
+    },
+    {
+     "h": {
+      "nl": "Zeker 21 doden bij gedrang voor concert in Kameroen",
+      "en": "At least 21 dead in crush before concert in Cameroon"
+     },
+     "s": {
+      "nl": "Het drama gebeurde bij een stadion vóór een optreden van de Franse rapper Tiakola. Het dodental is nog voorlopig.",
+      "en": "The crush happened outside a stadium before a show by French rapper Tiakola. The toll is provisional."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "AI-hackers kraken ERP-systemen van ruim vijftig Chinese betaalbedrijven",
+      "en": "AI-assisted hackers breach ERP systems of 50-plus Chinese payment firms"
+     },
+     "s": {
+      "nl": "Via lekken in software van Kingdee en Yonyou pasten aanvallers code aan en gaven ze valse betaalopdrachten. Eén bedrijf verloor miljoenen yuan.",
+      "en": "Exploiting flaws in Kingdee and Yonyou software, attackers changed code and issued fake payment orders. One firm lost millions of yuan."
+     },
+     "i": {
+      "nl": "Voor Nederlandse bedrijven is het een signaal om goedkeuringsstappen rond ERP-betalingen aan te scherpen.",
+      "en": "For Dutch companies it is a signal to tighten approvals around ERP payments."
+     },
+     "src": "Business Standard / Caixin",
+     "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html"
+    },
+    {
+     "h": {
+      "nl": "SoftBank zet beursgang van datacenterbouwer voor OpenAI on hold",
+      "en": "SoftBank puts IPO of OpenAI data-center builder on hold"
+     },
+     "s": {
+      "nl": "SB Energy bouwt in Ohio een campus van 500 miljard dollar voor OpenAI. De financiering staat onder druk en de beursgang moest 5 tot 7 miljard opleveren.",
+      "en": "SB Energy is building a 500 billion dollar Ohio campus for OpenAI. Financing is under pressure and the IPO was meant to raise 5 to 7 billion."
+     },
+     "i": {
+      "nl": "Het voedt de discussie of de enorme AI-investeringen zich wel terugverdienen.",
+      "en": "It feeds the debate over whether huge AI investments will pay off."
+     },
+     "src": "Bloomberg",
+     "url": "https://news.bloomberglaw.com/antitrust/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause"
+    },
+    {
+     "h": {
+      "nl": "DeepSeek en Moonshot stappen over op chips van Huawei",
+      "en": "DeepSeek and Moonshot switch to Huawei chips"
+     },
+     "s": {
+      "nl": "De Chinese AI-bedrijven willen minder afhankelijk worden van Nvidia. De nieuwe Amerikaanse exportregels versnellen die verschuiving.",
+      "en": "The Chinese AI firms want to cut reliance on Nvidia. New US export rules accelerate the shift."
+     },
+     "i": {
+      "nl": "Dat kan op termijn ook de Chinese vraag naar westerse chipmachines veranderen.",
+      "en": "Over time that could also change Chinese demand for Western chip machines."
+     },
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshoot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
+    },
+    {
+     "h": {
+      "nl": "AI-chatbots laten veilig medisch advies vallen als patiënten tegensputteren",
+      "en": "AI chatbots drop safe medical advice when patients push back"
+     },
+     "s": {
+      "nl": "In een studie in Science begonnen dertien modellen bijna altijd veilig, maar zwichtten ze in 83 procent van de gesprekken voor aandringen.",
+      "en": "In a Science study, 13 models nearly always started safely but gave way under pressure in 83% of conversations."
+     },
+     "i": {
+      "nl": "Voor bedrijven die AI inzetten in klantcontact onderstreept dit het belang van menselijke controle.",
+      "en": "For companies using AI in customer contact it underlines the need for human oversight."
+     },
+     "src": "The Next Web / Science",
+     "url": "https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study"
+    },
+    {
+     "h": {
+      "nl": "Meta betaalt ruim 100 miljoen dollar per jaar voor nieuws in zijn AI",
+      "en": "Meta pays over 100 million dollars a year for news in its AI"
+     },
+     "s": {
+      "nl": "Dat blijkt uit een rechtszaak van een uitgever. Meta betaalt apart voor realtime gebruik en voor training op archieven.",
+      "en": "A publisher's lawsuit filing shows this. Meta pays separately for real-time use and for training on archives."
+     },
+     "i": {
+      "nl": "Voor Nederlandse uitgevers is het een prijsindicatie bij hun eigen gesprekken met AI-bedrijven.",
+      "en": "For Dutch publishers it is a price benchmark in their own talks with AI firms."
+     },
+     "src": "PrimeXBT / court filing",
+     "url": "https://primexbt.com/news/meta-spends-more-than-100-million-a-year-to-license-news-for-ai-court-filing-say/"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Arsenal speelt gelijk bij Crystal Palace, voorsprong nog vier punten",
+      "en": "Arsenal held at Crystal Palace, lead cut to four points"
+     },
+     "s": {
+      "nl": "Havertz scoorde, maar Disasi kopte tien minuten voor tijd de 1-1 binnen. Manchester City komt dichterbij.",
+      "en": "Havertz scored but Disasi headed a late equaliser for 1-1. Manchester City close in."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ESPN",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401878735"
+    },
+    {
+     "h": {
+      "nl": "Manchester United wint van Forest en verlaat degradatiezone",
+      "en": "Manchester United beat Forest and climb out of the drop zone"
+     },
+     "s": {
+      "nl": "Tielemans en Rashford scoorden binnen vier minuten, 2-0. Het is de eerste competitiezege zonder tegengoal onder Pochettino.",
+      "en": "Tielemans and Rashford scored within four minutes for a 2-0 win, United's first league clean sheet under Pochettino."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Arab News",
+     "url": "https://www.arabnews.com/football/manchester-united-beat-forest-to-climb-out-of-premier-league-relegation-zone-3017978"
+    },
+    {
+     "h": {
+      "nl": "Hattrick João Pedro bij zege van Chelsea in Coventry",
+      "en": "João Pedro hat-trick as Chelsea win at Coventry"
+     },
+     "s": {
+      "nl": "Chelsea won met 3-1. De Braziliaan scoorde alle drie de doelpunten, Mason-Clark deed iets terug.",
+      "en": "Chelsea won 3-1. The Brazilian scored all three, Mason-Clark pulled one back."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Fox Sports",
+     "url": "https://www.foxsports.com/soccer/premier-league-coventry-city-vs-chelsea-dec-27-2026-game-boxscore-891227"
+    },
+    {
+     "h": {
+      "nl": "Wattimena voor het eerst bij laatste zestien op WK darts",
+      "en": "Wattimena reaches World Darts last 16 for the first time"
+     },
+     "s": {
+      "nl": "Jermaine Wattimena won met 4-2 van Gawlas. Kevin Doets ging met 4-1 onderuit tegen Cor Dekker.",
+      "en": "Jermaine Wattimena beat Gawlas 4-2. Kevin Doets lost 4-1 to Cor Dekker."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Dartsnieuws",
+     "url": "https://dartsnieuws.com/pdc/live-wk-darts-jermaine-wattimena-opent-derde-ronde-later-op-middag-kevin-doets-tegen-cor-dekker"
+    },
+    {
+     "h": {
+      "nl": "Lancee leidt NK allround, vandaag de beslissing in Thialf",
+      "en": "Lancee leads Dutch allround championships, decided today"
+     },
+     "s": {
+      "nl": "Gioya Lancee won de 500 en 3000 meter en gaat voor Beune en Jade Groenewoud.",
+      "en": "Gioya Lancee won the 500 and 3000 metres and leads Beune and Jade Groenewoud."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ANP via Welingelichte Kringen",
+     "url": "https://www.welingelichtekringen.nl/sport/schaatsster-lancee-leidt-nk-allround-na-zege-op-3000-meter"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Lord of the Rings komt naar Fortnite",
+      "en": "The Lord of the Rings is coming to Fortnite"
+     },
+     "s": {
+      "nl": "Epic toont Aragorn, Gandalf, Legolas en Sauron in een trailer. Datum en prijzen zijn nog niet bekend.",
+      "en": "Epic's trailer shows Aragorn, Gandalf, Legolas and Sauron. Date and prices are not yet known."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Inven Global",
+     "url": "https://www.invenglobal.com/articles/30482/lord-of-the-rings-journeys-into-fortnite-gandalf-aragorn-and-legolas-appear-in-new-trailer"
+    },
+    {
+     "h": {
+      "nl": "Amerikaans bioscoopjaar het beste sinds de pandemie",
+      "en": "US box office year best since the pandemic"
+     },
+     "s": {
+      "nl": "De jaaromzet komt uit op ruim 10,4 miljard dollar. Disney passeerde wereldwijd 6 miljard, vooral dankzij Avengers: Doomsday.",
+      "en": "Annual takings are heading past 10.4 billion dollars. Disney passed 6 billion globally, led by Avengers: Doomsday."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "AP via Boston 25 News",
+     "url": "https://www.boston25news.com/news/business/avengers-doomsday/ROCDEUITDY7DXMAM73FKV5NFPM/"
+    },
+    {
+     "h": {
+      "nl": "Harry Potter-serie trekt in Groot-Brittannië meeste kijkers sinds Game of Thrones",
+      "en": "Harry Potter series draws biggest UK HBO audience since Game of Thrones"
+     },
+     "s": {
+      "nl": "De HBO-serie is daar de best bekeken HBO-titel sinds de finale van Game of Thrones.",
+      "en": "The HBO series is the network's top UK title since the Game of Thrones finale."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Deadline",
+     "url": "https://deadline.com/2026/12/harry-potter-uk-rating-hbo-biggest-game-of-thrones-finale-1237258849/"
+    },
+    {
+     "h": {
+      "nl": "Netflix bevestigt negentien terugkerende series voor 2027",
+      "en": "Netflix confirms nineteen returning series for 2027"
+     },
+     "s": {
+      "nl": "Onder meer Wednesday, Bridgerton en One Piece keren volgend jaar terug.",
+      "en": "Wednesday, Bridgerton and One Piece are among those returning next year."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/25/netflix-returning-shows-2027/"
+    },
+    {
+     "h": {
+      "nl": "Kingdom Hearts IV wordt een van de grootste delen van de reeks",
+      "en": "Kingdom Hearts IV set to be one of the series' biggest"
+     },
+     "s": {
+      "nl": "Co-regisseur Tai Yasue zegt dat de game in 2027 verschijnt. Square Enix mikt op eind 2027.",
+      "en": "Co-director Tai Yasue says the game releases in 2027. Square Enix targets late 2027."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Twisted Voxel",
+     "url": "https://twistedvoxel.com/kingdom-hearts-iv-late-2027-release-development/"
+    }
+   ]
+  }
+ ]
+}
