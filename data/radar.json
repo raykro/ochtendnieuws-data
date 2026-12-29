@@ -1,14 +1,30 @@
 {
- "dateIso": "2026-12-28",
- "updated": "16:54",
+ "dateIso": "2026-12-29",
+ "updated": "07:00",
  "items": [
-  {"nl": "<b>Net binnen</b> Bosker pakt vierde NK allroundtitel, Huizinga wint de 10 km", "en": "<b>Just in</b> Bosker takes fourth Dutch allround title, Huizinga wins the 10 km"},
-  {"nl": "<b>Net binnen</b> Iran wil pas met VS praten als sancties en blokkade verdwijnen", "en": "<b>Just in</b> Iran rules out US talks until sanctions and blockade end"},
-  {"nl": "<b>Net binnen</b> ASML ruim 1 procent lager door chipwet, Europese beurzen licht hoger", "en": "<b>Just in</b> ASML down over 1% on chip law, European stocks edge higher"},
-  {"nl": "<b>Vanavond 20:00</b> WK darts: Zonneveld tegen Ross Smith, Van Veen tegen Gurney, Humphries tegen Edhouse", "en": "<b>Tonight 20:00</b> Darts World Championship: Zonneveld v Ross Smith, Van Veen v Gurney, Humphries v Edhouse"},
-  {"nl": "<b>Di 29 dec</b> 20:30 Spurs tegen Brighton en Hull tegen Leeds, 21:15 Everton tegen Man City", "en": "<b>Tue 29 Dec</b> 20:30 Spurs v Brighton and Hull v Leeds, 21:15 Everton v Man City"},
-  {"nl": "<b>Wo 30 dec</b> Notulen Fed; Fulham tegen Arsenal, Villa tegen Liverpool, United tegen Sunderland", "en": "<b>Wed 30 Dec</b> Fed minutes; Fulham v Arsenal, Villa v Liverpool, United v Sunderland"},
-  {"nl": "<b>Do 31 dec</b> Laatste dag overstappen zorgverzekering", "en": "<b>Thu 31 Dec</b> Last day to switch health insurer"},
-  {"nl": "<b>Vr 1 jan</b> Amerikaanse chipwet van kracht; nieuwe fiscale regels voor ondernemers en einde saldering", "en": "<b>Fri 1 Jan</b> US chip law takes effect; new tax rules for businesses and end of net metering"}
+  {
+   "nl": "<b>Vandaag</b> WK darts gaat door met de laatste zestien in Londen",
+   "en": "<b>Today</b> Darts World Championship continues with the last 16 in London"
+  },
+  {
+   "nl": "<b>Vanavond 20:30</b> Spurs tegen Brighton en Hull tegen Leeds, 21:15 Everton tegen Man City",
+   "en": "<b>Tonight 20:30</b> Spurs v Brighton and Hull v Leeds, 21:15 Everton v Man City"
+  },
+  {
+   "nl": "<b>Wo 30 dec</b> Notulen van de Fed; Fulham tegen Arsenal, Villa tegen Liverpool, United tegen Sunderland",
+   "en": "<b>Wed 30 Dec</b> Fed minutes; Fulham v Arsenal, Villa v Liverpool, United v Sunderland"
+  },
+  {
+   "nl": "<b>Do 31 dec</b> Laatste handelsdag van het jaar op de beurs; laatste dag overstappen zorgverzekering; Sauron-event in Fortnite",
+   "en": "<b>Thu 31 Dec</b> Last trading day of the year; last day to switch health insurer; Sauron event in Fortnite"
+  },
+  {
+   "nl": "<b>Vr 1 jan</b> Amerikaanse chipwet van kracht; hogere waterbelasting voor bedrijven en einde saldering; beurzen dicht",
+   "en": "<b>Fri 1 Jan</b> US chip law takes effect; higher water tax for businesses and end of net metering; markets closed"
+  },
+  {
+   "nl": "<b>Zo 3 jan</b> Nieuw Amerikaans Congres met Democratische meerderheid treedt aan",
+   "en": "<b>Sun 3 Jan</b> New US Congress with Democratic majority sworn in"
+  }
  ]
 }

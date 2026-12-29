@@ -1,0 +1,546 @@
+{
+ "dateIso": "2026-12-29",
+ "updated": "07:00",
+ "sections": [
+  {
+   "id": "business",
+   "code": "BZ",
+   "title": {
+    "nl": "Business wereld",
+    "en": "Global business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Wall Street sluit lager na Amerikaanse aanval op Cuba en nieuwe chipwet",
+      "en": "Wall Street closes lower after US strike on Cuba and new chip law"
+     },
+     "s": {
+      "nl": "De S&P 500 verloor 0,2 procent en de Nasdaq 0,4 procent. Chipfondsen en cruisebedrijven daalden, defensiebedrijven stegen.",
+      "en": "The S&P 500 fell 0.2% and the Nasdaq 0.4%. Chip and cruise stocks fell, defence stocks rose."
+     },
+     "i": {
+      "nl": "Voor Nederlandse beleggers blijft de chipwet het belangrijkste risico, met ASML als grootste blootstelling.",
+      "en": "For Dutch investors the chip law remains the key risk, with ASML most exposed."
+     },
+     "src": "AP via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+    },
+    {
+     "h": {
+      "nl": "Yen zakt richting 163 per dollar, ingrijpen door Tokio dreigt",
+      "en": "Yen slides toward 163 per dollar, Tokyo intervention looms"
+     },
+     "s": {
+      "nl": "De dollar steeg als veilige haven na de aanval op Cuba. De yen staat op het zwakste punt sinds juli, vlak bij het niveau waarop Japan eerder ingreep.",
+      "en": "The dollar rose as a safe haven after the Cuba strike. The yen is at its weakest since July, near levels that triggered earlier intervention."
+     },
+     "i": {
+      "nl": "Een sterke dollar en zwakke euro maken Amerikaanse inkoop duurder voor Nederlandse importeurs.",
+      "en": "A strong dollar and weak euro make US purchases pricier for Dutch importers."
+     },
+     "src": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/29/markets/yen-weakest-since-july/"
+    },
+    {
+     "h": {
+      "nl": "Amerikaans handelstekort op recordhoogte door import voor AI",
+      "en": "US goods trade deficit hits record on AI-driven imports"
+     },
+     "s": {
+      "nl": "Het tekort op goederen liep in november op tot 162,7 miljard dollar. De invoer van kapitaalgoederen zoals servers en chips steeg sterk, de export daalde 3 procent.",
+      "en": "The goods deficit rose to $162.7 billion in November. Capital goods imports such as servers and chips surged, exports fell 3%."
+     },
+     "i": {
+      "nl": "Dat vergroot de kans op nieuwe Amerikaanse handelsmaatregelen, ook richting Europa.",
+      "en": "That raises the odds of new US trade measures, including toward Europe."
+     },
+     "src": "Reuters via BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/28/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge/?taid=6b3287aa0d96180001029b58"
+    },
+    {
+     "h": {
+      "nl": "Olieprijs licht hoger door nieuwe aanvallen op tankers bij Hormuz",
+      "en": "Oil edges higher as tanker attacks near Hormuz continue"
+     },
+     "s": {
+      "nl": "Brent noteert rond de 90 dollar per vat. De aanval op Cuba had weinig effect op de aanvoer, de onrust in de Golf wel.",
+      "en": "Brent trades around $90 a barrel. The Cuba strike had little supply impact, unlike unrest in the Gulf."
+     },
+     "i": {
+      "nl": "Voor Nederlandse automobilisten en transporteurs blijft brandstof daardoor duur.",
+      "en": "That keeps fuel expensive for Dutch drivers and hauliers."
+     },
+     "src": "Reuters via Investing.com",
+     "url": "https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689"
+    },
+    {
+     "h": {
+      "nl": "Goud op weg naar slechtste jaar sinds 2013",
+      "en": "Gold heads for its worst year since 2013"
+     },
+     "s": {
+      "nl": "De goudprijs zakte maandag onder de 3.600 dollar per ons en staat dit jaar ruim 16 procent lager, gedrukt door hoge rente en een sterke dollar.",
+      "en": "Gold fell below $3,600 an ounce on Monday and is down over 16% this year, pressured by high rates and a strong dollar."
+     },
+     "i": {
+      "nl": "Wie goud als belegging heeft, ziet dit jaar flink verlies.",
+      "en": "Investors holding gold face sizeable losses this year."
+     },
+     "src": "Kalkine",
+     "url": "https://kalkine.com/news/commodities/why-is-gold-falling-about-1-toward-usd-3600-and-heading-for-its-worst-year-since-2013"
+    }
+   ]
+  },
+  {
+   "id": "nlbusiness",
+   "code": "NL",
+   "title": {
+    "nl": "Business NL",
+    "en": "Dutch business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Waterbelasting voor bedrijven omhoog, boodschappen mogelijk duurder",
+      "en": "Water tax for businesses rises, groceries may cost more"
+     },
+     "s": {
+      "nl": "Vanaf 1 januari vervalt het plafond op de belasting op leidingwater. Groente- en fruitverwerker Coroos verwacht tonnen extra kosten.",
+      "en": "From 1 January the cap on tap water tax disappears. Food processor Coroos expects hundreds of thousands in extra costs."
+     },
+     "i": {
+      "nl": "Voor consumenten kan dat hogere prijzen betekenen voor blikgroente, bonen en sap.",
+      "en": "For consumers that may mean higher prices for canned vegetables, beans and juice."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645574-boodschappen-mogelijk-duurder-door-waterbelasting-voedingsindustrie-hard-geraakt"
+    },
+    {
+     "h": {
+      "nl": "Kaasmakers vrezen nieuwe Amerikaanse wet die Gouda en Edam vrijgeeft",
+      "en": "Cheesemakers fear new US law freeing up Gouda and Edam names"
+     },
+     "s": {
+      "nl": "Een Amerikaanse landbouwwet laat boeren Europese productnamen gebruiken bij export. Gouda, Edam, Camembert en Parmaham worden genoemd.",
+      "en": "A US farm law lets producers use European product names abroad. Gouda, Edam, Camembert and Parma ham are mentioned."
+     },
+     "i": {
+      "nl": "Voor Nederlandse zuivelexporteurs dreigt goedkopere Amerikaanse concurrentie op markten buiten de EU.",
+      "en": "Dutch dairy exporters face cheaper US competition in markets outside the EU."
+     },
+     "src": "NL Times / ANP",
+     "url": "https://nltimes.nl/2026/12/29/european-food-producers-fear-us-law-undermine-gouda-camembert"
+    },
+    {
+     "h": {
+      "nl": "Pearle en GrandOptical halen Meta-brillen uit de winkels",
+      "en": "Pearle and GrandOptical pull Meta glasses from stores"
+     },
+     "s": {
+      "nl": "Na het verkoopverbod van de rechter stopt GrandVision in ruim 400 winkels met de slimme brillen. Meta gaat in beroep.",
+      "en": "After the court's sales ban, GrandVision stops selling the smart glasses in over 400 stores. Meta will appeal."
+     },
+     "i": {
+      "nl": "Voor retailers laat dit zien dat privacyregels AI-producten direct van de markt kunnen halen.",
+      "en": "For retailers it shows privacy rules can pull AI products off the market overnight."
+     },
+     "src": "NL Times / ANP",
+     "url": "https://nltimes.nl/2026/12/28/pearle-grandoptical-remove-meta-glasses-dutch-court-ban"
+    },
+    {
+     "h": {
+      "nl": "Hackers stelen paspoortgegevens van gasten Bastion Hotels",
+      "en": "Hackers steal guest passport data from Bastion Hotels"
+     },
+     "s": {
+      "nl": "De Utrechtse keten met 34 hotels werd voor de tweede keer dit jaar gehackt. Ook ID- en rijbewijsnummers zijn buitgemaakt.",
+      "en": "The Utrecht chain with 34 hotels was hacked for the second time this year. ID and licence numbers were also taken."
+     },
+     "i": {
+      "nl": "Na Ahold Delhaize en Intersolve onderstreept dit dat cyberbeveiliging voor elk bedrijf topprioriteit moet zijn.",
+      "en": "After Ahold Delhaize and Intersolve, it underlines that cybersecurity must be a top priority for every firm."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/28/guest-passport-details-stolen-cyberattack-utrecht-based-bastion-hotels-chain"
+    },
+    {
+     "h": {
+      "nl": "Brandstof dit jaar bijna 11 procent duurder",
+      "en": "Fuel almost 11 percent more expensive this year"
+     },
+     "s": {
+      "nl": "Euro95 kost nu ruim 2,35 euro per liter, diesel steeg zo'n 20 procent. In oktober lagen beide prijzen nog op recordhoogte.",
+      "en": "Euro95 now costs over €2.35 a litre, diesel rose about 20%. Both hit records in October."
+     },
+     "i": {
+      "nl": "Voor transportbedrijven en leaserijders blijven de kosten daardoor hoog.",
+      "en": "That keeps costs high for hauliers and lease drivers."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/28/dutch-fuel-prices-rose-nearly-11-percent-year-despite-recent-declines"
+    }
+   ]
+  },
+  {
+   "id": "wereld",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Verenigde Staten voeren luchtaanval uit op Cuba",
+      "en": "United States carries out air strike on Cuba"
+     },
+     "s": {
+      "nl": "F-35's bombardeerden een marinewerf in Havana, volgens Trump vanwege een drone- en raketprogramma. Cuba ontkent en Trump zegt dat Amerika misschien verder gaat.",
+      "en": "F-35s bombed a naval yard in Havana, citing a drone and missile programme. Cuba denies it and Trump says the US may go further."
+     },
+     "i": {
+      "nl": "Nederlanders op Cuba en de ABC-eilanden houden reisadviezen goed in de gaten.",
+      "en": "Dutch nationals in Cuba and on the ABC islands should monitor travel advice closely."
+     },
+     "src": "ABC News",
+     "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+    },
+    {
+     "h": {
+      "nl": "VN, EU, China en Rusland veroordelen aanval op Cuba",
+      "en": "UN, EU, China and Russia criticise Cuba strike"
+     },
+     "s": {
+      "nl": "Secretaris-generaal Guterres spreekt van schending van het internationaal recht. De EU roept op tot terughoudendheid, Argentinië en Colombia steunen Washington.",
+      "en": "Secretary-General Guterres calls it a breach of international law. The EU urges restraint, Argentina and Colombia back Washington."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+    },
+    {
+     "h": {
+      "nl": "Servië kiest door studenten gesteunde hoogleraar tot president",
+      "en": "Serbia elects student-backed professor as president"
+     },
+     "s": {
+      "nl": "Scheikundige Radomir Saicic won met bijna 85 procent. Het markeert het einde van het tijdperk Vucic.",
+      "en": "Chemist Radomir Saicic won with nearly 85%. It marks the end of the Vucic era."
+     },
+     "i": {
+      "nl": "Dat kan de stilgevallen EU-toetreding van Servië nieuw leven inblazen.",
+      "en": "That may revive Serbia's stalled EU accession."
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
+    },
+    {
+     "h": {
+      "nl": "Aanvallen op schepen in Golf passeren de 250",
+      "en": "Attacks on Gulf shipping pass 250"
+     },
+     "s": {
+      "nl": "Rond Kerst werden meerdere tankers geraakt, twee zeelieden kwamen om. Door de Straat van Hormuz varen nog maar zo'n 35 schepen per dag.",
+      "en": "Several tankers were hit around Christmas, killing two seafarers. Only about 35 ships a day transit Hormuz."
+     },
+     "i": {
+      "nl": "Voor de Rotterdamse haven en Nederlandse rederijen blijft de route onzeker en duur.",
+      "en": "For the port of Rotterdam and Dutch shippers the route stays risky and costly."
+     },
+     "src": "gCaptain",
+     "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/"
+    },
+    {
+     "h": {
+      "nl": "Gewapende mannen doden zeker 21 mensen in Nigeria",
+      "en": "Gunmen kill at least 21 in Nigeria"
+     },
+     "s": {
+      "nl": "De aanval in de deelstaat Zamfara vond plaats tijdens een naamgevingsceremonie, weken voor de verkiezingen van 16 januari.",
+      "en": "The attack in Zamfara state hit a naming ceremony, weeks before the 16 January elections."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Nvidia wil zelf frontier AI-modellen bouwen",
+      "en": "Nvidia wants to build frontier AI models itself"
+     },
+     "s": {
+      "nl": "Topman Jensen Huang zegt dat Nvidia naast chips eigen modellen ontwikkelt voor taal, robotica en zelfrijdende auto's, samen met partners als Mistral.",
+      "en": "CEO Jensen Huang says Nvidia will develop its own models for language, robotics and self-driving cars, with partners like Mistral."
+     },
+     "i": {
+      "nl": "Voor bedrijven komt er zo een extra modelleverancier naast OpenAI, Anthropic en Microsoft.",
+      "en": "For businesses that adds another model supplier alongside OpenAI, Anthropic and Microsoft."
+     },
+     "src": "Gadget Review",
+     "url": "https://www.gadgetreview.com/nvidia-wants-to-build-ai-models-not-just-the-chips-that-run-them"
+    },
+    {
+     "h": {
+      "nl": "Noord-Koreaanse hackers gebruikten Amerikaanse chatbots bij miljoenenroof",
+      "en": "North Korean hackers used US chatbots in crypto heist"
+     },
+     "s": {
+      "nl": "Volgens de Wall Street Journal zetten ze ChatGPT, Gemini, Claude en Grok in bij nepvideobellen en malware. Ze stalen ruim 400 miljoen dollar.",
+      "en": "According to the WSJ they used ChatGPT, Gemini, Claude and Grok for fake video calls and malware, stealing over $400 million."
+     },
+     "i": {
+      "nl": "Voor mkb-bedrijven is dit een waarschuwing: een videogesprek met een bekende is geen bewijs meer.",
+      "en": "For SMEs it is a warning: a video call with someone familiar is no longer proof."
+     },
+     "src": "WSJ via The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647524/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report"
+    },
+    {
+     "h": {
+      "nl": "Google bouwt rem in zodat Gemini geen versleuteling kan kraken",
+      "en": "Google adds safeguards so Gemini cannot break encryption"
+     },
+     "s": {
+      "nl": "Google DeepMind voegt speciale beveiliging toe aan zijn nieuwste modellen. Het aandeel Alphabet zakte maandag ruim 1 procent.",
+      "en": "Google DeepMind adds dedicated safeguards to its newest models. Alphabet shares fell over 1% on Monday."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/"
+    },
+    {
+     "h": {
+      "nl": "SK Hynix start massaproductie van nieuw AI-geheugen",
+      "en": "SK Hynix starts mass production of new AI memory"
+     },
+     "s": {
+      "nl": "Het Koreaanse bedrijf maakt nu HBM4E-chips voor de volgende generatie AI-versnellers, eerder dan gepland.",
+      "en": "The Korean firm is now producing HBM4E chips for next-generation AI accelerators, ahead of schedule."
+     },
+     "i": {
+      "nl": "Meer geheugencapaciteit kan de prijzen van AI-rekenkracht in de cloud op termijn drukken.",
+      "en": "More memory capacity could ease cloud AI computing prices over time."
+     },
+     "src": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e"
+    },
+    {
+     "h": {
+      "nl": "Chinees parlement buigt zich over eerste brede AI-wet",
+      "en": "China's legislature weighs first comprehensive AI law"
+     },
+     "s": {
+      "nl": "Het Permanent Comité van het Volkscongres bespreekt deze week een wetsvoorstel met regels voor veiligheid en aansprakelijkheid van AI.",
+      "en": "The NPC Standing Committee is reviewing a draft law this week with rules on AI safety and liability."
+     },
+     "i": {
+      "nl": "Naast de Europese AI-verordening ontstaat zo een tweede groot regelboek waar internationale bedrijven mee te maken krijgen.",
+      "en": "Alongside the EU AI Act, that creates a second major rulebook for global firms."
+     },
+     "src": "China Daily",
+     "url": "https://global.chinadaily.com.cn/a/202612/22/WS6b29d148e4b03ebf851a3ab0.html"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Van Veen en Zonneveld uitgeschakeld op WK darts",
+      "en": "Van Veen and Zonneveld knocked out at World Darts Championship"
+     },
+     "s": {
+      "nl": "Gian van Veen verloor met 4-3 van Daryl Gurney, Niels Zonneveld ging met 4-1 onderuit tegen Ross Smith. Humphries won met 4-0.",
+      "en": "Gian van Veen lost 4-3 to Daryl Gurney, Niels Zonneveld lost 4-1 to Ross Smith. Humphries won 4-0."
+     },
+     "i": {
+      "nl": "Wattimena is nu de laatste Nederlander en treft Humphries.",
+      "en": "Wattimena is now the last Dutchman left and faces Humphries."
+     },
+     "src": "ESPN",
+     "url": "https://espn.co.uk/darts/story/_/id/50904330/luke-humphries-gian-van-veen-darts-world-championship"
+    },
+    {
+     "h": {
+      "nl": "Bosker pakt vierde allroundtitel, Lancee prolongeert",
+      "en": "Bosker wins fourth allround title, Lancee retains hers"
+     },
+     "s": {
+      "nl": "Marcel Bosker evenaart Kees Verkerk zonder een afstand te winnen. Bij de vrouwen bleef Gioya Lancee Beune en Groenewoud voor.",
+      "en": "Marcel Bosker equals Kees Verkerk without winning a distance. Gioya Lancee beat Beune and Groenewoud."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "MeeMetOranje",
+     "url": "https://www.meemetoranje.nl/schaatsen/nieuws/marcel-bosker-vierde-nederlandse-allroundtitel/"
+    },
+    {
+     "h": {
+      "nl": "Manchester City kan vanavond bij Everton gat met Arsenal verkleinen",
+      "en": "Man City can close gap on Arsenal at Everton tonight"
+     },
+     "s": {
+      "nl": "City staat vier punten achter koploper Arsenal. Everton won zeven duels niet.",
+      "en": "City trail leaders Arsenal by four points. Everton are winless in seven."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html"
+    },
+    {
+     "h": {
+      "nl": "Brighton kan bij Spurs naar de tweede plaats",
+      "en": "Brighton can climb to second at Spurs"
+     },
+     "s": {
+      "nl": "Brighton staat derde, een punt achter City, en speelt vanavond eerst.",
+      "en": "Brighton are third, a point behind City, and play first tonight."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html"
+    },
+    {
+     "h": {
+      "nl": "Beau Greaves schrijft geschiedenis op WK darts",
+      "en": "Beau Greaves makes World Championship history"
+     },
+     "s": {
+      "nl": "Ze is de eerste vrouw bij de laatste zestien en treft nu Rob Cross.",
+      "en": "She is the first woman in the last 16 and now faces Rob Cross."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/darts/news/12040/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Avengers: Doomsday passeert anderhalf miljard dollar",
+      "en": "Avengers: Doomsday passes $1.5 billion"
+     },
+     "s": {
+      "nl": "De Marvel-film haalde met Kerst nog 118 miljoen dollar op. Jumanji: Open World opende met 56 miljoen.",
+      "en": "The Marvel film took another $118 million over Christmas. Jumanji: Open World opened with $56 million."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Boxoffice Pro",
+     "url": "https://www.boxofficepro.com/weekend-box-office-doomsday-delivers-a-very-green-christmas/"
+    },
+    {
+     "h": {
+      "nl": "Fortnite sluit het jaar af met eindbaas Sauron",
+      "en": "Fortnite ends the year with Sauron boss fight"
+     },
+     "s": {
+      "nl": "Vanaf oudejaarsdag kunnen spelers Sauron verslaan en de Ene Ring winnen.",
+      "en": "From New Year's Eve players can defeat Sauron and win the One Ring."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Fantasy Land News",
+     "url": "https://www.fantasylandnews.com/2026/12/26/fortnite-lord-of-the-rings-sauron-boss-one-ring-december-31/"
+    },
+    {
+     "h": {
+      "nl": "Laatste seizoen Emily in Paris meest bekeken serie op Netflix",
+      "en": "Final season of Emily in Paris tops Netflix"
+     },
+     "s": {
+      "nl": "Het zesde en laatste seizoen staat wereldwijd op nummer een.",
+      "en": "The sixth and final season is number one worldwide."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "FandomWire",
+     "url": "https://fandomwire.com/emily-in-paris-season-6-netflix-number-one-bridgerton-rival/"
+    },
+    {
+     "h": {
+      "nl": "Brad Pitt-film over Cliff Booth bovenaan bij Netflix",
+      "en": "Brad Pitt's Cliff Booth film tops Netflix"
+     },
+     "s": {
+      "nl": "De film van David Fincher, geschreven met Tarantino, is wereldwijd en in Nederland de best bekeken film.",
+      "en": "David Fincher's film, written with Tarantino, is the most watched film worldwide and in the Netherlands."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "MovieMeter",
+     "url": "https://moviemeter.nl/nieuws/brad-pitt-cliff-booth-netflix-nummer-1-nederland-fincher-23841"
+    },
+    {
+     "h": {
+      "nl": "Pokémon Pokopia meest gedownloade Switch 2-game in Japan",
+      "en": "Pokémon Pokopia is Japan's most downloaded Switch 2 game"
+     },
+     "s": {
+      "nl": "Splatoon Raiders en de Zelda-remake volgen in de jaarlijst van Nintendo.",
+      "en": "Splatoon Raiders and the Zelda remake follow in Nintendo's yearly chart."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Nintendo Life",
+     "url": "https://nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026"
+    }
+   ]
+  }
+ ]
+}
