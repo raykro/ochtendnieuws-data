@@ -1,0 +1,546 @@
+{
+ "dateIso": "2026-12-30",
+ "updated": "07:00",
+ "sections": [
+  {
+   "id": "business",
+   "code": "BZ",
+   "title": {
+    "nl": "Business wereld",
+    "en": "Global business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Wall Street zakt tweede dag op rij, Amerikaanse rente boven vijf procent",
+      "en": "Wall Street falls for a second day as US yields top five percent"
+     },
+     "s": {
+      "nl": "De S&P 500 verloor 0,3 procent en de Nasdaq 0,6 procent door zwakke tech- en chipfondsen. De tienjaarsrente steeg naar ruim 5 procent.",
+      "en": "The S&P 500 lost 0.3% and the Nasdaq 0.6% on weak tech and chip stocks. The 10-year yield rose above 5%."
+     },
+     "i": {
+      "nl": "Vanavond volgen de Fed-notulen, en een hogere Amerikaanse rente drukt ook op Europese aandelen en hypotheekrentes.",
+      "en": "Fed minutes follow tonight, and higher US rates also weigh on European stocks and mortgage rates."
+     },
+     "src": "AP via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+    },
+    {
+     "h": {
+      "nl": "Europese beurzen boeken achtste winstdag en naderen record",
+      "en": "European stocks post eighth straight gain, nearing a record"
+     },
+     "s": {
+      "nl": "De Stoxx 600 sloot rond 663 punten, vlak onder het record van november. ASML, defensie en banken stegen het hardst.",
+      "en": "The Stoxx 600 closed near 663, just below its November record. ASML, defence and banks led gains."
+     },
+     "i": {
+      "nl": "Voor Nederlandse beleggers sluit 2026 daarmee met een stevige jaarwinst van zo'n 11 procent op Europese aandelen.",
+      "en": "For Dutch investors, 2026 closes with a solid gain of about 11% on European stocks."
+     },
+     "src": "Le Private Banker",
+     "url": "https://leprivatebanker.com/2026/12/29/europes-stoxx-600-extends-winning-streak-to-eight-sessions-at-663-within-about-0-2-of-its-november-record/"
+    },
+    {
+     "h": {
+      "nl": "OpenAI mist omzetdoelen en verbrandt 13,5 miljard dollar in een kwartaal",
+      "en": "OpenAI misses revenue targets and burns $13.5 billion in a quarter"
+     },
+     "s": {
+      "nl": "Volgens de FT groeit de omzet trager dan gepland. Beleggers twijfelen aan de beursgang in 2027 en de gewenste waardering van 1.250 miljard dollar.",
+      "en": "The FT says revenue is growing slower than planned. Investors doubt the 2027 IPO and the targeted $1.25 trillion valuation."
+     },
+     "i": {
+      "nl": "Voor bedrijven die op AI bouwen is het een signaal dat ook de grootste spelers onder kostendruk staan.",
+      "en": "For companies building on AI, it signals that even the biggest players face cost pressure."
+     },
+     "src": "Financial Times via StockAnalysis",
+     "url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/"
+    },
+    {
+     "h": {
+      "nl": "Amerikaanse toezichthouder onderzoekt deurklinken van 3,7 miljoen Tesla's",
+      "en": "US regulator probes door handles on 3.7 million Teslas"
+     },
+     "s": {
+      "nl": "NHTSA breidt het onderzoek uit naar vrijwel alle modellen. Elektrische klinken kunnen bij een lege accu falen, waardoor mensen vast kwamen te zitten.",
+      "en": "NHTSA widened the probe to nearly all models. Electronic handles can fail when the battery dies, trapping occupants."
+     },
+     "i": {
+      "nl": "Ook Nederlandse Tesla-rijders doen er goed aan te weten waar de handmatige noodontgrendeling zit.",
+      "en": "Dutch Tesla drivers would do well to know where the manual emergency release is."
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country"
+    },
+    {
+     "h": {
+      "nl": "UniCredit grijpt de macht bij Commerzbank, Commerzbank plaatst kanttekeningen",
+      "en": "UniCredit moves to take control of Commerzbank, which raises concerns"
+     },
+     "s": {
+      "nl": "UniCredit wil de raad van commissarissen vervangen. Commerzbank twijfelt aan de onafhankelijkheid van de voorgestelde kandidaten.",
+      "en": "UniCredit wants to replace the supervisory board. Commerzbank questions the independence of the proposed candidates."
+     },
+     "i": {
+      "nl": "Een Europese bankfusie van deze omvang zet ook ING en ABN Amro onder druk om op schaal te concurreren.",
+      "en": "A European bank merger of this size also pressures ING and ABN Amro to compete on scale."
+     },
+     "src": "Reuters via Euronext",
+     "url": "https://live.euronext.com/en/financial-news/commerzbank-raises-concerns-about-unicredits-proposal-new-supervisory-board"
+    }
+   ]
+  },
+  {
+   "id": "nlbusiness",
+   "code": "NL",
+   "title": {
+    "nl": "Business NL",
+    "en": "Dutch business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Cyberincident bij BNG Bank, gemeenten betalen uitkeringen te laat",
+      "en": "Cyber incident at BNG Bank delays municipal benefit payments"
+     },
+     "s": {
+      "nl": "BNG, de bank van 95 procent van de gemeenten, haalde systemen offline. Ook NIBC, Ayvens en InsingerGilissen hadden storingen; het NCSC onderzoekt een verband.",
+      "en": "BNG, banker to 95% of municipalities, took systems offline. NIBC, Ayvens and InsingerGilissen also had outages; the NCSC is probing a link."
+     },
+     "i": {
+      "nl": "Volgens de bankenvereniging zijn saldi veilig, maar woningcorporaties kunnen sommige leveranciers tijdelijk niet betalen.",
+      "en": "The banking association says balances are safe, but some housing associations cannot pay suppliers for now."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/29/dutch-municipalities-warn-delayed-benefit-payments-bng-bank-security-incident"
+    },
+    {
+     "h": {
+      "nl": "Zuid-Holland verzet zich tegen AI-fabriek van 20 miljard in Rotterdamse haven",
+      "en": "South Holland opposes 20 billion euro AI factory in Rotterdam port"
+     },
+     "s": {
+      "nl": "Het bedrijf VOLT wil een rekencentrum van 800 megawatt bouwen. De provincie vindt het te groot en wil dat het kabinet eerst beslist of het van nationaal belang is.",
+      "en": "VOLT wants to build an 800 MW computing hub. The province finds it too big and wants The Hague to decide first on national importance."
+     },
+     "i": {
+      "nl": "Voor ondernemers die eigen Europese AI-rekenkracht zoeken, laat een besluit dus nog op zich wachten.",
+      "en": "For businesses seeking European AI computing power, a decision is still some way off."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/29/zuid-holland-resists-plans-20-billion-euro-ai-factory-rotterdam-port"
+    },
+    {
+     "h": {
+      "nl": "Grote werkgevers zetten voor het eerst AI-afspraken in de cao",
+      "en": "Major employers put AI rules in labour agreements for the first time"
+     },
+     "s": {
+      "nl": "Het gaat om scholing en het gebruik van chatbots, meldt het FD. Vakbonden willen instemming bij elke AI-verandering, werkgeversvereniging AWVN vindt dat te star.",
+      "en": "The deals cover training and chatbot use, the FD reports. Unions want approval of every AI change; employers' group AWVN calls that too rigid."
+     },
+     "i": {
+      "nl": "Voor mkb-ondernemers die AI invoeren wordt overleg met personeel daarmee steeds meer een vast onderdeel.",
+      "en": "For SMEs adopting AI, consulting staff is becoming a standard step."
+     },
+     "src": "NL Times / FD",
+     "url": "https://nltimes.nl/2026/12/29/first-time-major-dutch-employers-include-ai-rules-labor-agreements"
+    },
+    {
+     "h": {
+      "nl": "Tikkie verwerkt recordaantal van 173 miljoen betalingen",
+      "en": "Tikkie processes a record 173 million payments"
+     },
+     "s": {
+      "nl": "De betaalapp van ABN Amro was dit jaar goed voor 9,1 miljard euro. Het aantal zakelijke gebruikers groeide naar ruim 41.000.",
+      "en": "ABN Amro's payment app handled 9.1 billion euros this year. Business users grew to more than 41,000."
+     },
+     "i": {
+      "nl": "Ondernemers gebruiken Tikkie steeds vaker om facturen te innen, bijvoorbeeld voor statiegeld en cashback.",
+      "en": "Businesses increasingly use Tikkie to collect payments, such as deposit refunds and cashback."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/29/dutch-payment-app-tikkie-sets-new-record-173-million-payments-2026"
+    },
+    {
+     "h": {
+      "nl": "OM start geen strafonderzoek naar dronemaker Destinus",
+      "en": "Prosecutors will not investigate drone maker Destinus"
+     },
+     "s": {
+      "nl": "Een aangifte over medewerkers die in Oekraïne drones bedienden bevatte te weinig concrete feiten. Destinus ontkent de wet te hebben overtreden.",
+      "en": "A complaint about staff operating drones in Ukraine lacked concrete facts. Destinus denies breaking the law."
+     },
+     "i": {
+      "nl": "Voor de groeiende Nederlandse defensie-industrie betekent dit iets meer duidelijkheid over wat wel en niet mag.",
+      "en": "For the growing Dutch defence industry, this brings a little more clarity on what is allowed."
+     },
+     "src": "DutchNews",
+     "url": "https://www.dutchnews.nl/2026/12/prosecutors-wont-investigate-arms-maker-destinus-over-ukraine/"
+    }
+   ]
+  },
+  {
+   "id": "wereld",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Trump wil 'een vrij Cuba', Veiligheidsraad botst over aanval",
+      "en": "Trump vows 'a free Cuba' as Security Council clashes over strike"
+     },
+     "s": {
+      "nl": "Trump zegt dat Rubio goede gesprekken voert met Cubaanse leiders. In de VN noemden Rusland en China de aanval brutaal; Brazilië, Canada en Mexico veroordeelden hem samen.",
+      "en": "Trump says Rubio is holding good talks with Cuban leaders. At the UN, Russia and China called the strike brazen; Brazil, Canada and Mexico jointly condemned it."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
+    },
+    {
+     "h": {
+      "nl": "Houthi's claimen aanvallen op Saoedische olie-installaties",
+      "en": "Houthis claim attacks on Saudi energy sites"
+     },
+     "s": {
+      "nl": "Doelen waren onder meer een pompstation van Aramco. De Houthi's roepen op zeven havens aan de Rode Zee te ontruimen, waaronder Jeddah.",
+      "en": "Targets included an Aramco pumping station. The Houthis urged evacuation of seven Red Sea ports, including Jeddah."
+     },
+     "i": {
+      "nl": "Dat raakt de scheepvaart naar Rotterdam en kan de olieprijs weer opstuwen.",
+      "en": "That affects shipping to Rotterdam and could push oil prices up again."
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+    },
+    {
+     "h": {
+      "nl": "Oekraïne vreest raketaanval vlak voor Nieuwjaarsbestand",
+      "en": "Ukraine fears missile strike just before New Year truce"
+     },
+     "s": {
+      "nl": "Volgens Zelensky staan zeventig Russische raketten klaar. Het bestand van 48 uur begint vanavond, met een gevangenenruil van 700 tegen 700.",
+      "en": "Zelensky says seventy Russian missiles are ready. The 48-hour truce starts tonight, with a 700-for-700 prisoner swap."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike"
+    },
+    {
+     "h": {
+      "nl": "Iran meldt brandende tankers in Hormuz, Trump zegt dat Teheran een deal wil",
+      "en": "Iran reports burning tankers in Hormuz as Trump says Tehran wants a deal"
+     },
+     "s": {
+      "nl": "De Revolutionaire Garde zegt dat twee tankers explodeerden op 'illegale' routes. Trump stelt dat Iran wacht op het nieuwe Democratische Congres.",
+      "en": "The Revolutionary Guards say two tankers exploded on 'illegal' routes. Trump says Iran is waiting for the new Democratic Congress."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
+    },
+    {
+     "h": {
+      "nl": "Ruim 5.700 migranten dit jaar omgekomen op weg naar Spanje",
+      "en": "Over 5,700 migrants died this year trying to reach Spain"
+     },
+     "s": {
+      "nl": "De meesten stierven op de Atlantische route naar de Canarische Eilanden. Het aantal aankomsten daar steeg bijna 75 procent.",
+      "en": "Most died on the Atlantic route to the Canary Islands, where arrivals rose nearly 75%."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Hackers stelen code van twee Gemini-modellen bij Google",
+      "en": "Hackers steal code from two Google Gemini models"
+     },
+     "s": {
+      "nl": "Een aanvaller kwam met Kerst via een werknemersaccount in een testomgeving. Klant- en trainingsdata zijn volgens Google niet geraakt.",
+      "en": "An attacker used an employee credential to enter a test environment at Christmas. Google says customer and training data were untouched."
+     },
+     "i": {
+      "nl": "Voor bedrijven die met Gemini werken onderstreept het dat ook AI-leveranciers kwetsbaar zijn.",
+      "en": "For firms using Gemini, it shows AI vendors are vulnerable too."
+     },
+     "src": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    },
+    {
+     "h": {
+      "nl": "AWS en OpenAI lanceren beheerde AI-agents op Bedrock",
+      "en": "AWS and OpenAI launch managed AI agents on Bedrock"
+     },
+     "s": {
+      "nl": "Bedrijven kunnen agents met OpenAI-modellen bouwen, terwijl data en rechten binnen hun eigen AWS-omgeving blijven.",
+      "en": "Companies can build agents on OpenAI models while data and permissions stay in their own AWS environment."
+     },
+     "i": {
+      "nl": "Voor Microsoft-partners betekent dit dat OpenAI-agents niet langer alleen via Azure lopen.",
+      "en": "For Microsoft partners, OpenAI agents no longer run only through Azure."
+     },
+     "src": "PYMNTS",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/"
+    },
+    {
+     "h": {
+      "nl": "Aziatische chipfondsen onderuit voor ingang Amerikaanse chipwet",
+      "en": "Asian chip stocks slide ahead of US chip law"
+     },
+     "s": {
+      "nl": "SK Hynix verloor bijna 4 procent en Samsung 3 procent. De wet die AI-chips voor China beperkt geldt vanaf 1 januari.",
+      "en": "SK Hynix fell nearly 4% and Samsung 3%. The law curbing AI chips for China applies from 1 January."
+     },
+     "i": {
+      "nl": "Ook ASML valt onder de nieuwe Amerikaanse beperkingen op chipmachines.",
+      "en": "ASML is also covered by the new US limits on chip equipment."
+     },
+     "src": "AP via ClickOrlando",
+     "url": "https://www.clickorlando.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+    },
+    {
+     "h": {
+      "nl": "Codex toont iPhone-apps nu direct in de browser",
+      "en": "Codex now previews iPhone apps in the browser"
+     },
+     "s": {
+      "nl": "Gebruikers beschrijven een app in ChatGPT en zien meteen een voorbeeld. Voor bouwen en installeren blijft een Mac nodig.",
+      "en": "Users describe an app in ChatGPT and see an instant preview. Building and installing still needs a Mac."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+    },
+    {
+     "h": {
+      "nl": "Ben Affleck: Netflix wilde AI eerst uit zijn film en later weer terug",
+      "en": "Ben Affleck: Netflix wanted AI out of his film, then back in"
+     },
+     "s": {
+      "nl": "Na de overname van zijn AI-bedrijf voor bijna 600 miljoen dollar vroeg Netflix hem de techniek alsnog te gebruiken. Zo'n 300 titels gebruiken al AI.",
+      "en": "After buying his AI startup for nearly $600 million, Netflix asked him to use it after all. About 300 titles already use AI."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Variety",
+     "url": "https://au.variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-43911/"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "City speelt gelijk bij Everton, Arsenal kan vanavond uitlopen",
+      "en": "City draw at Everton, Arsenal can pull clear tonight"
+     },
+     "s": {
+      "nl": "Manchester City kwam niet verder dan 0-0. Arsenal staat drie punten voor en speelt vanavond bij Fulham.",
+      "en": "Manchester City drew 0-0. Arsenal lead by three points and play at Fulham tonight."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Win On Bet Online",
+     "url": "https://www.winonbetonline.com/leeds-go-fourth-man-city-stall-everton/"
+    },
+    {
+     "h": {
+      "nl": "Leeds wint met 5-0 bij Hull en is vierde",
+      "en": "Leeds win 5-0 at Hull and move fourth"
+     },
+     "s": {
+      "nl": "Anton Stach scoorde twee keer. Leeds heeft nu 30 punten.",
+      "en": "Anton Stach scored twice. Leeds now have 30 points."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Win On Bet Online",
+     "url": "https://www.winonbetonline.com/leeds-go-fourth-man-city-stall-everton/"
+    },
+    {
+     "h": {
+      "nl": "Brighton laat punten liggen bij Spurs",
+      "en": "Brighton drop points at Spurs"
+     },
+     "s": {
+      "nl": "Het werd 1-1 door goals van Marmoush en Kostoulas. Brighton blijft derde.",
+      "en": "It ended 1-1 with goals from Marmoush and Kostoulas. Brighton stay third."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Win On Bet Online",
+     "url": "https://www.winonbetonline.com/leeds-go-fourth-man-city-stall-everton/"
+    },
+    {
+     "h": {
+      "nl": "Beau Greaves vandaag tegen Rob Cross op WK darts",
+      "en": "Beau Greaves faces Rob Cross today at the Darts Worlds"
+     },
+     "s": {
+      "nl": "De eerste vrouw in de vierde ronde treft een oud-wereldkampioen.",
+      "en": "The first woman in the fourth round meets a former world champion."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/darts/news/12040/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
+    },
+    {
+     "h": {
+      "nl": "Cambuur verkoopt Hamache voor clubrecord aan Villarreal",
+      "en": "Cambuur sell Hamache to Villarreal for a club record"
+     },
+     "s": {
+      "nl": "Het gaat om zo'n 7 miljoen euro. NEC haalt waarschijnlijk Christian Titz als trainer.",
+      "en": "The fee is about 7 million euros. NEC are likely to appoint Christian Titz as coach."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/liveblog/2644911-psv-target-de-bruyne-afwezig-op-napoli-training-rente-van-groningen-naar-shanghai"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Amerikaanse bioscopen op weg naar beste jaar sinds de pandemie",
+      "en": "US cinemas head for best year since the pandemic"
+     },
+     "s": {
+      "nl": "De omzet komt uit op ruim 10,4 miljard dollar. Jumanji: Open World begon met 56 miljoen.",
+      "en": "Revenue tops $10.4 billion. Jumanji: Open World opened with $56 million."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "AP via NY1",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/27/avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-the-box-office"
+    },
+    {
+     "h": {
+      "nl": "Devil May Cry-maker Itsuno wil nieuwe game in 2027 onthullen",
+      "en": "Devil May Cry creator Itsuno aims to reveal new game in 2027"
+     },
+     "s": {
+      "nl": "Zijn door Tencent gesteunde studio werkt met veertig mensen aan een eerste titel.",
+      "en": "His Tencent-backed studio has forty people on its first title."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Games Hub",
+     "url": "https://www.gameshub.com/news/article/hideaki-itsuno-new-game-2027-announcement-2949960/"
+    },
+    {
+     "h": {
+      "nl": "Laatste seizoen The Lincoln Lawyer op 11 februari",
+      "en": "Final Lincoln Lawyer season arrives 11 February"
+     },
+     "s": {
+      "nl": "Het vijfde seizoen telt tien afleveringen, met Cobie Smulders als nieuwe cast.",
+      "en": "The fifth season has ten episodes, with Cobie Smulders joining."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Variety",
+     "url": "https://au.variety.com/2026/tv/news/lincoln-lawyer-final-season-5-release-date-netflix-43742/"
+    },
+    {
+     "h": {
+      "nl": "Werwulf start op vierde plek in Amerikaanse bioscopen",
+      "en": "Werwulf opens fourth at the US box office"
+     },
+     "s": {
+      "nl": "De horrorfilm haalde 20 miljoen dollar op, bij een budget van 50 miljoen.",
+      "en": "The horror film took $20 million against a $50 million budget."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "AP via NY1",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/27/avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-the-box-office"
+    },
+    {
+     "h": {
+      "nl": "Disney passeert zes miljard dollar aan bioscoopomzet",
+      "en": "Disney passes six billion dollars at the global box office"
+     },
+     "s": {
+      "nl": "Avengers: Doomsday staat wereldwijd al op anderhalf miljard dollar en draagt het Disney-jaar.",
+      "en": "Avengers: Doomsday has reached $1.5 billion worldwide, carrying Disney's year."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "AP via NY1",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/27/avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-the-box-office"
+    }
+   ]
+  }
+ ]
+}

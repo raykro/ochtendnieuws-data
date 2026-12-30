@@ -1,14 +1,34 @@
 {
- "dateIso": "2026-12-29",
- "updated": "16:53",
+ "dateIso": "2026-12-30",
+ "updated": "07:00",
  "items": [
-  {"nl": "<b>Net binnen</b> Cuba verbreekt banden met VS na bombardement op marinewerf Havana", "en": "<b>Just in</b> Cuba cuts ties with US after strike on Havana naval shipyard"},
-  {"nl": "<b>Net binnen</b> OpenAI wil eigen Jalapeno-chip ook aan andere bedrijven verkopen (FT)", "en": "<b>Just in</b> OpenAI plans to sell its Jalapeno chip to other companies (FT)"},
-  {"nl": "<b>Net binnen</b> Honderden Nederlanders halen illegaal vuurwerk in Duitse Bunde", "en": "<b>Just in</b> Hundreds of Dutch buy fireworks in German Bunde, illegal at home"},
-  {"nl": "<b>Vanavond 20:30</b> Spurs tegen Brighton en Hull tegen Leeds, 21:15 Everton tegen Man City; avondsessie WK darts", "en": "<b>Tonight 20:30</b> Spurs v Brighton and Hull v Leeds, 21:15 Everton v Man City; Darts Worlds evening session"},
-  {"nl": "<b>Wo 30 dec</b> Notulen van de Fed; Fulham tegen Arsenal, Villa tegen Liverpool, United tegen Sunderland", "en": "<b>Wed 30 Dec</b> Fed minutes; Fulham v Arsenal, Villa v Liverpool, United v Sunderland"},
-  {"nl": "<b>Do 31 dec</b> Laatste handelsdag van het jaar; laatste dag overstappen zorgverzekering; Sauron-event in Fortnite", "en": "<b>Thu 31 Dec</b> Last trading day of the year; last day to switch health insurer; Sauron event in Fortnite"},
-  {"nl": "<b>Vr 1 jan</b> Amerikaanse chipwet van kracht; hogere waterbelasting voor bedrijven en einde saldering; beurzen dicht", "en": "<b>Fri 1 Jan</b> US chip law takes effect; higher water tax for businesses and end of net metering; markets closed"},
-  {"nl": "<b>Zo 3 jan</b> Nieuw Amerikaans Congres met Democratische meerderheid treedt aan", "en": "<b>Sun 3 Jan</b> New US Congress with Democratic majority sworn in"}
+  {
+   "nl": "<b>Vandaag</b> Laatste volle handelsdag op Damrak; Kospi en Nikkei sluiten het jaar af",
+   "en": "<b>Today</b> Last full trading day in Amsterdam; Kospi and Nikkei close out the year"
+  },
+  {
+   "nl": "<b>20:00</b> Notulen van de Fed, markt rekent op 85 procent kans op renteverhoging in januari",
+   "en": "<b>20:00</b> Fed minutes; markets price an 85% chance of a January hike"
+  },
+  {
+   "nl": "<b>Vanavond</b> Fulham tegen Arsenal, Villa tegen Liverpool, United tegen Sunderland; Greaves tegen Cross op WK darts",
+   "en": "<b>Tonight</b> Fulham v Arsenal, Villa v Liverpool, United v Sunderland; Greaves v Cross at the Darts Worlds"
+  },
+  {
+   "nl": "<b>22:01</b> Nieuwjaarsbestand van 48 uur tussen Rusland en Oekraïne gaat in",
+   "en": "<b>22:01</b> 48-hour New Year truce between Russia and Ukraine begins"
+  },
+  {
+   "nl": "<b>Do 31 dec</b> Verkorte handelsdag en jaarslot beurzen; laatste dag overstappen zorgverzekering",
+   "en": "<b>Thu 31 Dec</b> Shortened trading day and year-end close; last day to switch health insurer"
+  },
+  {
+   "nl": "<b>Vr 1 jan</b> Amerikaanse chipwet van kracht; Catherine Pollard leidt de VN; beurzen dicht",
+   "en": "<b>Fri 1 Jan</b> US chip law takes effect; Catherine Pollard leads the UN; markets closed"
+  },
+  {
+   "nl": "<b>Zo 3 jan</b> Nieuw Amerikaans Congres met Democratische meerderheid treedt aan",
+   "en": "<b>Sun 3 Jan</b> New US Congress with Democratic majority sworn in"
+  }
  ]
 }
