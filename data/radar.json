@@ -1,34 +1,38 @@
 {
  "dateIso": "2026-12-30",
- "updated": "07:00",
+ "updated": "16:53",
  "items": [
   {
-   "nl": "<b>Vandaag</b> Laatste volle handelsdag op Damrak; Kospi en Nikkei sluiten het jaar af",
-   "en": "<b>Today</b> Last full trading day in Amsterdam; Kospi and Nikkei close out the year"
+   "nl": "<b>Net binnen</b> Raad van State: kabinet moet vergunning CO2-opslag Aramis binnen 26 weken repareren",
+   "en": "<b>Just in</b> Council of State: cabinet must fix Aramis CO2 storage permit within 26 weeks"
   },
   {
-   "nl": "<b>20:00</b> Notulen van de Fed, markt rekent op 85 procent kans op renteverhoging in januari",
-   "en": "<b>20:00</b> Fed minutes; markets price an 85% chance of a January hike"
+   "nl": "<b>Net binnen</b> Rusland en Oekraïne ruilen elk 350 krijgsgevangenen, morgen volgt meer",
+   "en": "<b>Just in</b> Russia and Ukraine each swap 350 POWs, more due tomorrow"
   },
   {
-   "nl": "<b>Vanavond</b> Fulham tegen Arsenal, Villa tegen Liverpool, United tegen Sunderland; Greaves tegen Cross op WK darts",
-   "en": "<b>Tonight</b> Fulham v Arsenal, Villa v Liverpool, United v Sunderland; Greaves v Cross at the Darts Worlds"
+   "nl": "<b>Net binnen</b> Russische aanval laat ruim 420.000 Oekraïense huishoudens zonder stroom",
+   "en": "<b>Just in</b> Russian strikes leave over 420,000 Ukrainian homes without power"
   },
   {
-   "nl": "<b>22:01</b> Nieuwjaarsbestand van 48 uur tussen Rusland en Oekraïne gaat in",
-   "en": "<b>22:01</b> 48-hour New Year truce between Russia and Ukraine begins"
+   "nl": "<b>Net binnen</b> Wall Street opent vlak in dunne handel, wachtend op Fed-notulen",
+   "en": "<b>Just in</b> Wall Street opens flat in thin trade ahead of Fed minutes"
   },
   {
-   "nl": "<b>Do 31 dec</b> Verkorte handelsdag en jaarslot beurzen; laatste dag overstappen zorgverzekering",
-   "en": "<b>Thu 31 Dec</b> Shortened trading day and year-end close; last day to switch health insurer"
+   "nl": "<b>20:00</b> Fed-notulen; WK darts avondsessie met Humphries tegen Wattimena",
+   "en": "<b>20:00</b> Fed minutes; Darts Worlds evening session with Humphries v Wattimena"
   },
   {
-   "nl": "<b>Vr 1 jan</b> Amerikaanse chipwet van kracht; Catherine Pollard leidt de VN; beurzen dicht",
-   "en": "<b>Fri 1 Jan</b> US chip law takes effect; Catherine Pollard leads the UN; markets closed"
+   "nl": "<b>20:30</b> Fulham tegen Arsenal, United tegen Sunderland; <b>21:15</b> Villa tegen Liverpool, Ipswich tegen Chelsea",
+   "en": "<b>20:30</b> Fulham v Arsenal, United v Sunderland; <b>21:15</b> Villa v Liverpool, Ipswich v Chelsea"
   },
   {
-   "nl": "<b>Zo 3 jan</b> Nieuw Amerikaans Congres met Democratische meerderheid treedt aan",
-   "en": "<b>Sun 3 Jan</b> New US Congress with Democratic majority sworn in"
+   "nl": "<b>22:00</b> Nieuwjaarsbestand van 48 uur tussen Rusland en Oekraïne gaat in",
+   "en": "<b>22:00</b> 48-hour New Year truce between Russia and Ukraine begins"
+  },
+  {
+   "nl": "<b>Do 31 dec</b> Verkorte handelsdag en jaarslot beurzen; geen darts; laatste dag overstappen zorgverzekering",
+   "en": "<b>Thu 31 Dec</b> Shortened trading day and year-end close; no darts; last day to switch health insurer"
   }
  ]
 }
