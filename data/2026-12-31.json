@@ -1,0 +1,546 @@
+{
+ "dateIso": "2026-12-31",
+ "updated": "07:00",
+ "sections": [
+  {
+   "id": "business",
+   "code": "BZ",
+   "title": {
+    "nl": "Business wereld",
+    "en": "Global business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Wall Street daalt derde dag op rij na Fed-notulen",
+      "en": "Wall Street falls for a third day after Fed minutes"
+     },
+     "s": {
+      "nl": "Bijna alle Fed-leden zien verdere renteverhogingen. De S&P 500 verloor 0,8 procent, de Dow bijna 500 punten. Beleggers rekenen op een verhoging in januari.",
+      "en": "Almost all Fed officials expect further rate hikes. The S&P 500 lost 0.8 percent, the Dow nearly 500 points. Investors price in a January hike."
+     },
+     "i": {
+      "nl": "Voor Nederlandse beleggers en exporteurs betekent dit een sterke dollar en dure leningen in 2027.",
+      "en": "For Dutch investors and exporters this means a strong dollar and costly borrowing in 2027."
+     },
+     "src": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+    },
+    {
+     "h": {
+      "nl": "Olie op weg naar grootste jaarwinst sinds 2021",
+      "en": "Oil heads for biggest annual gain since 2021"
+     },
+     "s": {
+      "nl": "Brent staat dit jaar bijna 50 procent hoger, rond 88 dollar. Een grote stijging van de Amerikaanse voorraden drukte de prijs gisteren licht.",
+      "en": "Brent is up nearly 50 percent this year, around 88 dollars. A large rise in US stockpiles pushed prices slightly lower yesterday."
+     },
+     "i": {
+      "nl": "Voor Nederlandse bedrijven en automobilisten blijven energie en brandstof daardoor duur.",
+      "en": "For Dutch firms and drivers, energy and fuel stay expensive."
+     },
+     "src": "Eastern Herald",
+     "url": "https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/"
+    },
+    {
+     "h": {
+      "nl": "Europese beurzen sluiten jaar sterker af dan Wall Street",
+      "en": "European stocks set to beat Wall Street this year"
+     },
+     "s": {
+      "nl": "De Stoxx 600 won voor de negende dag op rij en staat dit jaar 12 procent hoger. In lokale valuta doet Europa het beter dan de S&P 500.",
+      "en": "The Stoxx 600 rose for a ninth straight day and is up 12 percent this year, outperforming the S&P 500 in local currency."
+     },
+     "i": {
+      "nl": "Voor Nederlandse beleggers met Europese fondsen was 2026 daarmee een goed jaar.",
+      "en": "For Dutch investors in European funds, 2026 was a good year."
+     },
+     "src": "Irish Times / Reuters",
+     "url": "https://www.irishtimes.com/business/2026/12/30/european-stocks-extend-gains-for-ninth-day-in-year-end-rally/"
+    },
+    {
+     "h": {
+      "nl": "Snapchat-moeder Snap schikt voor minstens 350 miljoen dollar",
+      "en": "Snap settles for at least 350 million dollars"
+     },
+     "s": {
+      "nl": "Snap treft een schikking met 39 Amerikaanse staten over verslavend ontwerp. Tieners krijgen tijdslimieten, minder meldingen onder schooltijd en filters op volwassen content.",
+      "en": "Snap settles with 39 US states over addictive design. Teens get time limits, fewer notifications during school hours and adult content filters."
+     },
+     "i": {
+      "nl": "Ook in Europa groeit de druk op sociale media om minderjarigen beter te beschermen.",
+      "en": "In Europe too, pressure is growing on social media to better protect minors."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645912-moederbedrijf-snapchat-schikt-voor-honderden-miljoenen-en-past-app-aan-voor-minderjarigen"
+    },
+    {
+     "h": {
+      "nl": "Stellantis verkoopt belang in batterijfabriek aan Samsung SDI",
+      "en": "Stellantis sells battery venture stake to Samsung SDI"
+     },
+     "s": {
+      "nl": "Stellantis verkoopt zijn belang van 49 procent in StarPlus Energy voor 812 miljoen dollar. Het aandeel verloor dit jaar zo'n 70 procent door de tegenvallende vraag naar elektrische auto's.",
+      "en": "Stellantis sells its 49 percent stake in StarPlus Energy for 812 million dollars. Its shares lost about 70 percent this year on weak EV demand."
+     },
+     "i": {
+      "nl": "Stellantis is beursgenoteerd in Amsterdam, dus Nederlandse beleggers voelen dit direct.",
+      "en": "Stellantis is listed in Amsterdam, so Dutch investors feel this directly."
+     },
+     "src": "MLQ / Reuters",
+     "url": "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
+    }
+   ]
+  },
+  {
+   "id": "nlbusiness",
+   "code": "NL",
+   "title": {
+    "nl": "Business NL",
+    "en": "Dutch business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "ASML krijgt order van 6,5 miljard euro van SK Hynix",
+      "en": "ASML wins 6.5 billion euro order from SK Hynix"
+     },
+     "s": {
+      "nl": "De Koreaanse geheugenmaker koopt chipmachines voor AI-chips, te leveren in twee jaar. Met een eerdere order komt het dit jaar op 14,4 miljard euro.",
+      "en": "The Korean memory maker buys chip machines for AI chips, delivered over two years. With an earlier order, the total this year is 14.4 billion euros."
+     },
+     "i": {
+      "nl": "Voor ASML-beleggers en toeleveranciers in Brainport is dit een stevig signaal, ondanks risico's rond China.",
+      "en": "For ASML investors and Brainport suppliers it is a strong signal, despite China risks."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/30/asml-secures-eur65-billion-order-south-korean-chipmaker-sk-hynix"
+    },
+    {
+     "h": {
+      "nl": "Cybercentrum: banken zetten systemen uit om inbraak te voorkomen",
+      "en": "Cyber centre: banks shut systems to prevent intrusion"
+     },
+     "s": {
+      "nl": "NIBC, Ayvens en BNG Bank kregen verkennende aanvallen te verwerken, deels met AI-tools. NIBC-klanten kunnen nog niet bij hun spaargeld.",
+      "en": "NIBC, Ayvens and BNG Bank faced probing attacks, partly using AI tools. NIBC customers still cannot access their savings."
+     },
+     "i": {
+      "nl": "Voor ondernemers is dit een duidelijke reden om wachtwoorden en accounts nu extra te beveiligen.",
+      "en": "For businesses it is a clear reason to tighten passwords and account security now."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645892-cyber-security-centrum-systemen-banken-uitgezet-omdat-binnendringen-zou-kunnen-lukken"
+    },
+    {
+     "h": {
+      "nl": "Morgen veranderen belangrijke regels voor ondernemers en werkgevers",
+      "en": "Key rules change tomorrow for entrepreneurs and employers"
+     },
+     "s": {
+      "nl": "De zelfstandigenaftrek daalt naar 900 euro en de startersaftrek verdwijnt vrijwel. Nieuwe benzineleaseauto's krijgen een brandstofboete en het jeugdloon voor 19-jarigen stijgt.",
+      "en": "The self-employed deduction falls to 900 euros and the starter deduction nearly disappears. New petrol lease cars face a penalty and minimum wage for 19-year-olds rises."
+     },
+     "i": {
+      "nl": "Voor zzp'ers en mkb'ers betekent dit vaak meer belasting en hogere loonkosten.",
+      "en": "For freelancers and SMEs this often means more tax and higher wage costs."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645452"
+    },
+    {
+     "h": {
+      "nl": "Prijzen van Nederlandse fabrieken dalen voor het eerst sinds juni",
+      "en": "Dutch factory prices fall for first time since June"
+     },
+     "s": {
+      "nl": "De industriële producentenprijzen daalden in november 1,7 procent door goedkopere olie, meldt het CBS. Op jaarbasis zijn ze nog 7,9 procent hoger.",
+      "en": "Industrial producer prices fell 1.7 percent in November on cheaper oil, says CBS. They are still 7.9 percent higher than a year ago."
+     },
+     "i": {
+      "nl": "Voor consumenten kan dit op termijn de inflatie iets dempen.",
+      "en": "For consumers this may eventually ease inflation slightly."
+     },
+     "src": "NL Times / CBS",
+     "url": "https://nltimes.nl/2026/12/30/dutch-industrial-producer-prices-fall-first-time-since-june-oil-prices-ease"
+    },
+    {
+     "h": {
+      "nl": "Medewerkers OK-tankstations naar rechter om vijf dagen kantoorplicht",
+      "en": "OK petrol staff sue over five-day office rule"
+     },
+     "s": {
+      "nl": "Moederbedrijf Catom wil kantoorpersoneel vijf dagen per week in Breda. Werknemers en de ondernemingsraad stappen naar de rechter, de eerste zitting is op 8 januari.",
+      "en": "Parent Catom wants office staff in Breda five days a week. Employees and the works council are suing, with a first hearing on 8 January."
+     },
+     "i": {
+      "nl": "Voor werkgevers wordt dit een toetssteen voor hoe ver een kantoorplicht mag gaan.",
+      "en": "For employers it will test how far an office mandate can go."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/30/dutch-petrol-station-chain-ok-faces-legal-challenge-five-day-office-rule"
+    }
+   ]
+  },
+  {
+   "id": "wereld",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Nieuwjaarsbestand tussen Rusland en Oekraïne ingegaan",
+      "en": "New Year truce between Russia and Ukraine begins"
+     },
+     "s": {
+      "nl": "Het bestand van 48 uur ging gisteravond om 22.01 uur in, na een dag met zware aanvallen. Beide landen ruilden elk 350 krijgsgevangenen.",
+      "en": "The 48-hour truce began last night at 22:01 after a day of heavy attacks. Each side swapped 350 prisoners of war."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645921-nieuw-bestand-tussen-rusland-en-oekraine-ingegaan-na-dag-vol-wapengekletter"
+    },
+    {
+     "h": {
+      "nl": "Trump overweegt nieuwe aanvallen op Iran, opnieuw tanker geraakt",
+      "en": "Trump weighs new strikes on Iran, another tanker hit"
+     },
+     "s": {
+      "nl": "Trump riep zijn veiligheidsadviseurs bijeen. Bij Hormuz en bij een Saoedische raffinaderij werden tankers geraakt, en in Riyad klonk een explosie.",
+      "en": "Trump convened his security advisers. Tankers were hit near Hormuz and at a Saudi refinery, and an explosion was heard in Riyadh."
+     },
+     "i": {
+      "nl": "Voor Nederland blijft de olieprijs daardoor gevoelig voor elke escalatie.",
+      "en": "For the Netherlands, oil prices remain sensitive to any escalation."
+     },
+     "src": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+    },
+    {
+     "h": {
+      "nl": "Cuba wil niet onderhandelen, Iran roept op tot verzet",
+      "en": "Cuba rejects talks, Iran urges resistance"
+     },
+     "s": {
+      "nl": "Een Cubaanse diplomaat zegt dat er na de Amerikaanse aanvallen op Havana geen onderhandelingen zijn. Iran spoort Havana aan zich te verzetten.",
+      "en": "A Cuban diplomat says there are no negotiations after the US strikes on Havana. Iran urges Havana to resist."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+    },
+    {
+     "h": {
+      "nl": "Verdachte Leverkusen wilde flat bewust laten instorten",
+      "en": "Leverkusen suspect wanted flat to collapse"
+     },
+     "s": {
+      "nl": "Bij de instorting kwamen acht mensen om. Justitie verdenkt een 56-jarige bewoner nu van achtvoudige moord.",
+      "en": "Eight people died in the collapse. Prosecutors now suspect a 56-year-old resident of eight counts of murder."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645920-verdachte-leverkusen-wilde-flat-laten-instorten-verdenking-uitgebreid-tot-achtvoudige-moord"
+    },
+    {
+     "h": {
+      "nl": "Europese wet tegen ontbossing gaat in",
+      "en": "EU deforestation law takes effect"
+     },
+     "s": {
+      "nl": "Bedrijven moeten aantonen dat hout, soja, cacao, koffie, palmolie, rubber en rundvlees niet van gekapt bos komen. Kleine bedrijven krijgen uitstel tot juni.",
+      "en": "Firms must prove that wood, soy, cocoa, coffee, palm oil, rubber and beef do not come from cleared forest. Small firms get until June."
+     },
+     "i": {
+      "nl": "Voor Nederlandse importeurs van cacao en koffie betekent dit meer administratie, met controle door de NVWA.",
+      "en": "For Dutch cocoa and coffee importers this means more paperwork, checked by the NVWA."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645868-europa-treedt-vanaf-vandaag-op-tegen-ontbossing-geen-bomen-om-voor-chocola"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Broadcom leent Oracle tot 15,7 miljard voor OpenAI-chips",
+      "en": "Broadcom lends Oracle up to 15.7 billion for OpenAI chips"
+     },
+     "s": {
+      "nl": "Oracle financiert zo de aankoop van OpenAI's eerste eigen chip, Jalapeño, die het kan verhuren aan OpenAI. De rente is 5,5 procent.",
+      "en": "Oracle uses it to buy OpenAI's first own chip, Jalapeño, which it may lease to OpenAI. The rate is 5.5 percent."
+     },
+     "i": {
+      "nl": "Voor zakelijke cloudklanten laat dit zien hoe de AI-capaciteit steeds meer met leveranciersgeld wordt gebouwd.",
+      "en": "For business cloud customers it shows AI capacity is increasingly built with supplier money."
+     },
+     "src": "The Next Web",
+     "url": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips"
+    },
+    {
+     "h": {
+      "nl": "Google wil in 2027 net zoveel AI-chips laten maken als Nvidia",
+      "en": "Google aims to match Nvidia on AI chip volume in 2027"
+     },
+     "s": {
+      "nl": "Volgens Reuters verwacht Google dat chipmakers zoals TSMC volgend jaar evenveel TPU's voor Google maken als chips voor Nvidia. Meta en OpenAI willen ook TPU's.",
+      "en": "Reuters says Google expects TSMC and others to make as many TPUs for it next year as chips for Nvidia. Meta and OpenAI also want TPUs."
+     },
+     "i": {
+      "nl": "Voor bedrijven kan meer concurrentie AI-rekenkracht in de cloud goedkoper maken.",
+      "en": "For businesses, more competition could make cloud AI compute cheaper."
+     },
+     "src": "The Next Web / Reuters",
+     "url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027"
+    },
+    {
+     "h": {
+      "nl": "SpaceX en Tesla verloren tijdelijk toegang tot Claude",
+      "en": "SpaceX and Tesla briefly lost access to Claude"
+     },
+     "s": {
+      "nl": "Volgens The New York Times gebruikten SpaceX-ingenieurs Claude om Grok te trainen. Musk zegt dat het geschil snel is opgelost en de toegang is hersteld.",
+      "en": "The New York Times says SpaceX engineers used Claude to train Grok. Musk says the dispute was quickly resolved and access restored."
+     },
+     "i": {
+      "nl": "Voor bedrijven onderstreept dit het belang van heldere afspraken over data in AI-contracten.",
+      "en": "For businesses it underlines the need for clear data terms in AI contracts."
+     },
+     "src": "SRN News / Reuters",
+     "url": "https://srnnews.com/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports/"
+    },
+    {
+     "h": {
+      "nl": "Frankrijk meldt ongekende golf van cyberaanvallen met AI",
+      "en": "France reports unprecedented wave of AI cyberattacks"
+     },
+     "s": {
+      "nl": "De Franse premier zegt dat het land wordt getroffen door een ongekende toename van cyberaanvallen, waarbij AI steeds vaker wordt ingezet.",
+      "en": "The French prime minister says the country faces an unprecedented surge of cyberattacks, increasingly using AI."
+     },
+     "i": {
+      "nl": "Dat sluit aan bij de waarschuwing van het Nederlandse cybercentrum over aanvallen op banken.",
+      "en": "It matches the Dutch cyber centre's warning about attacks on banks."
+     },
+     "src": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/french-premier-says-unprecedented-cyberattack-surge-hits-country"
+    },
+    {
+     "h": {
+      "nl": "Microsoft-AI-baas Suleyman: AI kan mens eind 2027 overtreffen",
+      "en": "Microsoft AI chief: AI may surpass humans by end of 2027"
+     },
+     "s": {
+      "nl": "Mustafa Suleyman schetst een somber beeld voor volgend jaar en waarschuwt dat AI menselijke vaardigheden op veel terreinen kan inhalen.",
+      "en": "Mustafa Suleyman paints a bleak picture for next year, warning AI could overtake human skills in many areas."
+     },
+     "i": {
+      "nl": "Voor Microsoft-partners en hun klanten is dit een signaal om AI-beleid en toezicht nu te regelen.",
+      "en": "For Microsoft partners and their clients it signals to set AI policy and oversight now."
+     },
+     "src": "Mint",
+     "url": "https://www.livemint.com/technology/ai-could-surpass-human-capabilities-by-end-2027-microsoft-ai-ceo-mustafa-suleyman-warns-11798599792280.html"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Arsenal wint bij Fulham en loopt zes punten uit",
+      "en": "Arsenal win at Fulham, lead by six points"
+     },
+     "s": {
+      "nl": "Hincapié en Tzolis bezorgden Arsenal een 1-2 zege op Craven Cottage.",
+      "en": "Hincapié and Tzolis gave Arsenal a 2-1 win at Craven Cottage."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Kuwait Times / AFP",
+     "url": "https://kuwaittimes.com/article/56476/sports/arsenal-extend-premier-league-lead-man-utd-pull-clear-of-trouble/"
+    },
+    {
+     "h": {
+      "nl": "Liverpool wint met 2-5 bij Aston Villa en is weer vierde",
+      "en": "Liverpool win 5-2 at Aston Villa, back in top four"
+     },
+     "s": {
+      "nl": "Villa speelde vanaf de rust met tien man na rood voor Mings. Wirtz scoorde de vijfde.",
+      "en": "Villa played with ten men after Mings was sent off. Wirtz scored the fifth."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Kuwait Times / AFP",
+     "url": "https://kuwaittimes.com/article/56476/sports/arsenal-extend-premier-league-lead-man-utd-pull-clear-of-trouble/"
+    },
+    {
+     "h": {
+      "nl": "Chelsea wint met 0-4 bij Ipswich, United verslaat Sunderland",
+      "en": "Chelsea win 4-0 at Ipswich, United beat Sunderland"
+     },
+     "s": {
+      "nl": "Caicedo scoorde twee keer voor Chelsea. United won met 2-0 en staat nu vier punten boven de degradatiezone.",
+      "en": "Caicedo scored twice for Chelsea. United won 2-0 and are four points clear of relegation."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "The National",
+     "url": "https://thenational.co.za/sport/2026-12-31-arsenal-extend-english-premier-league-lead-as-liverpool-stun-villa-and-man-united-get-a-lift/"
+    },
+    {
+     "h": {
+      "nl": "Wattimena uitgeschakeld, geen Nederlander bij laatste acht WK darts",
+      "en": "Wattimena out, no Dutch player in darts last eight"
+     },
+     "s": {
+      "nl": "Jermaine Wattimena verloor met 4-1 van titelkandidaat Luke Humphries.",
+      "en": "Jermaine Wattimena lost 4-1 to title contender Luke Humphries."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645929-laatste-nederlander-uitgeschakeld-bij-wk-darts-wattimena-verliest-van-humphries"
+    },
+    {
+     "h": {
+      "nl": "Newcastle en Forest delen punten, Bournemouth wint bij Palace",
+      "en": "Newcastle and Forest draw, Bournemouth win at Palace"
+     },
+     "s": {
+      "nl": "Newcastle speelde 2-2 tegen Nottingham Forest. Bournemouth won met 0-2 bij Crystal Palace.",
+      "en": "Newcastle drew 2-2 with Nottingham Forest. Bournemouth won 2-0 at Crystal Palace."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "The National",
+     "url": "https://thenational.co.za/sport/2026-12-31-arsenal-extend-english-premier-league-lead-as-liverpool-stun-villa-and-man-united-get-a-lift/"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "GTA 6 naar schatting al ruim 65 miljoen keer verkocht",
+      "en": "GTA 6 estimated at over 65 million copies sold"
+     },
+     "s": {
+      "nl": "Alinea Analytics schat de omzet op PlayStation en Xbox op 5,7 miljard dollar. Take-Two heeft dit niet bevestigd.",
+      "en": "Alinea Analytics estimates 5.7 billion dollars on PlayStation and Xbox. Take-Two has not confirmed this."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "tbreak",
+     "url": "https://tbreak.com/gta-6-holiday-sales-estimate/"
+    },
+    {
+     "h": {
+      "nl": "Batman-skins verdwijnen zaterdag uit de Fortnite-winkel",
+      "en": "Batman skins leave the Fortnite shop on Saturday"
+     },
+     "s": {
+      "nl": "Batman Beyond, The Joker, Catwoman en de Batmobile uit 1989 zijn tot 2 januari te koop.",
+      "en": "Batman Beyond, The Joker, Catwoman and the 1989 Batmobile are on sale until 2 January."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Gaming Route",
+     "url": "https://gamingroute.com/fortnite-batman-skins/"
+    },
+    {
+     "h": {
+      "nl": "Makers van STALKER 2 plagen met volgend hoofdstuk",
+      "en": "STALKER 2 makers tease next chapter"
+     },
+     "s": {
+      "nl": "GSC Game World deelde een nieuwjaarsteaser, zonder naam of releasedatum.",
+      "en": "GSC Game World shared a New Year teaser, without a name or release date."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Steam",
+     "url": "https://store.steampowered.com/news/app/1643320/view/475856316619820438"
+    },
+    {
+     "h": {
+      "nl": "Street Fighter viert veertig jaar, Tifa komt naar Street Fighter 6",
+      "en": "Street Fighter turns 40, Tifa joins Street Fighter 6"
+     },
+     "s": {
+      "nl": "Het jubileum start op 1 januari. Tifa uit Final Fantasy wordt op 26 januari speelbaar.",
+      "en": "The anniversary starts on 1 January. Final Fantasy's Tifa becomes playable on 26 January."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Nintendo Life",
+     "url": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon"
+    },
+    {
+     "h": {
+      "nl": "PlayStation Plus geeft in januari Ghost of Yotei Legends",
+      "en": "PlayStation Plus offers Ghost of Yotei Legends in January"
+     },
+     "s": {
+      "nl": "Ook Kena, Party Animals en Tails of Iron 2 zijn van 5 januari tot 1 februari beschikbaar.",
+      "en": "Kena, Party Animals and Tails of Iron 2 are also available from 5 January to 1 February."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Gaming Route",
+     "url": "https://gamingroute.com/ps-plus-january-2027-games/"
+    }
+   ]
+  }
+ ]
+}
