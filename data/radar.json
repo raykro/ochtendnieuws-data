@@ -1,34 +1,14 @@
 {
  "dateIso": "2026-12-31",
- "updated": "07:00",
+ "updated": "16:58",
  "items": [
-  {
-   "nl": "<b>Vandaag</b> Laatste handelsdag van 2026, Euronext sluit vervroegd; jaarslot AEX",
-   "en": "<b>Today</b> Last trading day of 2026, Euronext closes early; AEX year-end close"
-  },
-  {
-   "nl": "<b>Vandaag</b> NIBC-spaarders nog zonder toegang; BNG Bank verwerkt weer betalingen",
-   "en": "<b>Today</b> NIBC savers still locked out; BNG Bank resumes payments"
-  },
-  {
-   "nl": "<b>Vr 1 jan</b> Nieuwe regels voor ondernemers en EU-ontbossingswet; beurzen dicht",
-   "en": "<b>Fri 1 Jan</b> New rules for entrepreneurs and EU deforestation law; markets closed"
-  },
-  {
-   "nl": "<b>Vr 1 jan</b> WK darts kwartfinales; <b>22:01</b> einde nieuwjaarsbestand Oekraïne",
-   "en": "<b>Fri 1 Jan</b> Darts Worlds quarterfinals; <b>22:01</b> Ukraine New Year truce ends"
-  },
-  {
-   "nl": "<b>Ma 4 jan</b> Beurzen na het lange weekend weer open; eerste handelsdag 2027",
-   "en": "<b>Mon 4 Jan</b> Markets reopen after long weekend; first trading day of 2027"
-  },
-  {
-   "nl": "<b>8 jan</b> Rechtszaak ondernemingsraad OK over kantoorplicht",
-   "en": "<b>8 Jan</b> OK works council court case over office mandate"
-  },
-  {
-   "nl": "<b>26-27 jan</b> Fed-rentebesluit, markt rekent op verhoging",
-   "en": "<b>26-27 Jan</b> Fed rate decision, markets expect a hike"
-  }
+  {"nl": "<b>13:51</b> Gemeenten na BNG-incident sneller aan tijdelijke rekening bij ING", "en": "<b>13:51</b> Councils get temporary ING accounts faster after BNG incident"},
+  {"nl": "<b>13:36</b> Trump tekent wet: Chinese auto's in VS verboden tot zeker 2042", "en": "<b>13:36</b> Trump signs law banning Chinese cars in US until at least 2042"},
+  {"nl": "<b>Net binnen</b> Twee keer zoveel datalekken door cyberaanvallen, vaak met AI", "en": "<b>Just in</b> Data leaks from cyberattacks doubled this year, often AI-assisted"},
+  {"nl": "<b>Vanavond</b> Jaarwisseling onder vuurwerkverbod; op ruim 60 plekken shows", "en": "<b>Tonight</b> New Year under fireworks ban; shows at over 60 locations"},
+  {"nl": "<b>Vr 1 jan</b> Nieuwe regels voor ondernemers en EU-ontbossingswet; beurzen dicht", "en": "<b>Fri 1 Jan</b> New rules for entrepreneurs and EU deforestation law; markets closed"},
+  {"nl": "<b>Vr 1 jan</b> WK darts kwartfinales; <b>22:01</b> einde nieuwjaarsbestand Oekraïne", "en": "<b>Fri 1 Jan</b> Darts Worlds quarterfinals; <b>22:01</b> Ukraine New Year truce ends"},
+  {"nl": "<b>Za 2 jan</b> Premier League: 13:30 Brighton-Man United, 16:00 Arsenal en Liverpool", "en": "<b>Sat 2 Jan</b> Premier League: 13:30 Brighton v Man United, 16:00 Arsenal and Liverpool"},
+  {"nl": "<b>Ma 4 jan</b> Beurzen na het lange weekend weer open; eerste handelsdag 2027", "en": "<b>Mon 4 Jan</b> Markets reopen after long weekend; first trading day of 2027"}
  ]
 }
