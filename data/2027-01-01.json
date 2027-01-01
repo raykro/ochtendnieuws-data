@@ -1,0 +1,546 @@
+{
+ "dateIso": "2027-01-01",
+ "updated": "07:00",
+ "sections": [
+  {
+   "id": "business",
+   "code": "BZ",
+   "title": {
+    "nl": "Business wereld",
+    "en": "Global business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Wall Street sluit 2026 af met het zwakste jaar sinds 2022",
+      "en": "Wall Street ends 2026 with its weakest year since 2022"
+     },
+     "s": {
+      "nl": "De S&P 500 won ruim 6 procent, na vier verliesdagen op rij. De Amerikaanse tienjaarsrente eindigde op 5,2 procent, het hoogste jaareinde sinds 1999.",
+      "en": "The S&P 500 gained just over 6 percent after four straight losing days. The US 10-year yield ended at 5.2 percent, the highest year-end level since 1999."
+     },
+     "i": {
+      "nl": "Beleggers op het Damrak deden het dit jaar een stuk beter dan op Wall Street.",
+      "en": "Investors in Amsterdam did far better this year than on Wall Street."
+     },
+     "src": "AP",
+     "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"
+    },
+    {
+     "h": {
+      "nl": "Olieprijs springt zeven procent omhoog door vrees voor nieuwe aanvallen op Iran",
+      "en": "Oil jumps seven percent on fears of new strikes on Iran"
+     },
+     "s": {
+      "nl": "Brent sloot het jaar boven de 90 dollar per vat en werd in 2026 bijna de helft duurder. Energie was de enige sector op Wall Street die oudejaarsdag steeg.",
+      "en": "Brent ended the year above 90 dollars a barrel, up almost half in 2026. Energy was the only Wall Street sector to rise on New Year's Eve."
+     },
+     "i": {
+      "nl": "Voor Nederlandse transportbedrijven en automobilisten dreigt brandstof in het nieuwe jaar duurder te worden.",
+      "en": "Dutch hauliers and drivers face pricier fuel in the new year."
+     },
+     "src": "Stock Titan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+     "h": {
+      "nl": "Trump legt vanaf vandaag vijftien procent heffing op geraffineerd koper",
+      "en": "Trump imposes 15 percent tariff on refined copper from today"
+     },
+     "s": {
+      "nl": "De heffing stijgt in 2028 naar 30 procent. Koper werd in New York tot 18 procent duurder; het metaal is cruciaal voor datacenters en stroomnetten.",
+      "en": "The tariff rises to 30 percent in 2028. Copper rose up to 18 percent in New York; the metal is key for data centres and power grids."
+     },
+     "i": {
+      "nl": "Dat kan de aanleg van AI-datacenters en stroomnetten wereldwijd duurder maken, ook in Europa.",
+      "en": "That could make AI data centres and grids costlier worldwide, Europe included."
+     },
+     "src": "Axios",
+     "url": "https://www.axios.com/2026/12/31/trump-tariff-copper-ai"
+    },
+    {
+     "h": {
+      "nl": "Verenigde Staten verhogen heffing op Canadese auto's naar 35 procent",
+      "en": "US raises tariff on Canadian cars to 35 percent"
+     },
+     "s": {
+      "nl": "De importheffing op auto's en onderdelen uit Canada gaat van 25 naar 35 procent. Premier Carney noemt het ongerechtvaardigd en bekijkt tegenmaatregelen.",
+      "en": "The import tariff on Canadian cars and parts rises from 25 to 35 percent. PM Carney calls it unjustified and is weighing countermeasures."
+     },
+     "i": {
+      "nl": "Het handelsconflict kan ook Europese autoleveranciers met fabrieken in Noord-Amerika raken.",
+      "en": "The dispute could also hit European suppliers with North American plants."
+     },
+     "src": "Dainik Jagran",
+     "url": "https://english.dainikjagranmpcg.com/international/world-news-roundup-new-year-2027-celebrations-trumps-canada-tariff/article-55759"
+    },
+    {
+     "h": {
+      "nl": "Zuid-Koreaanse export passeert voor het eerst duizend miljard dollar",
+      "en": "South Korean exports top one trillion dollars for the first time"
+     },
+     "s": {
+      "nl": "Gedreven door de vraag naar AI-chips steeg de export in 2026 naar schatting met twee derde. Chips waren in november voor het eerst meer dan de helft van de export.",
+      "en": "Driven by AI chip demand, exports rose an estimated two thirds in 2026. Chips made up over half of exports in November for the first time."
+     },
+     "i": {
+      "nl": "Die chipboom stuwt ook de vraag naar machines van ASML, dat onlangs een grote order van SK Hynix binnenhaalde.",
+      "en": "That boom also drives demand for ASML machines, which recently won a big SK Hynix order."
+     },
+     "src": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/economy/20261227/s-korea-reaps-benefits-of-ai-boom-in-2026-but-worries-grow-over-what-comes-next"
+    }
+   ]
+  },
+  {
+   "id": "nlbusiness",
+   "code": "NL",
+   "title": {
+    "nl": "Business NL",
+    "en": "Dutch business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Amerikaanse exportwet van kracht, ASML kan verkoop in China kwijtraken",
+      "en": "US export law takes effect, ASML may lose China sales"
+     },
+     "s": {
+      "nl": "De wet geldt vanaf vandaag. Nederland krijgt tot eind augustus om de verkoop van ASML-immersiemachines aan China zelf te stoppen, anders grijpen de VS in, tenzij China vergelijkbare machines maakt.",
+      "en": "The law applies from today. The Netherlands has until late August to halt ASML immersion tool sales to China itself, or the US steps in, unless China makes comparable tools."
+     },
+     "i": {
+      "nl": "Voor ASML en toeleveranciers in de Brainport-regio staat daarmee een belangrijke omzetbron op het spel.",
+      "en": "That puts a key revenue source at risk for ASML and its Brainport suppliers."
+     },
+     "src": "Tom's Hardware / Mark LaPedus",
+     "url": "https://marklapedus.substack.com/p/us-passes-new-chip-fab-tool-export"
+    },
+    {
+     "h": {
+      "nl": "AEX wint bijna negentien procent en verslaat Wall Street ruim",
+      "en": "AEX gains almost 19 percent, easily beating Wall Street"
+     },
+     "s": {
+      "nl": "De hoofdindex sloot oudejaarsdag op 1146,85 punten, net onder het record. Beleggers haalden geld weg uit de VS en kozen vaker voor Europa.",
+      "en": "The index closed New Year's Eve at 1,146.85, just below its record. Investors moved money from the US to Europe."
+     },
+     "i": {
+      "nl": "Voor Nederlandse particuliere beleggers, die vaak op de eigen beurs handelen, was 2026 een uitzonderlijk goed jaar.",
+      "en": "For Dutch retail investors, who often trade at home, 2026 was an exceptional year."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645998-aex-sluit-opvallend-sterk-beursjaar-af-net-geen-recordstand"
+    },
+    {
+     "h": {
+      "nl": "ASN Bank neemt tijdelijk geen nieuwe klanten aan door cyberdreiging",
+      "en": "ASN Bank pauses new customers over cyber threat"
+     },
+     "s": {
+      "nl": "Hackers richten zich op systemen waarmee banken nieuwe klanten registreren, mogelijk met hulp van AI. DNB ziet geen bredere verstoring van het betalingsverkeer.",
+      "en": "Hackers are targeting bank onboarding systems, possibly using AI. DNB sees no wider disruption to payments."
+     },
+     "i": {
+      "nl": "Voor ondernemers en consumenten blijven betalingen werken, maar een rekening openen kan bij sommige banken even niet.",
+      "en": "Payments keep working, but opening an account at some banks is paused."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/31/asn-bank-suspends-new-account-applications-amid-cybercrime-threat"
+    },
+    {
+     "h": {
+      "nl": "ABP en tientallen andere fondsen stappen over op het nieuwe pensioenstelsel",
+      "en": "ABP and dozens of funds switch to the new pension system"
+     },
+     "s": {
+      "nl": "ABP, met bijna drie miljoen deelnemers, gaat naar een premieregeling waarin het pensioen meer afhangt van beleggingsresultaten. Dit jaar stappen ruim zestig fondsen over.",
+      "en": "ABP, with nearly three million members, moves to a contribution scheme tied more to investment returns. Over sixty funds switch this year."
+     },
+     "i": {
+      "nl": "Bij ABP wordt de pensioenpremie voortaan elke maand opnieuw berekend op basis van het salaris.",
+      "en": "At ABP, contributions will now be recalculated monthly based on salary."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/l/2592452"
+    },
+    {
+     "h": {
+      "nl": "Kwart meer Nederlanders stapt over naar een andere zorgverzekeraar",
+      "en": "A quarter more Dutch switch health insurer"
+     },
+     "s": {
+      "nl": "Alle 61 basispolissen zijn in 2027 duurder, gemiddeld bijna vijftien euro per maand. Het verschil tussen de goedkoopste en duurste polis loopt op tot 649 euro per jaar.",
+      "en": "All 61 basic policies cost more in 2027, nearly 15 euros a month on average. The gap between cheapest and dearest is up to 649 euros a year."
+     },
+     "i": {
+      "nl": "Voor huishoudens kan kritisch vergelijken dus honderden euro's per jaar schelen.",
+      "en": "For households, comparing can save hundreds of euros a year."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2026/12/31/25-dutch-apply-switch-health-insurance-policies-amid-rising-prices"
+    }
+   ]
+  },
+  {
+   "id": "wereld",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Eerste jaarwisseling met vuurwerkverbod toch onrustig, dode in Oldenzaal",
+      "en": "First New Year under fireworks ban still unruly, one dead in Oldenzaal"
+     },
+     "s": {
+      "nl": "In Oldenzaal kwam een man om bij een vuurwerkincident. Culemborg kondigde een noodbevel af en onder meer in Den Haag, Delft en Rotterdam werden relschoppers aangehouden.",
+      "en": "A man died in a fireworks incident in Oldenzaal. Culemborg declared an emergency order and rioters were arrested in The Hague, Delft and Rotterdam."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/liveblog/2645965-2027-komt-in-zicht-noodbevel-culemborg-dode-in-oldenzaal"
+    },
+    {
+     "h": {
+      "nl": "Iran heeft volgens Amerikaanse inlichtingen groot deel van zijn raketten over",
+      "en": "Iran kept most of its missiles, US intelligence says"
+     },
+     "s": {
+      "nl": "Volgens The Washington Post behield Iran ruim 70 procent van zijn raketvoorraad. Trump beraadt zich op nieuwe aanvallen en Teheran ontvangt zondag ministers uit onder meer Saudi-Arabië en Turkije.",
+      "en": "Per The Washington Post, Iran kept over 70 percent of its missiles. Trump weighs new strikes, and Tehran hosts ministers from Saudi Arabia and Turkey on Sunday."
+     },
+     "i": {
+      "nl": "Aanhoudende spanning houdt de olieprijs hoog, wat Nederlandse bedrijven en huishoudens direct voelen.",
+      "en": "Ongoing tension keeps oil high, felt directly by Dutch firms and households."
+     },
+     "src": "Iran International",
+     "url": "https://www.iranintl.com/en/202612306369"
+    },
+    {
+     "h": {
+      "nl": "Nieuwjaarsbestand in Oekraïne loopt vanavond af",
+      "en": "Ukraine New Year truce ends tonight"
+     },
+     "s": {
+      "nl": "De wapenstilstand van 48 uur stopte de grote langeafstandsaanvallen. Moskou en Kyiv beschuldigen elkaar wel van duizenden schendingen.",
+      "en": "The 48-hour truce halted major long-range strikes. Moscow and Kyiv accuse each other of thousands of violations."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Anadolu",
+     "url": "https://aa.com.tr/en/russia-ukraine-war/new-years-ceasefire-between-russia-ukraine-goes-into-effect/4176306"
+    },
+    {
+     "h": {
+      "nl": "Litouwen neemt het EU-voorzitterschap over met focus op veiligheid",
+      "en": "Lithuania takes EU presidency with focus on security"
+     },
+     "s": {
+      "nl": "Tot juli leidt Litouwen de Europese ministerraad. Prioriteiten zijn defensie, steun aan Oekraïne en diens toetreding tot de EU.",
+      "en": "Lithuania chairs the EU Council until July. Priorities are defence, support for Ukraine and its EU accession."
+     },
+     "i": {
+      "nl": "Nederland krijgt daarmee ook met Litouwen te maken bij de onderhandelingen over de nieuwe EU-begroting.",
+      "en": "The Netherlands will deal with Lithuania in talks on the new EU budget."
+     },
+     "src": "LRT",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+    },
+    {
+     "h": {
+      "nl": "Wereld verwelkomt 2027 met vuurwerk en wensen voor vrede",
+      "en": "World welcomes 2027 with fireworks and hopes for peace"
+     },
+     "s": {
+      "nl": "Kiribati was als eerste aan de beurt, daarna Nieuw-Zeeland en Australië. In Sydney ging ruim negen ton vuurwerk de lucht in.",
+      "en": "Kiribati went first, followed by New Zealand and Australia. Sydney launched over nine tonnes of fireworks."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Microsoft sluit wisselvallig AI-jaar af met sterke cloudgroei",
+      "en": "Microsoft ends volatile AI year with strong cloud growth"
+     },
+     "s": {
+      "nl": "Azure groeide in het septemberkwartaal met 48 procent en betaalde Copilot-licenties verdubbelden tot ruim 30 miljoen. Het aandeel staat wel zo'n 17 procent onder de top.",
+      "en": "Azure grew 48 percent in the September quarter and paid Copilot seats doubled to over 30 million. The stock is about 17 percent below its peak."
+     },
+     "i": {
+      "nl": "Voor Microsoft-partners en hun mkb-klanten ligt er nog veel ruimte: slechts 7 procent van de zakelijke gebruikers betaalt voor Copilot.",
+      "en": "For Microsoft partners and SME clients there is room: only 7 percent of business users pay for Copilot."
+     },
+     "src": "GeekWire",
+     "url": "https://www.geekwire.com/2026/the-year-in-microsoft-a-357b-plunge-a-wild-rebound-political-clashes-and-buyouts-for-thousands/"
+    },
+    {
+     "h": {
+      "nl": "Nvidia gaat 2027 in met een kwart koersverlies",
+      "en": "Nvidia enters 2027 down a quarter"
+     },
+     "s": {
+      "nl": "Ondanks sterke omzetgroei drukten bestuursproblemen en een lagere kredietscore op het aandeel. Vanaf vandaag mag Nvidia zijn krachtigste chips niet aan China leveren.",
+      "en": "Despite strong revenue growth, governance issues and a credit downgrade weighed on the stock. From today Nvidia may not sell its top chips to China."
+     },
+     "i": {
+      "nl": "Voor Nederlandse beleggers in techfondsen was de chipgigant dit jaar geen winnaar.",
+      "en": "For Dutch tech fund investors, the chip giant was no winner this year."
+     },
+     "src": "FinanceFeeds",
+     "url": "https://financefeeds.com/nvidia-stock-heads-into-2027-down-25/"
+    },
+    {
+     "h": {
+      "nl": "Anthropic stopt na ophef met verzamelen van apparaatgegevens in Claude-apps",
+      "en": "Anthropic halts device data collection in Claude apps after outcry"
+     },
+     "s": {
+      "nl": "Een fraudetest verzamelde bij minder dan 10 procent van de consumentenaccounts onder meer hardware- en VPN-gegevens. Anthropic verwijdert de data en belooft meer transparantie.",
+      "en": "A fraud test collected hardware and VPN data from under 10 percent of consumer accounts. Anthropic is deleting the data and promises more transparency."
+     },
+     "i": {
+      "nl": "Zakelijke accounts vielen erbuiten, maar een privéaccount op een werklaptop kan wel zijn meegenomen.",
+      "en": "Business accounts were excluded, but a personal account on a work laptop may be affected."
+     },
+     "src": "Neowin",
+     "url": "https://www.neowin.net/news/claude-android-and-ios-apps-were-collecting-data-too-anthropic-admits/"
+    },
+    {
+     "h": {
+      "nl": "Tweede bedrijf mag datacenters in de ruimte bouwen",
+      "en": "Second company cleared to build data centres in space"
+     },
+     "s": {
+      "nl": "Toezichthouder FCC geeft start-up Starcloud toestemming voor tot 88.000 datacenters in een baan om de aarde. SpaceX kreeg vorige maand al groen licht.",
+      "en": "The FCC licensed startup Starcloud for up to 88,000 orbital data centres. SpaceX was cleared last month."
+     },
+     "i": {
+      "nl": "Het laat zien hoe groot de honger naar rekenkracht is, nu datacenters op land op verzet stuiten, ook in Nederland.",
+      "en": "It shows the hunger for compute as land-based data centres face opposition, also in the Netherlands."
+     },
+     "src": "ANP / Welingelichte Kringen",
+     "url": "https://www.welingelichtekringen.nl/economie/na-spacex-mag-nog-een-bedrijf-datacenters-naar-ruimte-brengen"
+    },
+    {
+     "h": {
+      "nl": "Gamestudio houdt vast aan generatieve AI ondanks boycot",
+      "en": "Game studio sticks with generative AI despite boycott"
+     },
+     "s": {
+      "nl": "Na een AI-vermelding op Steam zakte de beoordeling van Marbles on Stream naar 11 procent positief. De studio zegt AI nodig te hebben als klein team.",
+      "en": "After an AI disclosure on Steam, Marbles on Stream's rating fell to 11 percent positive. The studio says it needs AI as a small team."
+     },
+     "i": {
+      "nl": "Het toont hoe gevoelig klanten op AI-gebruik reageren, iets waar ook Nederlandse ondernemers rekening mee moeten houden.",
+      "en": "It shows how sensitive customers are to AI use, worth noting for Dutch businesses too."
+     },
+     "src": "GamesHub",
+     "url": "https://www.gameshub.com/news/article/marbles-on-stream-ai-backlash-dev-refuses-backdown-2950541/"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Transferperiode in de Premier League gaat vandaag open",
+      "en": "Premier League transfer window opens today"
+     },
+     "s": {
+      "nl": "Clubs kunnen tot 1 februari spelers halen. Koploper Arsenal zoekt een linksbuiten, Chelsea vooral een centrale verdediger.",
+      "en": "Clubs can sign players until 1 February. Leaders Arsenal want a left winger, Chelsea mainly a centre-back."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-do-in-2027-january-window"
+    },
+    {
+     "h": {
+      "nl": "Littler speelt vandaag kwartfinale op het WK darts tegen Cross",
+      "en": "Littler faces Cross in darts world quarter-final today"
+     },
+     "s": {
+      "nl": "Cross won in de laatste zestien van Beau Greaves, de eerste vrouw die zo ver kwam. Er doen geen Nederlanders meer mee.",
+      "en": "Cross beat Beau Greaves, the first woman to reach the last 16. No Dutch players remain."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Sporting Life",
+     "url": "https://sportinglife.com/darts/news/it-wasnt-to-be-but-a-last-16-at-the-world-championship-was-massive-for-me-beau-greaves-takes-positive-after-history-making-run-ends/236322"
+    },
+    {
+     "h": {
+      "nl": "Van der Poel treft Van Aert vandaag in onverwachte veldrit",
+      "en": "Van der Poel meets Van Aert in surprise cyclocross today"
+     },
+     "s": {
+      "nl": "Mathieu van der Poel voegde op het laatste moment een nieuwjaarscross aan zijn programma toe.",
+      "en": "Mathieu van der Poel added a New Year's Day race at the last minute."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645985-van-der-poel-voegt-plots-veldrit-toe-aan-programma-en-treft-van-aert-op-nieuwjaarsdag"
+    },
+    {
+     "h": {
+      "nl": "Maatoug wint de Sylvestercross in Soest",
+      "en": "Maatoug wins Sylvestercross in Soest"
+     },
+     "s": {
+      "nl": "De Nederlands kampioene was op oudejaarsdag de beste in de traditionele cross.",
+      "en": "The Dutch champion won the traditional New Year's Eve race."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2646002-nederlands-kampioene-maatoug-wint-sylvestercross-in-soest"
+    },
+    {
+     "h": {
+      "nl": "Strøm wint tweede wedstrijd van het Vierschansentoernooi voor vrouwen",
+      "en": "Strøm wins second women's Four Hills event"
+     },
+     "s": {
+      "nl": "Prevc blijft leider in het klassement.",
+      "en": "Prevc keeps the overall lead."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2646014-strom-wint-tweede-wedstrijd-vierschansentournee-prevc-leidster-in-klassement"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Avengers: Doomsday nadert 1,6 miljard dollar",
+      "en": "Avengers: Doomsday nears 1.6 billion dollars"
+     },
+     "s": {
+      "nl": "De Marvel-film blijft na de kerstdrukte doorstijgen en hoort al bij de best bezochte films ooit.",
+      "en": "The Marvel film keeps climbing after Christmas and is already among the biggest films ever."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ComicBasics",
+     "url": "https://www.comicbasics.com/avengers-doomsday-box-office-keeps-climbing-even-after-the-christmas-rush/"
+    },
+    {
+     "h": {
+      "nl": "Netflix brengt in januari nieuw seizoen 3 Body Problem",
+      "en": "Netflix brings new 3 Body Problem season in January"
+     },
+     "s": {
+      "nl": "Het tweede seizoen verschijnt op 14 januari, Ginny & Georgia volgt op 27 januari.",
+      "en": "Season two lands 14 January, Ginny & Georgia follows on 27 January."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/what-to-watch/8-biggest-series-coming-to-netflix-in-january-2027/"
+    },
+    {
+     "h": {
+      "nl": "Stemmen voor Team of the Year in EA FC 27 sluit 8 januari",
+      "en": "EA FC 27 Team of the Year voting closes 8 January"
+     },
+     "s": {
+      "nl": "Genomineerd zijn onder anderen Van Dijk, Haaland en Salah. De kaarten worden half januari verwacht.",
+      "en": "Nominees include Van Dijk, Haaland and Salah. Cards are expected mid-January."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Hotspawn",
+     "url": "https://www.hotspawn.com/ea-fc-27/news/fc-27-team-of-the-year"
+    },
+    {
+     "h": {
+      "nl": "Fans brengen Killzone 3 onofficieel naar de pc",
+      "en": "Fans bring Killzone 3 to PC unofficially"
+     },
+     "s": {
+      "nl": "De PlayStation 3-shooter van het Amsterdamse Guerrilla draait nu native op Windows, zonder emulator.",
+      "en": "The PS3 shooter by Amsterdam's Guerrilla now runs natively on Windows, no emulator."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "GamesHub",
+     "url": "https://www.gameshub.com/news/article/killzone-3-unofficial-pc-port-k3xpc-2950825/"
+    },
+    {
+     "h": {
+      "nl": "Xbox brengt speciale controller voor Chinees Nieuwjaar",
+      "en": "Xbox unveils Lunar New Year controller"
+     },
+     "s": {
+      "nl": "De rood-gouden controller verschijnt op 26 januari en kost 80 dollar.",
+      "en": "The red and gold controller launches 26 January for 80 dollars."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "GamesHub",
+     "url": "https://www.gameshub.com/news/article/xbox-lunar-new-year-special-edition-controller-price-pre-orders-2950538/"
+    }
+   ]
+  }
+ ]
+}

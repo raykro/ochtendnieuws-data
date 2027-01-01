@@ -1,14 +1,34 @@
 {
- "dateIso": "2026-12-31",
- "updated": "16:54",
+ "dateIso": "2027-01-01",
+ "updated": "07:00",
  "items": [
-  {"nl": "<b>13:51</b> Gemeenten na BNG-incident sneller aan tijdelijke rekening bij ING", "en": "<b>13:51</b> Councils get temporary ING accounts faster after BNG incident"},
-  {"nl": "<b>13:36</b> Trump tekent wet: Chinese auto's in VS verboden tot zeker 2042", "en": "<b>13:36</b> Trump signs law banning Chinese cars in US until at least 2042"},
-  {"nl": "<b>Net binnen</b> Twee keer zoveel datalekken door cyberaanvallen, vaak met AI", "en": "<b>Just in</b> Data leaks from cyberattacks doubled this year, often AI-assisted"},
-  {"nl": "<b>Vanavond</b> Jaarwisseling onder vuurwerkverbod; op ruim 60 plekken shows", "en": "<b>Tonight</b> New Year under fireworks ban; shows at over 60 locations"},
-  {"nl": "<b>Vr 1 jan</b> Nieuwe regels voor ondernemers en EU-ontbossingswet; beurzen dicht", "en": "<b>Fri 1 Jan</b> New rules for entrepreneurs and EU deforestation law; markets closed"},
-  {"nl": "<b>Vr 1 jan</b> WK darts kwartfinales; <b>22:01</b> einde nieuwjaarsbestand Oekraïne", "en": "<b>Fri 1 Jan</b> Darts Worlds quarterfinals; <b>22:01</b> Ukraine New Year truce ends"},
-  {"nl": "<b>Za 2 jan</b> Premier League: 13:30 Brighton-Man United, 16:00 Arsenal en Liverpool", "en": "<b>Sat 2 Jan</b> Premier League: 13:30 Brighton v Man United, 16:00 Arsenal and Liverpool"},
-  {"nl": "<b>Ma 4 jan</b> Beurzen na het lange weekend weer open; eerste handelsdag 2027", "en": "<b>Mon 4 Jan</b> Markets reopen after long weekend; first trading day of 2027"}
+  {
+   "nl": "<b>Vandaag</b> Amerikaanse exportwet voor chips en koperheffing van kracht; ABP naar nieuw pensioenstelsel; beurzen dicht",
+   "en": "<b>Today</b> US chip export law and copper tariff take effect; ABP moves to new pension system; markets closed"
+  },
+  {
+   "nl": "<b>Vandaag</b> WK darts kwartfinales met Littler tegen Cross; transferperiode Premier League open",
+   "en": "<b>Today</b> Darts Worlds quarterfinals incl. Littler v Cross; Premier League window opens"
+  },
+  {
+   "nl": "<b>22:01</b> Einde nieuwjaarsbestand Oekraïne en Rusland",
+   "en": "<b>22:01</b> Ukraine-Russia New Year truce ends"
+  },
+  {
+   "nl": "<b>Za 2 jan</b> Premier League: 13:30 Brighton-Man United, 16:00 Arsenal en Liverpool",
+   "en": "<b>Sat 2 Jan</b> Premier League: 13:30 Brighton v Man United, 16:00 Arsenal and Liverpool"
+  },
+  {
+   "nl": "<b>Zo 3 jan</b> Iran ontvangt ministers uit Saudi-Arabië, Turkije, Qatar, Pakistan en Egypte",
+   "en": "<b>Sun 3 Jan</b> Iran hosts ministers from Saudi Arabia, Turkey, Qatar, Pakistan and Egypt"
+  },
+  {
+   "nl": "<b>Ma 4 jan</b> Eerste handelsdag van 2027; <b>di 5 jan</b> ISM-industriecijfer VS",
+   "en": "<b>Mon 4 Jan</b> First trading day of 2027; <b>Tue 5 Jan</b> US ISM manufacturing"
+  },
+  {
+   "nl": "<b>Vr 8 jan</b> Amerikaans banenrapport; deze week ook inflatie eurozone",
+   "en": "<b>Fri 8 Jan</b> US jobs report; eurozone inflation also this week"
+  }
  ]
 }
