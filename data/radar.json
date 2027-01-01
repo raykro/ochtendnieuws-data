@@ -1,34 +1,10 @@
-{
- "dateIso": "2027-01-01",
- "updated": "07:00",
- "items": [
-  {
-   "nl": "<b>Vandaag</b> Amerikaanse exportwet voor chips en koperheffing van kracht; ABP naar nieuw pensioenstelsel; beurzen dicht",
-   "en": "<b>Today</b> US chip export law and copper tariff take effect; ABP moves to new pension system; markets closed"
-  },
-  {
-   "nl": "<b>Vandaag</b> WK darts kwartfinales met Littler tegen Cross; transferperiode Premier League open",
-   "en": "<b>Today</b> Darts Worlds quarterfinals incl. Littler v Cross; Premier League window opens"
-  },
-  {
-   "nl": "<b>22:01</b> Einde nieuwjaarsbestand Oekraïne en Rusland",
-   "en": "<b>22:01</b> Ukraine-Russia New Year truce ends"
-  },
-  {
-   "nl": "<b>Za 2 jan</b> Premier League: 13:30 Brighton-Man United, 16:00 Arsenal en Liverpool",
-   "en": "<b>Sat 2 Jan</b> Premier League: 13:30 Brighton v Man United, 16:00 Arsenal and Liverpool"
-  },
-  {
-   "nl": "<b>Zo 3 jan</b> Iran ontvangt ministers uit Saudi-Arabië, Turkije, Qatar, Pakistan en Egypte",
-   "en": "<b>Sun 3 Jan</b> Iran hosts ministers from Saudi Arabia, Turkey, Qatar, Pakistan and Egypt"
-  },
-  {
-   "nl": "<b>Ma 4 jan</b> Eerste handelsdag van 2027; <b>di 5 jan</b> ISM-industriecijfer VS",
-   "en": "<b>Mon 4 Jan</b> First trading day of 2027; <b>Tue 5 Jan</b> US ISM manufacturing"
-  },
-  {
-   "nl": "<b>Vr 8 jan</b> Amerikaans banenrapport; deze week ook inflatie eurozone",
-   "en": "<b>Fri 8 Jan</b> US jobs report; eurozone inflation also this week"
-  }
- ]
-}
+{"dateIso":"2027-01-01","updated":"16:54","items":[
+{"nl":"<b>Net binnen</b> Zes doden in Oekraïne ondanks bestand, beide kanten melden duizenden schendingen","en":"<b>Just in</b> Six killed in Ukraine despite truce, both sides claim thousands of violations"},
+{"nl":"<b>Net binnen</b> Bank NIBC haalt website offline na aanhoudende cyberactiviteit","en":"<b>Just in</b> NIBC bank takes website offline after persistent cyber activity"},
+{"nl":"<b>Net binnen</b> Snap betaalt Amerikaanse staten 350 miljoen dollar om claims over verslaving","en":"<b>Just in</b> Snap to pay US states 350 million dollars over addiction claims"},
+{"nl":"<b>Vanavond</b> WK darts kwartfinales: Humphries tegen Gilding, daarna Littler tegen Cross","en":"<b>Tonight</b> Darts Worlds quarterfinals: Humphries v Gilding, then Littler v Cross"},
+{"nl":"<b>21:00</b> Premier League: Leeds United tegen Everton","en":"<b>21:00</b> Premier League: Leeds United v Everton"},
+{"nl":"<b>22:00</b> Einde nieuwjaarsbestand Oekraïne en Rusland, volgend bestand 6 tot 8 januari","en":"<b>22:00</b> Ukraine-Russia New Year truce ends, next truce 6 to 8 January"},
+{"nl":"<b>Za 2 jan</b> Premier League: 13:30 Brighton-Man United, 16:00 Arsenal-Ipswich en Liverpool-Coventry, 18:30 Bournemouth-Villa","en":"<b>Sat 2 Jan</b> Premier League: 13:30 Brighton v Man United, 16:00 Arsenal v Ipswich and Liverpool v Coventry, 18:30 Bournemouth v Villa"},
+{"nl":"<b>Zo 3 jan</b> Iran ontvangt ministers uit Saudi-Arabië, Turkije, Qatar, Pakistan en Egypte","en":"<b>Sun 3 Jan</b> Iran hosts ministers from Saudi Arabia, Turkey, Qatar, Pakistan and Egypt"}
+]}
