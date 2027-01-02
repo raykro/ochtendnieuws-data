@@ -1,0 +1,546 @@
+{
+ "dateIso": "2027-01-02",
+ "updated": "07:00",
+ "sections": [
+  {
+   "id": "business",
+   "code": "BZ",
+   "title": {
+    "nl": "Business wereld",
+    "en": "Global business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Olie stijgt verder na nieuwe aanvallen op Iran",
+      "en": "Oil climbs further after new strikes on Iran"
+     },
+     "s": {
+      "nl": "In weekendhandel steeg Amerikaanse olie bijna acht procent. Brent sloot 2026 al op ruim 90 dollar, het grootste jaarlijkse plus sinds 2021.",
+      "en": "US crude jumped almost 8% in weekend trading. Brent already ended 2026 above 90 dollars, its biggest annual gain since 2021."
+     },
+     "i": {
+      "nl": "Voor Nederlandse automobilisten en bedrijven dreigen brandstof en energie opnieuw duurder te worden.",
+      "en": "Dutch drivers and businesses face the risk of pricier fuel and energy again."
+     },
+     "src": "Reuters / Business Recorder",
+     "url": "https://www.brecorder.com/news/40456446/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices"
+    },
+    {
+     "h": {
+      "nl": "Emirates stopt check-in in Dubai, luchtruim in regio dicht",
+      "en": "Emirates halts Dubai check-in as regional airspace closes"
+     },
+     "s": {
+      "nl": "Iran, Israël, Irak en Syrië sloten hun luchtruim. Emirates schortte de check-in voor alle vluchten vanuit Dubai op.",
+      "en": "Iran, Israel, Iraq and Syria closed their airspace. Emirates suspended check-in for all flights out of Dubai."
+     },
+     "i": {
+      "nl": "Reizigers via Dubai en Doha vanaf Schiphol moeten rekening houden met vertraging of annulering.",
+      "en": "Travellers from Schiphol via Dubai and Doha should expect delays or cancellations."
+     },
+     "src": "Business Today",
+     "url": "https://www.businesstoday.in/world/story/us-israel-strikes-iran-4-countries-close-airspace-emirates-air-india-indigo-issue-advisories-576795-2027-01-02"
+    },
+    {
+     "h": {
+      "nl": "Golf van cyberaanvallen dwingt banken in Europa en Azië tot maatregelen",
+      "en": "Wave of cyberattacks forces banks in Europe and Asia to act"
+     },
+     "s": {
+      "nl": "Italiaanse banken zijn via dienstverlener CSE tot maandag offline. Chinese grootbanken voeren handmatige controles op betalingen weer in.",
+      "en": "Italian banks served by CSE are offline until Monday. China's biggest banks are reinstating manual checks on payments."
+     },
+     "i": {
+      "nl": "Het laat zien dat de problemen bij Nederlandse banken deel zijn van een bredere, internationale aanvalsgolf.",
+      "en": "It shows the problems at Dutch banks are part of a wider, international wave of attacks."
+     },
+     "src": "Reuters / BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/"
+    },
+    {
+     "h": {
+      "nl": "Fusies en overnames bereiken recordjaar van 5.200 miljard dollar",
+      "en": "Mergers and acquisitions hit a record 5.2 trillion dollars"
+     },
+     "s": {
+      "nl": "De dealwaarde steeg vijftien procent, gedreven door megadeals zoals SpaceX en xAI. Bankiers verwachten dat de golf in 2027 doorgaat.",
+      "en": "Deal value rose 15%, driven by megadeals such as SpaceX and xAI. Bankers expect the wave to continue in 2027."
+     },
+     "i": {
+      "nl": "Voor Nederlandse beursfondsen en techbedrijven blijft de kans op overnamebiedingen dus groot.",
+      "en": "For Dutch listed and tech companies, the chance of takeover bids remains high."
+     },
+     "src": "Reuters / The Daily Record",
+     "url": "https://thedailyrecord.com/2026/12/31/megadeals-mergers-acquisitions-2027"
+    },
+    {
+     "h": {
+      "nl": "Beurzen dicht, beleggers moeten tot zondagavond wachten op reactie",
+      "en": "Markets shut, investors must wait until Sunday evening to react"
+     },
+     "s": {
+      "nl": "De aanvallen begonnen toen de markten dicht waren. Goud sloot het jaar hoger, bitcoin zakte tijdens de feestdagen onder 47.000 dollar.",
+      "en": "The strikes began while markets were closed. Gold ended the year higher, bitcoin slid below 47,000 dollars over the holiday."
+     },
+     "i": {
+      "nl": "Maandag opent ook het Damrak, waar energie- en defensiefondsen in de schijnwerpers staan.",
+      "en": "Amsterdam reopens on Monday, with energy and defence stocks in focus."
+     },
+     "src": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/the-nightcap-january-1-2027"
+    }
+   ]
+  },
+  {
+   "id": "nlbusiness",
+   "code": "NL",
+   "title": {
+    "nl": "Business NL",
+    "en": "Dutch business"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Storing bij BNG Bank duurt zeker tot maandag, bank doet aangifte",
+      "en": "BNG Bank outage lasts until at least Monday, bank files police report"
+     },
+     "s": {
+      "nl": "Klanten kunnen nog steeds geen nieuwe betalingen doen. BNG bedient 95 procent van de gemeenten, die voor uitkeringen nu snel een ING-rekening kunnen openen.",
+      "en": "Clients still cannot make new payments. BNG serves 95% of municipalities, which can now quickly open an ING account for benefit payments."
+     },
+     "i": {
+      "nl": "Voor mensen met een uitkering en voor leveranciers van gemeenten kan geld dus later binnenkomen.",
+      "en": "Benefit recipients and suppliers to municipalities may be paid late."
+     },
+     "src": "NOS",
+     "url": "https://nos.nl/artikel/2645994-verstoringen-bij-bng-houden-zeker-tot-maandag-aan-bank-doet-aangifte"
+    },
+    {
+     "h": {
+      "nl": "Hack bij Ubeeo treft sollicitanten van Albert Heijn, Odido en KVK",
+      "en": "Ubeeo hack hits applicants of Albert Heijn, Odido and KVK"
+     },
+     "s": {
+      "nl": "Het Rotterdamse recruitmentplatform werd gehackt. Bij Albert Heijn gaat het mogelijk om tienduizenden sollicitanten en franchisemedewerkers.",
+      "en": "The Rotterdam recruitment platform was hacked. At Albert Heijn tens of thousands of applicants and franchise staff may be affected."
+     },
+     "i": {
+      "nl": "Werkgevers die externe HR-software gebruiken, doen er goed aan hun leveranciers kritisch te controleren.",
+      "en": "Employers using external HR software would do well to scrutinise their suppliers."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2027/01/01/shinyhunters-claims-recruitment-platform-hack-affecting-thousands-dutch-applicants"
+    },
+    {
+     "h": {
+      "nl": "ASML krijgt order van ruim zes miljard euro van SK Hynix",
+      "en": "ASML lands order of over six billion euros from SK Hynix"
+     },
+     "s": {
+      "nl": "De Zuid-Koreaanse chipmaker bestelt DUV-machines, te leveren tot eind 2028. Dat dempt de klap van de nieuwe Amerikaanse exportwet voor China.",
+      "en": "The South Korean chipmaker is ordering DUV machines for delivery through 2028, cushioning the blow of the new US export law on China."
+     },
+     "i": {
+      "nl": "Voor de Brainport-regio en toeleveranciers betekent dit extra zekerheid over werk in de komende jaren.",
+      "en": "For the Brainport region and suppliers this means more certainty about work in the coming years."
+     },
+     "src": "TheStreet",
+     "url": "https://thestreet.com/technology/asml-sk-hynix-order-congress-china"
+    },
+    {
+     "h": {
+      "nl": "Adyen en Prosus grootste verliezers van de AEX in 2026",
+      "en": "Adyen and Prosus were the AEX's biggest losers in 2026"
+     },
+     "s": {
+      "nl": "Adyen verloor ruim 38 procent en Prosus meer dan een derde. DSM-Firmenich was de grote winnaar met een plus van 74 procent.",
+      "en": "Adyen lost over 38% and Prosus more than a third. DSM-Firmenich was the big winner, up 74%."
+     },
+     "i": {
+      "nl": "Voor beleggers laat dit zien hoe groot de verschillen binnen een sterke AEX waren.",
+      "en": "For investors it shows how wide the gaps were within a strong AEX."
+     },
+     "src": "De Belegger",
+     "url": "https://www.debelegger.nl/post/de-aex-won-in-2026-ruim-20-maar-de-koers-van-adyen-en-prosus-zakte-met-meer-dan"
+    },
+    {
+     "h": {
+      "nl": "Euro 25 jaar: meer welvaart, maar prijzen ruim zeventig procent hoger",
+      "en": "Euro at 25: more prosperity, but prices over 70% higher"
+     },
+     "s": {
+      "nl": "Volgens het CBS heeft de euro handel en welvaart geholpen, al is het precieze effect lastig te meten. Het bbp per inwoner ligt rond 65.000 euro.",
+      "en": "Statistics Netherlands says the euro has helped trade and prosperity, though the exact effect is hard to measure. GDP per capita is about 65,000 euros."
+     },
+     "i": {
+      "nl": "Voor exporteurs blijft het ontbreken van wisselkoersrisico binnen Europa een groot voordeel.",
+      "en": "For exporters, the absence of currency risk within Europe remains a major advantage."
+     },
+     "src": "NL Times",
+     "url": "https://nltimes.nl/2027/01/01/netherlands-sees-greater-prosperity-25-years-euro-benefits-hard-measure"
+    }
+   ]
+  },
+  {
+   "id": "wereld",
+   "code": "WR",
+   "title": {
+    "nl": "Wereld",
+    "en": "World"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Verenigde Staten en Israël hervatten aanvallen op Iran",
+      "en": "United States and Israel resume strikes on Iran"
+     },
+     "s": {
+      "nl": "Er waren explosies in onder meer Teheran en Mashhad. Trump schat de kans op vijftig procent dat opperste leider Mojtaba Khamenei is gedood.",
+      "en": "Explosions hit Tehran, Mashhad and other cities. Trump puts the chance that Supreme Leader Mojtaba Khamenei was killed at fifty percent."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+    },
+    {
+     "h": {
+      "nl": "Iran vuurt raketten af op Israël en Amerikaanse bases",
+      "en": "Iran fires missiles at Israel and US bases"
+     },
+     "s": {
+      "nl": "Saudi-Arabië onderschepte vijf raketten richting een luchtmachtbasis. Ook boven Jeruzalem en Jordanië werden raketten onderschept.",
+      "en": "Saudi Arabia intercepted five missiles aimed at an air base. Missiles were also intercepted over Jerusalem and Jordan."
+     },
+     "i": {
+      "nl": "Nederlanders in de regio wordt aangeraden de reisadviezen van Buitenlandse Zaken goed te volgen.",
+      "en": "Dutch nationals in the region are advised to follow the foreign ministry's travel advice closely."
+     },
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+    },
+    {
+     "h": {
+      "nl": "Democraten in Congres willen oorlog met bindende wet stoppen",
+      "en": "Democrats in Congress want to end the war with binding legislation"
+     },
+     "s": {
+      "nl": "Jeffries en Schumer willen volgende week een wet aannemen. Voor een afzetting van Trump zijn 67 senatoren nodig.",
+      "en": "Jeffries and Schumer aim to pass a law next week. Removing Trump from office would need 67 senators."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+    },
+    {
+     "h": {
+      "nl": "Bestand in Oekraïne voorbij, direct luchtalarm",
+      "en": "Ukraine truce over, air raid alerts follow immediately"
+     },
+     "s": {
+      "nl": "Kort na het einde van het bestand volgden waarschuwingen voor ballistische raketten en drones. Het volgende bestand geldt rond de orthodoxe kerst.",
+      "en": "Shortly after the truce ended came warnings of ballistic missiles and drones. The next truce covers Orthodox Christmas."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "LB.ua",
+     "url": "https://en.lb.ua/news/2027/01/01/57216_ukraine-russia_new_year_truce.html"
+    },
+    {
+     "h": {
+      "nl": "Doden bij Israëlische aanvallen in Gaza en bij aanval in Jemen",
+      "en": "Dozens killed in Israeli strikes in Gaza and attack in Yemen"
+     },
+     "s": {
+      "nl": "In Gaza kwamen minstens veertien mensen om. In Jemen vielen zes doden bij een aanval op de haven van Salif.",
+      "en": "At least 14 people died in Gaza. In Yemen six were killed in a strike on the port of Salif."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "AP / WHAV",
+     "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "code": "AI",
+   "title": {
+    "nl": "AI & Tech",
+    "en": "AI & Tech"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Google wil in 2027 evenveel AI-chips laten maken als Nvidia",
+      "en": "Google aims to have as many AI chips made as Nvidia in 2027"
+     },
+     "s": {
+      "nl": "Google verwacht dat chipfabrikanten volgend jaar ongeveer evenveel TPU's voor hem maken als chips voor Nvidia. Meta en Oracle huren die capaciteit.",
+      "en": "Google expects foundries to make about as many of its TPUs next year as chips for Nvidia. Meta and Oracle are renting that capacity."
+     },
+     "i": {
+      "nl": "Voor bedrijven die AI inkopen betekent meer concurrentie op chips op termijn lagere cloudprijzen.",
+      "en": "For companies buying AI, more chip competition should mean lower cloud prices over time."
+     },
+     "src": "Reuters / The Next Web",
+     "url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027"
+    },
+    {
+     "h": {
+      "nl": "Nieuwe Amerikaanse wetten beperken AI op de werkvloer",
+      "en": "New US laws limit AI in the workplace"
+     },
+     "s": {
+      "nl": "In Californië moeten werkgevers melden als ontslagen door AI komen. In Colorado krijgen afgewezen sollicitanten inzage in AI-beoordelingen.",
+      "en": "California employers must disclose layoffs caused by AI. In Colorado, rejected applicants can see how AI scored them."
+     },
+     "i": {
+      "nl": "Dat sluit aan bij de Europese AI-verordening, waar Nederlandse werkgevers zich ook op voorbereiden.",
+      "en": "It mirrors the EU AI Act, which Dutch employers are also preparing for."
+     },
+     "src": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/daily-labor-report/new-year-brings-state-laws-aimed-to-keep-workplace-ai-in-check"
+    },
+    {
+     "h": {
+      "nl": "Anthropic aangeklaagd om verborgen controles in Claude Desktop",
+      "en": "Anthropic sued over hidden checks in Claude Desktop"
+     },
+     "s": {
+      "nl": "Betalende gebruikers zijn een groepszaak begonnen. Anthropic zegt dat de module twaalf dagen draaide bij minder dan tien procent van de accounts.",
+      "en": "Paying users filed a class action. Anthropic says the module ran for twelve days on fewer than ten percent of accounts."
+     },
+     "i": {
+      "nl": "Voor organisaties die AI-tools uitrollen wordt privacytoetsing van leveranciers steeds belangrijker.",
+      "en": "For organisations rolling out AI tools, vendor privacy checks are becoming ever more important."
+     },
+     "src": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+    },
+    {
+     "h": {
+      "nl": "ChatGPT Desktop stuurde code door ondanks privacyinstellingen",
+      "en": "ChatGPT Desktop sent code despite privacy settings"
+     },
+     "s": {
+      "nl": "Onderzoekers zagen dat de Mac-app codewijzigingen naar OpenAI verstuurde. OpenAI spreekt van een fout en heeft de functie uitgezet.",
+      "en": "Researchers found the Mac app sent code changes to OpenAI. OpenAI calls it a bug and has disabled the feature."
+     },
+     "i": {
+      "nl": "Ontwikkelteams doen er goed aan te controleren welke AI-apps toegang hebben tot hun code.",
+      "en": "Development teams should check which AI apps can access their code."
+     },
+     "src": "Mooth",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    },
+    {
+     "h": {
+      "nl": "AI-agents van OpenAI bedenken wiskunde die experts verrast",
+      "en": "OpenAI agents come up with maths that surprises experts"
+     },
+     "s": {
+      "nl": "Agents ontwikkelden een nieuwe methode bij zware wiskundige vraagstukken. Zelfs sceptici zeggen dat AI mogelijk echt nieuwe ideeën oplevert.",
+      "en": "Agents developed a new method on hard maths problems. Even sceptics say AI may be producing genuinely new ideas."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "code": "SP",
+   "title": {
+    "nl": "Sport",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Littler treft Humphries vanavond in halve finale WK darts",
+      "en": "Littler faces Humphries in darts Worlds semi-final tonight"
+     },
+     "s": {
+      "nl": "Littler won met 5-3 van Rob Cross, Humphries versloeg Gilding met 5-1. Zondag is de finale.",
+      "en": "Littler beat Rob Cross 5-3, Humphries beat Gilding 5-1. The final is on Sunday."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Sky Sports",
+     "url": "https://www.skysports.com/darts/news/13629113/world-darts-championship-luke-littler-books-luke-humphries-semi-final-after-beating-rob-cross-in-alexandra-palace-thriller"
+    },
+    {
+     "h": {
+      "nl": "Ross Smith en Ryan Joyce verrassen met plek in halve finale",
+      "en": "Ross Smith and Ryan Joyce surprise with semi-final spots"
+     },
+     "s": {
+      "nl": "Smith schakelde Gary Anderson uit, Joyce won van Alan Soutar. Zij openen vanavond de halve finales.",
+      "en": "Smith knocked out Gary Anderson, Joyce beat Alan Soutar. They open tonight's semi-finals."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "RTÉ",
+     "url": "https://www.rte.ie/sport/darts/2027/0101/1604472-smith-ends-double-champion-andersons-run-at-ally-pally/"
+    },
+    {
+     "h": {
+      "nl": "Leeds wint op nieuwjaarsdag met 3-1 van Everton",
+      "en": "Leeds beat Everton 3-1 on New Year's Day"
+     },
+     "s": {
+      "nl": "Leeds opende het voetbaljaar in de Premier League met een overtuigende thuiszege.",
+      "en": "Leeds opened the Premier League year with a convincing home win."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Flashscore",
+     "url": "https://www.flashscore.com/match/EVuRHc6j/"
+    },
+    {
+     "h": {
+      "nl": "Van der Poel wint in Baal, pech voor Van Aert",
+      "en": "Van der Poel wins in Baal, bad luck for Van Aert"
+     },
+     "s": {
+      "nl": "Van der Poel won ruim voor Verstrynge en Vanthourenhout. Van Aert reed twee keer lek en kwam ten val.",
+      "en": "Van der Poel won clearly ahead of Verstrynge and Vanthourenhout. Van Aert had two flats and a crash."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "IDL Pro Cycling",
+     "url": "https://www.idlprocycling.com/cyclo-cross/mathieu-van-der-poel-puts-on-a-new-years-show-in-baal-wout-van-aert-is-no-match-for-him-in-the-mud"
+    },
+    {
+     "h": {
+      "nl": "Arsenal ontvangt vandaag Ipswich in volle Premier League-ronde",
+      "en": "Arsenal host Ipswich today in a full Premier League round"
+     },
+     "s": {
+      "nl": "Koploper Arsenal speelt om vier uur, net als Liverpool tegen Coventry. Manchester United gaat eerder naar Brighton.",
+      "en": "Leaders Arsenal play at four, as do Liverpool against Coventry. Manchester United visit Brighton earlier."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/premier-league/arsenal-vs-ipswich-town_game_264959.html"
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "code": "EN",
+   "title": {
+    "nl": "Films, games & series",
+    "en": "Films, games & series"
+   },
+   "items": [
+    {
+     "h": {
+      "nl": "Avengers: Doomsday passeert 700 miljoen dollar in Amerika",
+      "en": "Avengers: Doomsday passes 700 million dollars in North America"
+     },
+     "s": {
+      "nl": "De film haalde dat in dertien dagen en staat wereldwijd op zo'n 1,68 miljard dollar.",
+      "en": "The film got there in thirteen days and stands at about 1.68 billion worldwide."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "FanBolt",
+     "url": "https://www.fanbolt.com/194898/avengers-doomsday-box-office-hits-700-million-in-13-days-tying-spider-man-brand-new-day/"
+    },
+    {
+     "h": {
+      "nl": "Dune: Part Three op weg om eerste film te verslaan",
+      "en": "Dune: Part Three on track to beat the first film"
+     },
+     "s": {
+      "nl": "De film staat wereldwijd op ruim 365 miljoen dollar en houdt goed stand in de bioscoop.",
+      "en": "The film has over 365 million worldwide and is holding up well in cinemas."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Boxoffice Pro",
+     "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-ring-in-the-new-year-on-top/"
+    },
+    {
+     "h": {
+      "nl": "Ghost of Yotei Legends in januari gratis bij PlayStation Plus",
+      "en": "Ghost of Yotei Legends free on PlayStation Plus in January"
+     },
+     "s": {
+      "nl": "Ook Party Animals en Kena komen vanaf 5 januari beschikbaar voor abonnees.",
+      "en": "Party Animals and Kena also arrive for subscribers from 5 January."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Insider Gaming",
+     "url": "https://insider-gaming.com/playstation-plus-january-games-revealed"
+    },
+    {
+     "h": {
+      "nl": "Forza Horizon 6 komt eind januari naar PlayStation 5",
+      "en": "Forza Horizon 6 comes to PlayStation 5 in late January"
+     },
+     "s": {
+      "nl": "Ook Until Dawn 2 en Metroid Ravenous verschijnen deze maand.",
+      "en": "Until Dawn 2 and Metroid Ravenous also launch this month."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Tech Insider",
+     "url": "https://tech-insider.org/january-2027-game-releases-until-dawn-2-metroid-ravenous-forza-horizon-6-ps5"
+    },
+    {
+     "h": {
+      "nl": "Playboi Carti-skins tot zondag in Fortnite-winkel",
+      "en": "Playboi Carti skins in the Fortnite shop until Sunday"
+     },
+     "s": {
+      "nl": "De rapper is met twee outfits te koop. Ook Five Nights at Freddy's-skins staan in de winkel.",
+      "en": "The rapper is available in two outfits. Five Nights at Freddy's skins are also in the shop."
+     },
+     "i": {
+      "nl": "",
+      "en": ""
+     },
+     "src": "Gaming Route",
+     "url": "https://gamingroute.com/gaming-news-today-january-1-2027/"
+    }
+   ]
+  }
+ ]
+}
